@@ -1,7 +1,7 @@
 # Swedish Rune Poem
-# Open curated data (CC BY-SA 4.0). The English translation by Nordic Animism is NOT
-# in this file; it lives separately in restricted/swedish-en-nordic-animism.yaml under
-# "used with permission, Wurda apps only" and is excluded from open data releases.
+# Open curated data (CC BY-SA 4.0). The English translation by Nordic Animism
+# (Rune Hjarnø Rasmussen) lives separately in third-party/swedish-en-nordic-animism.yaml
+# and is not covered by this repository's CC BY-SA 4.0 licence.
 #
 # Primary witnesses opened directly on page images:
 # 1. Emil Schnippel, Ueber einen merkwurdigen Runen-Kalender (Oldenburg: Stalling, 1883),
@@ -56,7 +56,7 @@ edition:
     Each stanza stores Schnippel 1883 p. 124 (Stiernhielm 1685) as the full 19-item edition
     text, with Granius's 1600 readings (Molhuysen 1908, p. 36) recorded verbatim in variants
     wherever Granius attests that rune. The English translation is stored separately in
-    restricted/swedish-en-nordic-animism.yaml (used with permission, Wurda apps only).
+    third-party/swedish-en-nordic-animism.yaml (© Nordic Animism. Used with permission. Not covered by this repository's licence.).
 
 sources:
   - work_id: schnippel-1883
@@ -83,8 +83,8 @@ stanzas:
     translations:
       en:
         text: null
-        status: restricted_external_permission
-        restricted_file: restricted/swedish-en-nordic-animism.yaml
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
     stanza_notes:
       - kind: "calendar_prognosticon"
         text: "Frid all roo id est Frucht Ahr"
@@ -122,8 +122,8 @@ stanzas:
     translations:
       en:
         text: null
-        status: restricted_external_permission
-        restricted_file: restricted/swedish-en-nordic-animism.yaml
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
     stanza_notes:
       - kind: "calendar_prognosticon"
         text: "id est Urwäder / vrwinter."
@@ -161,8 +161,8 @@ stanzas:
     translations:
       en:
         text: null
-        status: restricted_external_permission
-        restricted_file: restricted/swedish-en-nordic-animism.yaml
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
     stanza_notes:
       - kind: "calendar_prognosticon"
         text: "id est Swar Qwinnefödsell."
@@ -199,8 +199,8 @@ stanzas:
     translations:
       en:
         text: null
-        status: restricted_external_permission
-        restricted_file: restricted/swedish-en-nordic-animism.yaml
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
     stanza_notes:
       - kind: "calendar_prognosticon"
         text: "Oos-Qwaal / o-roo / osund Lufft / Oos i hwarie Wra."
@@ -238,8 +238,8 @@ stanzas:
     translations:
       en:
         text: null
-        status: restricted_external_permission
-        restricted_file: restricted/swedish-en-nordic-animism.yaml
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
     stanza_notes:
       - kind: "calendar_prognosticon"
         text: "id est Riddare Lycka godh."
@@ -276,8 +276,8 @@ stanzas:
     translations:
       en:
         text: null
-        status: restricted_external_permission
-        restricted_file: restricted/swedish-en-nordic-animism.yaml
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
     stanza_notes:
       - kind: "calendar_prognosticon"
         text: "id est Kättia maste flys."
@@ -315,8 +315,8 @@ stanzas:
     translations:
       en:
         text: null
-        status: restricted_external_permission
-        restricted_file: restricted/swedish-en-nordic-animism.yaml
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
     stanza_notes:
       - kind: "calendar_prognosticon"
         text: "Hagel Regn hardast id est Tijdwinter godt Korn ahr."
@@ -355,8 +355,8 @@ stanzas:
     translations:
       en:
         text: null
-        status: restricted_external_permission
-        restricted_file: restricted/swedish-en-nordic-animism.yaml
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
     stanza_notes:
       - kind: "calendar_prognosticon"
         text: "nordanwäder kallast id est dyr Tijdh."
@@ -393,8 +393,8 @@ stanzas:
     translations:
       en:
         text: null
-        status: restricted_external_permission
-        restricted_file: restricted/swedish-en-nordic-animism.yaml
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
     stanza_notes:
       - kind: "calendar_prognosticon"
         text: "id est Isköld / Winterahr."
@@ -432,8 +432,8 @@ stanzas:
     translations:
       en:
         text: null
-        status: restricted_external_permission
-        restricted_file: restricted/swedish-en-nordic-animism.yaml
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
     stanza_notes:
       - kind: "calendar_prognosticon"
         text: "id est Ahr öfwer alt godt."
@@ -471,8 +471,8 @@ stanzas:
     translations:
       en:
         text: null
-        status: restricted_external_permission
-        restricted_file: restricted/swedish-en-nordic-animism.yaml
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
     stanza_notes:
       - kind: "calendar_prognosticon"
         text: "id est Blasahr."
@@ -510,8 +510,8 @@ stanzas:
     translations:
       en:
         text: null
-        status: restricted_external_permission
-        restricted_file: restricted/swedish-en-nordic-animism.yaml
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
     stanza_notes:
       - kind: "calendar_prognosticon"
         text: "Tyri brinner bäst i d est dyrast."
@@ -549,8 +549,8 @@ stanzas:
     translations:
       en:
         text: null
-        status: restricted_external_permission
-        restricted_file: restricted/swedish-en-nordic-animism.yaml
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
     stanza_notes:
       - kind: "calendar_prognosticon"
         text: "id est bäst til Wärke."
@@ -579,8 +579,8 @@ stanzas:
     translations:
       en:
         text: null
-        status: restricted_external_permission
-        restricted_file: restricted/swedish-en-nordic-animism.yaml
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
     stanza_notes:
       - kind: "calendar_prognosticon"
         text: "Lagom boo bäst id est Träte ahr."
@@ -619,8 +619,8 @@ stanzas:
     translations:
       en:
         text: null
-        status: restricted_external_permission
-        restricted_file: restricted/swedish-en-nordic-animism.yaml
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
     stanza_notes:
       - kind: "calendar_prognosticon"
         text: "try Lius id est gyllen ahr."
@@ -649,8 +649,8 @@ stanzas:
     translations:
       en:
         text: null
-        status: restricted_external_permission
-        restricted_file: restricted/swedish-en-nordic-animism.yaml
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
     stanza_notes:
       - kind: "calendar_prognosticon"
         text: "id est dyr Tijd."
@@ -686,8 +686,8 @@ stanzas:
     translations:
       en:
         text: null
-        status: restricted_external_permission
-        restricted_file: restricted/swedish-en-nordic-animism.yaml
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
     stanza_notes:
       - kind: "calendar_prognosticon"
         text: "id est Alt godt."
@@ -715,8 +715,8 @@ stanzas:
     translations:
       en:
         text: null
-        status: restricted_external_permission
-        restricted_file: restricted/swedish-en-nordic-animism.yaml
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
     stanza_notes:
       - kind: "calendar_prognosticon"
         text: "id est Dubbelt gyllen ahr."
@@ -744,8 +744,8 @@ stanzas:
     translations:
       en:
         text: null
-        status: restricted_external_permission
-        restricted_file: restricted/swedish-en-nordic-animism.yaml
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
     stanza_notes:
       - kind: "calendar_prognosticon"
         text: "id est Swart / odrygt ahr / doch godt Kornahr."

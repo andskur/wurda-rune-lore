@@ -23,18 +23,19 @@ page references. Protected modern editions and translations (including Bruce
 Dickins 1915, protected in the EU until the end of 2048) are never copied into
 this repository.
 
-## Restricted translations (`restricted/`)
+## Third-party translations (`third-party/`)
 
-Files under `restricted/` are NOT under CC BY-SA 4.0 or any other open licence.
-They are stored separately so open data releases can exclude the entire
-directory cleanly.
+Files under `third-party/` are NOT covered by this repository's CC BY-SA 4.0
+licence. They remain the work of their respective authors and are kept in their
+own directory with explicit credit, source links, and rights statements.
 
-- `restricted/swedish-en-nordic-animism.yaml`: English translation of the
-  Swedish rune poem and its agrarian calendar notes by Nordic Animism (Rune
-  Hjarno Rasmussen). Rights: "used with permission, Wurda apps only". Source:
+- `third-party/swedish-en-nordic-animism.yaml`: English translation of the
+  Swedish rune poem and its agrarian calendar notes by **Nordic Animism (Rune
+  Hjarnø Rasmussen)**. Rights: "© Nordic Animism. Used with permission. Not
+  covered by this repository's licence." Source:
   <https://nordicanimism.com/blog/the-swedish-rune-poem-with-rune-prophecies-1>
-  (HTTP 404 on 2026-12-26; read from Wayback Machine snapshot
-  `2023-06-02`).
+  (HTTP 404 on 2026-12-26; archived copy:
+  <https://web.archive.org/web/20230602213456/https://nordicanimism.com/blog/the-swedish-rune-poem-with-rune-prophecies-1>).
 
 ## Separation from Rundata
 
