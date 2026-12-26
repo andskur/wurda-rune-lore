@@ -1,17 +1,19 @@
 # Editorial and Architectural Decisions
 
-## Licence split and `restricted/` directory
+## Licence split and `third-party/` directory
 
 Open curated data (`poems/`, `kennings/`, `meanings/`, `sources/`, `config/`,
 `docs/`, `reports/`) is licensed under CC BY-SA 4.0 (`LICENSE`). Scripts under
 `scripts/` are licensed under MPL-2.0 (`LICENSE-MPL-2.0`).
 
-The maintainer recorded on 2026-12-26 that Nordic Animism granted permission
-to use its English translation of the Swedish rune poem and its calendar notes
-in Wurda apps only. The permission correspondence is held by the maintainer
-outside this repository. That translation has no open licence and lives in
-`restricted/`, with `open_licence: false` and `exclude_from_open_release: true`,
-so any open data release can drop `restricted/` cleanly.
+The English translation of the Swedish rune poem and its agrarian calendar
+notes is by Nordic Animism (Rune Hjarnø Rasmussen), used with permission. The
+permission correspondence is held by the maintainer outside this repository. It
+remains their work and is not covered by this repository's CC BY-SA 4.0 licence.
+It lives in `third-party/swedish-en-nordic-animism.yaml` with
+`open_licence: false`, explicit copyright and rights wording, and links to
+both the original page and its Wayback Machine snapshot of 2023-06-02 (the live
+URL returned HTTP 404 on 2026-12-26).
 
 ## Edition text vs normalised text
 

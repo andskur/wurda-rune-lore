@@ -2,7 +2,7 @@
 
 Curated runic poems, rune kennings, and rune name meanings with sources for Wurda.
 
-This repository keeps open scholarly data separate from permission-only app
+This repository keeps open scholarly data separate from credited third-party
 translations:
 
 - `poems/`: One YAML file per rune poem (`old-english.yaml`, `norwegian.yaml`,
@@ -14,8 +14,8 @@ translations:
 - `sources/`: Central bibliography (`works.yaml`) recording every opened source
   and licence.
 - `config/`: Pinned letter id list from `andskur/wurda-alphabet`.
-- `restricted/`: Permission-only translations for Wurda apps, excluded from open
-  data releases (see `ATTRIBUTION.md`).
+- `third-party/`: Credited third-party translations used with permission and not
+  covered by this repository's CC BY-SA 4.0 licence (see `ATTRIBUTION.md`).
 - `schemas/`: JSON Schema (Draft 2020-12) definitions for every data file.
 - `scripts/`: Validation and local check scripts with unit tests.
 - `docs/`: Editorial decisions and maintainer review files.
@@ -26,8 +26,10 @@ translations:
 - Open data (`poems/`, `kennings/`, `meanings/`, `sources/`, `config/`, `docs/`,
   `reports/`): CC BY-SA 4.0 (`LICENSE`).
 - Scripts (`scripts/`): MPL-2.0 (`LICENSE-MPL-2.0`).
-- Restricted translations (`restricted/`): no open licence; used with permission
-  for Wurda apps only, excluded from open data releases.
+- Third-party translations (`third-party/`): © Nordic Animism (Rune Hjarnø
+  Rasmussen). Used with permission. Not covered by this repository's licence.
+  See `ATTRIBUTION.md` and `third-party/swedish-en-nordic-animism.yaml` for
+  links and archived copy.
 
 ## Validation and tests
 
