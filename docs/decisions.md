@@ -6,11 +6,12 @@ Open curated data (`poems/`, `kennings/`, `meanings/`, `sources/`, `config/`,
 `docs/`, `reports/`) is licensed under CC BY-SA 4.0 (`LICENSE`). Scripts under
 `scripts/` are licensed under MPL-2.0 (`LICENSE-MPL-2.0`).
 
-The maintainer has permission to use the Nordic Animism English translation of
-the Swedish rune poem and its calendar notes in Wurda apps only. That
-translation has no open licence and lives in `restricted/`, with
-`open_licence: false` and `exclude_from_open_release: true`, so any open data
-release can drop `restricted/` cleanly.
+The maintainer recorded on 2026-12-26 that Nordic Animism granted permission
+to use its English translation of the Swedish rune poem and its calendar notes
+in Wurda apps only. The permission correspondence is held by the maintainer
+outside this repository. That translation has no open licence and lives in
+`restricted/`, with `open_licence: false` and `exclude_from_open_release: true`,
+so any open data release can drop `restricted/` cleanly.
 
 ## Edition text vs normalised text
 
@@ -28,7 +29,8 @@ mixed in the same field.
   `younger-futhark.long-branch`, `younger-futhark.short-twig`, and
   `medieval-runes`.
 - `old-english` (`cf2b329b58d8235037eba8572cbb84e2cbd61f2c`):
-  `anglo-frisian-futhorc`.
+  `anglo-frisian-futhorc`. Re-pin this script to `main` once the Old English
+  branch is merged and released.
 
 Rune names remain owned by `wurda-alphabet` and are not duplicated as a second
 source of truth. Stanza runes that have no matching id in `wurda-alphabet` set
