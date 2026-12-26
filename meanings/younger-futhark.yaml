@@ -81,6 +81,7 @@ entries:
   meanings:
     en:
       gloss: giant, ogre, monster
+      note: Swedish stanza 3 reshapes the rune name to Tors ('Thor') while keeping the motif 'woman's affliction'.
   lexicon_refs:
   - source_id: wurda-lexicon-non
     ref: non/thurs-1
@@ -99,7 +100,7 @@ entries:
   status: disputed
   meanings:
     en:
-      gloss: god (one of the Aesir); or river mouth (homonym substitution in Icelandic/Norwegian)
+      gloss: god (one of the Aesir, Icelandic poem); or river mouth (Norwegian poem; homonym substitution)
   lexicon_refs:
   - source_id: wurda-lexicon-non
     ref: non/ass-3
@@ -113,24 +114,28 @@ entries:
   - icelandic.4
   - swedish.4
   competing_explanations:
-  - proposal: God (one of the Aesir), from Proto-Germanic *ansuz -> Old Norse áss / nasalized óss, as in Abecedarium Nordmannicum (os) and the Norwegian Rune Poem (where óss is glossed as a river mouth or god in commentary; Icelandic AM 687 d 4to glosses Latin Jupiter).
-    proposed_by: Inmaculada Senra Silva (2010); Nordic rune-poem tradition
+  - proposal: God (one of the Aesir / Odin), from Proto-Germanic *ansuz -> Old Norse áss / nasalized óss. Witnessed in the Icelandic Rune Poem stanza 4 (aldingautr, Ásgarðs jǫfurr, Valhallar vísi; Latin gloss Jupiter) and Abecedarium Nordmannicum (os).
+    proposed_by: Icelandic Rune Poem witness (AM 687 d 4to); Ludvig F. A. Wimmer (1887, p. 282)
     sources:
-    - work_id: senra-silva-2010
-      locator: p. 111
+    - work_id: wimmer-1887
+      locator: p. 282, stanza 4
     - work_id: wurda-lexicon-non
       locator: non/ass-3
     - work_id: muellenhoff-scherer-1873
       locator: p. 12
-  - proposal: River mouth or estuary (Old Norse óss, from Proto-Germanic *ōsa-, cognate with Latin ōs), adopted in the Icelandic Rune Poem stanza 4 after áss and óss became distinct vowels.
-    proposed_by: Icelandic Rune Poem witness (AM 687 d 4to); explained by Inmaculada Senra Silva (2010)
-    sources:
     - work_id: senra-silva-2010
       locator: p. 111
+      note: Explains the *ansuR > áss/óss phonological split, though p. 111 slips by attributing 'river mouth' to the Icelandic poem rather than the Norwegian poem.
+  - proposal: River mouth or estuary (Old Norse óss, from Proto-Germanic *ōsa-, cognate with Latin ōs). Witnessed in the Norwegian Rune Poem stanza 4 (flestra ferða fǫr, 'path of most voyages') after áss and óss became distinct vowels.
+    proposed_by: Norwegian Rune Poem witness; Ludvig F. A. Wimmer (1887, p. 276)
+    sources:
+    - work_id: wimmer-1887
+      locator: p. 276, stanza 4
     - work_id: wurda-lexicon-non
       locator: non/oss-1
-    - work_id: wimmer-1887
-      locator: pp. 276, 282
+    - work_id: senra-silva-2010
+      locator: p. 111
+      note: Explains the homonym pair *ansuz / *ōsa-, though p. 111 slips in naming the Icelandic rather than the Norwegian poem as the 'river mouth' witness.
   sources:
   - work_id: senra-silva-2010
     locator: p. 111
@@ -160,6 +165,7 @@ entries:
   meanings:
     en:
       gloss: boil, ulcer, sore
+      note: Swedish stanza 6 reinterprets the rune name via early modern Swedish folk etymology kön ('sex, carnal desire') rather than 'ulcer, sore'.
   lexicon_refs:
   - source_id: wurda-lexicon-non
     ref: non/kaun-1
@@ -353,6 +359,7 @@ entries:
   meanings:
     en:
       gloss: yew tree; bow of yew
+      note: Swedish stanza 16 diverges from 'yew/bow' (see poems/swedish.yaml).
   lexicon_refs:
   - source_id: wurda-lexicon-non
     ref: non/yr-1
