@@ -4,7 +4,7 @@
 
 Reference files (for example Dickins 1915 or the old app JSON) are supplied
 on the command line from outside this repository and are never committed.
-Translations with status 'restricted_external_permission' are skipped.
+Translations with status 'third_party_permission' are skipped.
 """
 
 from __future__ import annotations
@@ -99,7 +99,7 @@ def load_wurda_stanzas(repo_root: pathlib.Path) -> list[dict]:
         pid = data["id"]
         for st in data["stanzas"]:
             tr = st.get("translations", {}).get("en", {})
-            if tr.get("status") == "restricted_external_permission":
+            if tr.get("status") == "third_party_permission":
                 continue
             text = tr.get("text")
             if not text:
@@ -227,7 +227,7 @@ def main() -> int:
         min_content_words=args.min_content_words,
     )
 
-    print(f"Checked {len(items)} non-restricted stanza translations.")
+    print(f"Checked {len(items)} non-third-party stanza translations.")
     if trivial:
         print(f"Trivial short-line overlaps (<= {args.min_content_words - 1} content words): {len(trivial)}")
         for r in trivial:

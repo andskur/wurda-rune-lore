@@ -1,18 +1,18 @@
 # Comparison Against the Old App
 
-This report records every material difference between the curated data in `wurda-rune-lore` and the old app files (`Runatal/Assets/RunePoems.json` and `Runatal/Assets/ElderFuthark.json`). The old app names no sources, carries unattributed translations (closely matching Bruce Dickins 1915 for Old English, Norwegian, and Icelandic), and contains copying and mapping errors. No restricted English wording from Nordic Animism is quoted in this open file.
+This report records every material difference between the curated data in `wurda-rune-lore` and the old app files (`Runatal/Assets/RunePoems.json` and `Runatal/Assets/ElderFuthark.json`). The old app names no sources, carries unattributed translations (closely matching Bruce Dickins 1915 for Old English, Norwegian, and Icelandic), and contains copying and mapping errors. The Swedish English translation by Nordic Animism (Rune Hjarnø Rasmussen) is kept separately in `third-party/swedish-en-nordic-animism.yaml` (not covered by this repository's licence).
 
 ## Sources and Edition Limits
 
 - **Old English**: George Hickes, *Thesaurus* I (1705), p. 135 (`archive.org` `b30454736_0001`, leaf `n224`). Sole witness after the 1731 Cotton Library fire.
 - **Norwegian and Icelandic**: Ludvig F. A. Wimmer, *Die Runenschrift* (1887), pp. 275-288 (`archive.org` `dierunenschrif00wimm`, leaves `n302`-`n315`). Kristian Kalund's *Smastykker* (1884-1891) was not found openly digitized online and is marked `opened: false`, cited only via Wimmer 1887 and Senra Silva 2010.
-- **Swedish**: Emil Schnippel (1883), pp. 26 and 124 (MDZ `bsb00028567`, reproducing Stiernhielm 1685 *Anticluverius*), and P. C. Molhuysen (1908), DBNL (printing N. A. Granius's incomplete letter of 12 Feb. 1600, which ends at stanza 14 and omits stanzas 13 and 15-19). English wording is kept separately in `restricted/swedish-en-nordic-animism.yaml` from the Wayback Machine snapshot of 2023-06-02 (the live URL returned HTTP 404 on 2026-12-26).
+- **Swedish**: Emil Schnippel (1883), pp. 26 and 124 (MDZ `bsb00028567`, reproducing Stiernhielm 1685 *Anticluverius*), and P. C. Molhuysen (1908), DBNL (printing N. A. Granius's incomplete letter of 12 Feb. 1600, which ends at stanza 14 and omits stanzas 13 and 15-19). English wording is kept separately in `third-party/swedish-en-nordic-animism.yaml` from the Wayback Machine snapshot of 2023-06-02 (the live URL returned HTTP 404 on 2026-12-26).
 - **Abecedarium Nordmannicum**: Not present in the old app at all. Added from Muellenhoff & Scherer (1873), section V, p. 12 and pp. 283-285 (`archive.org` `denkmlerdeutsc00mluoft`), cross-checked with Wimmer (1887), pp. 235-237.
 - **Comparison target**: Local read-only check of `Runatal/Assets/RunePoems.json` and `ElderFuthark.json`. Neither old-app text nor Dickins 1915 text is committed to this repository.
 
 ## Major Structural and Copying Errors in the Old App
 
-1. **Swedish stanza 11 (Sol) copied stanza 10's English translation verbatim.** The old app duplicates the preceding stanza's English line instead of translating stanza 11. Settled by Schnippel 1883 p. 124 no. 11, Molhuysen 1908 p. 36, and the Nordic Animism 2023-06-02 snapshot (stored in `restricted/swedish-en-nordic-animism.yaml`).
+1. **Swedish stanza 11 (Sol) copied stanza 10's English translation verbatim.** The old app duplicates the preceding stanza's English line instead of translating stanza 11. Settled by Schnippel 1883 p. 124 no. 11, Molhuysen 1908 p. 36, and the Nordic Animism 2023-06-02 snapshot (stored in `third-party/swedish-en-nordic-animism.yaml`).
 2. **Swedish stanza 12 (Tyr) dropped its opening word.** The old app omits the rune name word before `i Vatŭm ledast`. Settled by Molhuysen 1908 p. 36 and Schnippel 1883 p. 124 no. 12.
 3. **Icelandic stanza 13 note 2 mistranslates `viðr` ('wood, tree') as 'an escape'.** The old app's English appears to be a pivot error through Russian (where *pobeg* means both 'shoot/sprout' and 'escape'). Settled by Wimmer 1887 p. 287 (AM 687 d 4to p. 3): `Flos er blóm, blóm er viðr, viðr er bjarkan, bjarkan er rúnastafr`.
 4. **Norwegian stanza 16 (yr) drops the first letter of 'Yew'.** The old app reads `ew is the greenest tree` and tags the stanza with Elder Futhark `ᛉ` instead of `ᛦ` (`med.yr`). Settled by Wimmer 1887 p. 279.
@@ -107,7 +107,7 @@ Settled from Wimmer 1887 pp. 281-288 (leaves `n308`-`n315`), preserving both the
 
 ## Swedish Rune Poem (19 stanzas, 19 notes)
 
-Settled from Schnippel 1883 pp. 26 and 124 (MDZ `bsb00028567`, reproducing Stiernhielm 1685 *Anticluverius*) and Molhuysen 1908 pp. 33-37 (Granius's 12 Feb. 1600 letter; diacritic GIFs `fi50`-`fi64` verified visually and by MD5). The Nordic Animism English translation is stored exclusively in `restricted/swedish-en-nordic-animism.yaml` and is not quoted below.
+Settled from Schnippel 1883 pp. 26 and 124 (MDZ `bsb00028567`, reproducing Stiernhielm 1685 *Anticluverius*) and Molhuysen 1908 pp. 33-37 (Granius's 12 Feb. 1600 letter; diacritic GIFs `fi50`-`fi64` verified visually and by MD5). The Nordic Animism English translation is stored exclusively in `third-party/swedish-en-nordic-animism.yaml` and is credited there.
 
 - **swedish.1** (`med.fe`): Schnippel 1883 p. 124 and Molhuysen 1908 p. 36 where attested.
 - **swedish.2** (`med.ur`): Schnippel 1883 p. 124 and Molhuysen 1908 p. 36 where attested.
@@ -119,7 +119,7 @@ Settled from Schnippel 1883 pp. 26 and 124 (MDZ `bsb00028567`, reproducing Stier
 - **swedish.8** (`med.naudr`): Schnippel 1883 p. 124 and Molhuysen 1908 p. 36 where attested.
 - **swedish.9** (`med.iss`): Schnippel 1883 p. 124 and Molhuysen 1908 p. 36 where attested.
 - **swedish.10** (`med.ar`): old app uses Elder Futhark `['ᛃ']` instead of `ᛆ` (`med.ar`).
-- **swedish.11** (`med.sol`): old app uses Elder Futhark `['ᛊ']` instead of `ᛌ` (`med.sol`); old app duplicated stanza 10's English line verbatim; fixed in restricted file from 2023-06-02 snapshot.
+- **swedish.11** (`med.sol`): old app uses Elder Futhark `['ᛊ']` instead of `ᛌ` (`med.sol`); old app duplicated stanza 10's English line verbatim; fixed in `third-party/swedish-en-nordic-animism.yaml` from 2023-06-02 snapshot.
 - **swedish.12** (`med.tyr`): old app dropped the opening word before `i Vatŭm ledast`; restored from Molhuysen 1908 p. 36 and Schnippel 1883 p. 124 no. 12.
 - **swedish.13** (`med.bjork`): Schnippel 1883 p. 124 and Molhuysen 1908 p. 36 where attested.
 - **swedish.14** (`med.logr`): Schnippel 1883 p. 124 and Molhuysen 1908 p. 36 where attested.
