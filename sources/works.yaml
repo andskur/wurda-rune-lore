@@ -41,3 +41,14 @@ works:
     licence: "ODbL-1.0 AND DbCL-1.0 (not copied into this repository)"
     opened: true
     notes: "Referenced solely by inscription id n-a104. Published scholarship supplies the readings and analysis."
+
+  - id: hickes-1705
+    title: "Linguarum veterum septentrionalium thesaurus grammatico-criticus et archaeologicus, vol. I"
+    author: "George Hickes"
+    year: 1705
+    publication: "Oxford: E Theatro Sheldoniano (Institutiones Grammaticae Anglo-Saxonicae, pp. 134-135)"
+    url: "https://archive.org/details/b30454736_0001"
+    licence: "Public domain (1705 print)"
+    opened: true
+    accessed: "2026-12-26"
+    notes: "Read directly on archive.org page images n223 (p. 134) and n224 (p. 135). Sole witness to the Old English Rune Poem after the 1731 Cotton Library fire."

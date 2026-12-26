@@ -76,3 +76,18 @@ published scholarship rather than copying Rundata text.
 Each poem file records the exact `letter_id` mapping chosen from the rune
 signs printed in the opened edition. Decisions specific to each poem are added
 here when that poem is added.
+
+### Old English Rune Poem (`poems/old-english.yaml`)
+
+- Source: Hickes 1705, vol. I, p. 135 (archive.org `b30454736_0001`, leaf n224).
+- Script: `anglo-frisian-futhorc` (from `wurda-alphabet` branch `old-english`).
+- Stanzas 1-27 and 29 map to `fu.feoh` through `fu.yr` and `fu.ear`.
+- Stanza 12 (*Ger*) maps to `fu.ger`; Hickes prints the rounded diamond
+  manuscript shape (`ᛄ`, variant `fu.ger.manuscript`).
+- Stanza 28 (*Ior*, printed as the star rune `ᛡ` with marginal label
+  `io / iar`) keeps `letter_id: null` with `unmapped_reason`, because
+  `wurda-alphabet` assigns `ᛡ` to `fu.ger` and has no separate `fu.ior` id.
+- Hickes's marginal rune names and phonetic values include transposed labels at
+  stanzas 20 (`m`) and 24 (`d`) and are likely supplemented from another
+  manuscript source; they are recorded as notes separate from the Cotton Otho
+  B.x verse text.
