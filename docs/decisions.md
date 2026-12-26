@@ -1,16 +1,19 @@
 # Editorial and Architectural Decisions
 
-## Licence split and `restricted/` directory
+## Licence split and `third-party/` directory
 
 Open curated data (`poems/`, `kennings/`, `meanings/`, `sources/`, `config/`,
 `docs/`, `reports/`) is licensed under CC BY-SA 4.0 (`LICENSE`). Scripts under
 `scripts/` are licensed under MPL-2.0 (`LICENSE-MPL-2.0`).
 
-The maintainer has permission to use the Nordic Animism English translation of
-the Swedish rune poem and its calendar notes in Wurda apps only. That
-translation has no open licence and lives in `restricted/`, with
-`open_licence: false` and `exclude_from_open_release: true`, so any open data
-release can drop `restricted/` cleanly.
+The English translation of the Swedish rune poem and its agrarian calendar
+notes is by Nordic Animism (Rune Hjarnø Rasmussen), used with permission. The
+permission correspondence is held by the maintainer outside this repository. It
+remains their work and is not covered by this repository's CC BY-SA 4.0 licence.
+It lives in `third-party/swedish-en-nordic-animism.yaml` with
+`open_licence: false`, explicit copyright and rights wording, and links to
+both the original page and its Wayback Machine snapshot of 2023-06-02 (the live
+URL returned HTTP 404 on 2026-12-26).
 
 ## Edition text vs normalised text
 
@@ -28,7 +31,8 @@ mixed in the same field.
   `younger-futhark.long-branch`, `younger-futhark.short-twig`, and
   `medieval-runes`.
 - `old-english` (`cf2b329b58d8235037eba8572cbb84e2cbd61f2c`):
-  `anglo-frisian-futhorc`.
+  `anglo-frisian-futhorc`. Re-pin this script to `main` once the Old English
+  branch is merged and released.
 
 Rune names remain owned by `wurda-alphabet` and are not duplicated as a second
 source of truth. Stanza runes that have no matching id in `wurda-alphabet` set
@@ -51,19 +55,21 @@ The Icelandic rune poem gives three expressions per rune (48 in total), and
 inscriptions such as `N A104` give rune kennings. Not every expression is a
 kenning in the strict sense. This repository uses one rule:
 
-- `kind: kenning`: a nominal base word (*stofnorð*) combined with a
-  determinant (*kenniorð*, typically a genitive noun or compound first element)
-  that refers to the rune's referent indirectly or metaphorically by shifting
-  the literal sense of the base word (for example *flæðar viti*, "beacon of the
-  sea", for gold/wealth, or *grafseiðs gata*, "path of the grave-fish", for
-  gold).
-- `kind: description`: a plain literal epithet, noun phrase, or direct
-  statement of what the referent is, does, or causes, without metaphorical
-  substitution of the base word (for example *lítit tré*, "a little tree", for
-  *bjarkan*, or *gott sumar*, "good summer", for *ár*).
-- `kind_doubtful: true`: set on borderline cases (such as personification,
-  mild metonymy, or conventional poetic phrases whose base word may or may not
-  be felt as metaphorical), with an explanation in `kind_note`.
+- `kind: kenning`: two nouns, one of them in the genitive or as the first part
+  of a compound, that together stand for the thing, where the base word is not
+  itself a plain name of that thing (for example *frænda róg*, "strife of
+  kinsfolk", *flæðar viti*, "beacon of the flood-tide", *jórs erfiði*, "toil of
+  the horse", or *sótt er barna*, "sickness of children").
+- `kind: description`: everything else: an adjective or participle with a noun,
+  a single word, a by-name, or a compound whose base word plainly names the
+  thing (for example *víðr ketill*, "broad cauldron", *aldingautr*, "ancient
+  Gaut", *kaldakorn*, "cold grain", or *lítit tré*, "a little tree").
+- `kind_doubtful: true`: kept only where the rule itself leaves a doubt (for
+  example *krapadrífa* and *fjón svinkanda*, with an explanation in
+  `kind_note`).
+
+Under this rule, `kennings/icelandic.yaml` has 29 kennings and 19 descriptions
+(1 doubtful), and `kennings/n-a104.yaml` has 6 of 6 kennings (1 doubtful).
 
 ## Separation from Rundata
 
@@ -91,3 +97,30 @@ here when that poem is added.
   stanzas 20 (`m`) and 24 (`d`) and are likely supplemented from another
   manuscript source; they are recorded as notes separate from the Cotton Otho
   B.x verse text.
+
+### Norwegian, Icelandic, and Swedish Rune Poems (`med.*`)
+
+The three later Nordic rune poems map their 16 rune stanzas to `med.*` in
+`medieval-runes` (`med.fe`, `med.ur`, `med.thurs`, `med.os`, `med.reid`,
+`med.kaun`, `med.hagall`, `med.naudr`, `med.iss`, `med.ar`, `med.sol`,
+`med.tyr`, `med.bjork`, `med.madr`, `med.logr`, `med.yr`). On the Wimmer 1887
+page images (pp. 276-286), both the Norwegian and Icelandic poems show medieval
+forms including `óss` (`ᚮ`, matching `med.os` rather than `yf-lb.ass`),
+`hagall` (`ᚼ`), `nauð` (`ᚿ`), `ár` (`ᛆ`), medieval `sól`, `bjarkan` (`ᛒ`),
+`maðr` (`ᛘ`), and `ýr` (`ᛦ`, with Icelandic double-arrow variant in stanza
+16). Swedish stanzas 17-19 (the three calendar golden-number signs `ᛮ`, `ᛯ`,
+`ᛰ`) have no id in `wurda-alphabet` and carry `letter_id: null` with an
+explicit `unmapped_reason`.
+
+Because the Norwegian, Icelandic, and Swedish stanzas use `med.*` rather than
+`yf-lb.*`, links from those stanzas to Younger Futhark rune name meanings
+(`meanings/younger-futhark.yaml`, keyed by `yf-lb.*`) will go through the
+cross-alphabet rune link layer planned in a later task rather than direct id
+equality.
+
+### Abecedarium Nordmannicum (`yf-lb.*`)
+
+The *Abecedarium Nordmannicum* (Cod. Sang. 878, p. 321, 9th century) maps all
+16 runes to `yf-lb.*` in `younger-futhark.long-branch` in exact manuscript
+order (`man` before `lagu`, matching Elder Futhark order), following the
+facsimile in Wimmer 1887, p. 236 and Muellenhoff & Scherer 1873, p. 12.

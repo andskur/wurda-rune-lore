@@ -18,7 +18,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 TRACKER_AND_NAME_RE = re.compile(r"\bS" + r"F-[0-9]+\b|\bAndr" + r"ew\b|\bAndr" + r"ei\b|\bSkurl" + r"atov\b")
 EM_DASH = "\u2014"
-HYGIENE_DIRS = ("poems", "restricted", "kennings", "meanings", "sources", "docs", "reports", "config")
+HYGIENE_DIRS = ("poems", "third-party", "kennings", "meanings", "sources", "docs", "reports", "config")
 HYGIENE_FILES = ("README.md", "ATTRIBUTION.md", "CONTRIBUTING.md", "reviewers.yaml")
 REVIEWED_STATUSES = {"reviewed_wurda_translation"}
 
@@ -139,7 +139,7 @@ def validate_repo(root: pathlib.Path = ROOT, require_complete: bool = False) -> 
     alphabet_schema = load_validator(schemas_dir / "alphabet-letters.schema.json")
     works_schema = load_validator(schemas_dir / "works.schema.json")
     poem_schema = load_validator(schemas_dir / "poem.schema.json")
-    restricted_schema = load_validator(schemas_dir / "restricted-translation.schema.json")
+    third_party_schema = load_validator(schemas_dir / "third-party-translation.schema.json")
     kennings_schema = load_validator(schemas_dir / "kennings.schema.json")
     meanings_schema = load_validator(schemas_dir / "meanings.schema.json")
 
@@ -182,7 +182,7 @@ def validate_repo(root: pathlib.Path = ROOT, require_complete: bool = False) -> 
 
     known_poems: dict[str, list[str]] = {}
     known_stanzas: set[str] = set()
-    restricted_refs: list[tuple[str, str, str, list[str]]] = []
+    third_party_refs: list[tuple[str, str, str, list[str]]] = []
 
     for path in poem_files:
         data = load_yaml(path, errors)
@@ -235,10 +235,10 @@ def validate_repo(root: pathlib.Path = ROOT, require_complete: bool = False) -> 
             check_translation_review(f"{path}: {sid}", st["translations"], known_reviewers, errors)
 
             for lang, tr in st["translations"].items():
-                if tr.get("status") == "restricted_external_permission":
-                    rf = tr.get("restricted_file")
-                    if rf:
-                        restricted_refs.append((str(path), pid, rf, [sid]))
+                if tr.get("status") == "third_party_permission":
+                    tf = tr.get("third_party_file")
+                    if tf:
+                        third_party_refs.append((str(path), pid, tf, [sid]))
 
             for n_idx, note in enumerate(st.get("stanza_notes", [])):
                 check_sources(f"{path}: {sid}.stanza_notes[{n_idx}]", note["sources"], works, errors)
@@ -255,16 +255,22 @@ def validate_repo(root: pathlib.Path = ROOT, require_complete: bool = False) -> 
 
         known_poems[pid] = stanza_ids
 
-    # Restricted translations
-    restricted_dir = root / "restricted"
-    restricted_files = sorted(restricted_dir.glob("*.yaml")) if restricted_dir.is_dir() else []
-    restricted_map: dict[str, dict[str, Any]] = {}
-    for path in restricted_files:
+    # Third-party translations
+    third_party_dir = root / "third-party"
+    third_party_files = sorted(third_party_dir.glob("*.yaml")) if third_party_dir.is_dir() else []
+    third_party_map: dict[str, dict[str, Any]] = {}
+    for path in third_party_files:
         data = load_yaml(path, errors)
-        if data is None or not check_schema(path, restricted_schema, data, errors):
+        if data is None or not check_schema(path, third_party_schema, data, errors):
             continue
-        rel = f"restricted/{path.name}"
-        restricted_map[rel] = data
+        for req_field in ("credit", "source_url", "rights"):
+            val = data.get(req_field)
+            if not isinstance(val, str) or not val.strip():
+                errors.append(f"{path}: missing or empty required '{req_field}'")
+        if data.get("open_licence") is not False:
+            errors.append(f"{path}: open_licence must be false for third-party translations")
+        rel = f"third-party/{path.name}"
+        third_party_map[rel] = data
         if data["poem_id"] in known_poems:
             expected_stanzas = set(known_poems[data["poem_id"]])
             got_stanzas = {s["stanza_id"] for s in data["stanzas"]}
@@ -275,17 +281,17 @@ def validate_repo(root: pathlib.Path = ROOT, require_complete: bool = False) -> 
             if extra:
                 errors.append(f"{path}: unknown stanza ids {extra}")
 
-    for src_path, pid, rf, sids in restricted_refs:
-        if rf not in restricted_map:
-            errors.append(f"{src_path}: referenced restricted_file '{rf}' not found or invalid")
+    for src_path, pid, tf, sids in third_party_refs:
+        if tf not in third_party_map:
+            errors.append(f"{src_path}: referenced third_party_file '{tf}' not found or invalid")
             continue
-        rdata = restricted_map[rf]
-        if rdata["poem_id"] != pid:
-            errors.append(f"{src_path}: restricted_file '{rf}' has poem_id '{rdata['poem_id']}' != '{pid}'")
-        got_stanzas = {s["stanza_id"] for s in rdata["stanzas"]}
+        tdata = third_party_map[tf]
+        if tdata["poem_id"] != pid:
+            errors.append(f"{src_path}: third_party_file '{tf}' has poem_id '{tdata['poem_id']}' != '{pid}'")
+        got_stanzas = {s["stanza_id"] for s in tdata["stanzas"]}
         for sid in sids:
             if sid not in got_stanzas:
-                errors.append(f"{src_path}: restricted_file '{rf}' missing stanza '{sid}'")
+                errors.append(f"{src_path}: third_party_file '{tf}' missing stanza '{sid}'")
 
     # Kennings
     kennings_dir = root / "kennings"
