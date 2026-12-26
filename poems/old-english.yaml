@@ -97,7 +97,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography with macrons and margin rune name supplied"
     translations:
       en:
-        text: "The aurochs is fierce and horned high above, a very dangerous beast; it fights with its horns, a renowned rover of the moorland: that is a bold creature."
+        text: "The aurochs is fierce and horned high above, a very dangerous beast; it duels using its horns, a renowned rover of the moorland: that is a bold creature."
         status: unreviewed_wurda_translation
         uncertain: false
         note: "Hickes prints 'mæne' ('wicked, mean' or misreading/error for 'mære', 'famous, mighty'). Normalised keeps standard emendation 'mǣre'."
@@ -130,7 +130,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography; Hickes prints 'anfen-gys' for 'anfeng is'"
     translations:
       en:
-        text: "The thorn is exceedingly sharp; for every thane it is an evil thing to grasp, immeasurably cruel to anyone who lies down among them."
+        text: "Thorn is sharply pointed; for every thane it is an evil thing to grasp, immeasurably cruel to anyone who lies down among them."
         status: unreviewed_wurda_translation
         uncertain: false
         note: "Hickes prints 'anfen-gys' for 'anfeng is' ('taking hold / grasping is')."
@@ -312,7 +312,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography with macrons"
     translations:
       en:
-        text: "Need is tight in the chest; yet it often turns into help and into salvation alike for the children of men, if they listen to it beforehand."
+        text: "Need is tight in the chest; yet it often turns into help and into salvation alike for human offspring, if they listen to it beforehand."
         status: unreviewed_wurda_translation
         uncertain: false
         note: "'niþa bearnum' literally 'children of men/mortals'; 'gehwæþre' means 'each/both/nevertheless'."
@@ -362,7 +362,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography; Hickes abbreviates 'ðonne' as 'ðon'"
     translations:
       en:
-        text: "The harvest year is the hope of people, when God, the holy king of heaven, lets the earth give bright fruits to the wealthy and the needy."
+        text: "The harvest year is the hope of people, since God, heaven's holy ruler, lets the earth give bright fruits to the wealthy and the needy."
         status: unreviewed_wurda_translation
         uncertain: false
         note: "'beornum' ('nobles, men, warriors') contrasts with 'ðearfum' ('the poor, needy')."
@@ -387,7 +387,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography; Hickes prints 'treop' for 'treoƿ' (wynn/p confusion) and 'ƿynan' for 'ƿyn' or 'ƿynna'"
     translations:
       en:
-        text: "The yew is a tree rough on the outside, hard, fast in the earth, a keeper of fire, propped beneath by roots, a joy on the homeland."
+        text: "Yew grows rough outside, a hard tree, fast in the earth, a keeper of fire, propped beneath by roots, a joy on the homeland."
         status: unreviewed_wurda_translation
         uncertain: true
         note: "Hickes prints 'treop' (common confusion of wynn and p) and 'ƿynan' (unclear inflection for 'wyn', 'joy'). 'hyrde fyres' ('keeper/shepherd of fire') refers either to long-burning yew wood or to fire-sticks."
@@ -545,7 +545,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography with macrons"
     translations:
       en:
-        text: "The horse is a joy to princes before the nobles, a steed proud in its hooves, where heroes, rich upon horseback, trade words around it; and it is always a comfort to the restless."
+        text: "A horse delights princes before the nobles, a steed proud in its hooves, where heroes, rich upon horseback, trade words around it; and it is always a comfort to the restless."
         status: unreviewed_wurda_translation
         uncertain: false
     manuscript_basis: "Cotton MS Otho B.x, via Hickes 1705, p. 135"
@@ -619,7 +619,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography; 'oþ' ('until/when'), 'eft' ('again/back')"
     translations:
       en:
-        text: "Men among the East-Danes first beheld Ing, until he crossed the sea again with his cart rolling behind. That is what the Heardings called that hero."
+        text: "Warriors among the East-Danes first beheld Ing, until he crossed the sea again with his cart rolling behind. That is what the Heardings called that hero."
         status: unreviewed_wurda_translation
         uncertain: true
         note: "The exact sense of 'wæn æfter ran' ('a wagon/wain ran after') and the identity of the 'Heardingas' remain debated in scholarship."
@@ -644,7 +644,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography; Hickes prints 'on blode' (metathesis for 'on bolde', 'in a dwelling')"
     translations:
       en:
-        text: "A homeland is very dear to every person, if they may enjoy what is right and fitting there in their dwelling, most often in prosperity."
+        text: "A homeland stays deeply dear to every person, if they may enjoy what is right and fitting there in their dwelling, most often in prosperity."
         status: unreviewed_wurda_translation
         uncertain: true
         note: "Page image clearly prints 'on blode bleadum oftast'; 'blode' is commonly emended to 'bolde' ('in a hall/dwelling'), though literally it reads 'in blood' if unemended."

@@ -94,7 +94,7 @@ stanzas:
       normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
     translations:
       en:
-        text: "Wealth is strife among kinsfolk, beacon of the sea, and path of the grave-fish (serpent)."
+        text: "Wealth brings strife to kin, a sea-beacon, and a grave-fish's path."
         status: unreviewed_wurda_translation
         uncertain: false
         note: "Gold in mythic poetry is called 'fire/beacon of the sea' and 'path/bed of the serpent (Fafnir)'."
@@ -204,7 +204,7 @@ stanzas:
       normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
     translations:
       en:
-        text: "Thurs is torment of women, dweller of cliffs, and husband of a giantess."
+        text: "Thurs is women's torment, rock-dweller, and a giantess's spouse."
         status: unreviewed_wurda_translation
         uncertain: true
         note: "Wimmer (p. 283, n. 3a) interprets þurs in line 1 as the runic sign/stave causing torment, and in lines 2-3 as 'giant'. Varðrúnar (lit. 'guardian-rune' or giantess name) is partly indistinct in AM 687 d 4to."
@@ -498,7 +498,7 @@ stanzas:
       normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
     translations:
       en:
-        text: "Ice is bark of the river, roof of the wave, and danger to doomed men."
+        text: "Ice is river-bark, wave's canopy, and peril for doomed men."
         status: unreviewed_wurda_translation
         uncertain: false
     stanza_notes:

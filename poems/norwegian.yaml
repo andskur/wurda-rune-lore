@@ -113,7 +113,7 @@ stanzas:
       normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
     translations:
       en:
-        text: "Slag (dross) comes from bad iron; the reindeer often runs over frozen snow."
+        text: "Slag comes out of poor iron; often a reindeer crosses frozen snow."
         status: unreviewed_wurda_translation
         uncertain: true
         note: "Wimmer (pp. 276-277, n. 2a) cites Jon Olafsson that Icelandic úr meant 'slag, iron-dross' (compare úrt járn), whereas in other contexts úr means 'drizzle/rain'."
