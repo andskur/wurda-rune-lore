@@ -1,7 +1,6 @@
 source_group: icelandic-rune-poem
 source_kind: poem_stanza
-description: All 48 expressions (three per stanza) from the Icelandic rune poem as edited in Wimmer 1887,
-  pp. 282-286 (AM 687 d 4to p. 2 base text).
+description: All 48 expressions (three per stanza) from the Icelandic rune poem as edited in Wimmer 1887, pp. 282-286 (AM 687 d 4to p. 2 base text).
 classification_rule_ref: docs/decisions.md#kenning-vs-description-rule
 items:
 - id: icelandic.1.1
@@ -12,8 +11,8 @@ items:
     edition: frænda róg
     normalised: frænda róg
     manuscript: AM 687 d 4to, p. 2
-  kind: description
-  kind_doubtful: true
+  kind: kenning
+  kind_doubtful: false
   translations:
     en:
       literal: strife of kinsfolk
@@ -34,8 +33,7 @@ items:
   sources:
   - work_id: wimmer-1887
     locator: p. 282, stanza 1
-  kind_note: 'Genitive noun + abstract noun (''strife of kinsfolk''): states what wealth causes rather
-    than substituting a metaphorical base-word; borderline between metonymic kenning and description.'
+  kind_note: 'Two nouns (genitive plural frænda + róg): ''strife of kinsfolk'', where róg is not a plain name for wealth.'
 - id: icelandic.1.2
   source_kind: poem_stanza
   stanza_id: icelandic.1
@@ -144,7 +142,7 @@ items:
     normalised: skara þverrir
     manuscript: AM 687 d 4to, p. 2
   kind: kenning
-  kind_doubtful: true
+  kind_doubtful: false
   translations:
     en:
       literal: reducer of ice-crusts
@@ -165,8 +163,7 @@ items:
   sources:
   - work_id: wimmer-1887
     locator: p. 282, stanza 2
-  kind_note: Agent-noun base-word ('diminisher/reducer') + genitive ('of ice-crusts'); functions as a
-    poetic circumlocution, though close to literal action.
+  kind_note: Agent-noun base-word ('diminisher/reducer') + genitive ('of ice-crusts'); functions as a poetic circumlocution, though close to literal action.
 - id: icelandic.2.3
   source_kind: poem_stanza
   stanza_id: icelandic.2
@@ -175,8 +172,8 @@ items:
     edition: hirðis hatr
     normalised: hirðis hatr
     manuscript: AM 687 d 4to, p. 2
-  kind: description
-  kind_doubtful: true
+  kind: kenning
+  kind_doubtful: false
   translations:
     en:
       literal: hatred of the herdsman
@@ -197,8 +194,7 @@ items:
   sources:
   - work_id: wimmer-1887
     locator: p. 282, stanza 2
-  kind_note: States the herdsman's hostility toward drizzle rather than substituting a metaphorical referent;
-    borderline with metonymic kenning.
+  kind_note: 'Two nouns (genitive singular hirðis + hatr): ''hatred of the herdsman'', where hatr is not a plain name for rain/drizzle.'
 - id: icelandic.3.1
   source_kind: poem_stanza
   stanza_id: icelandic.3
@@ -207,8 +203,8 @@ items:
     edition: kvenna kvǫl
     normalised: kvenna kvǫl
     manuscript: AM 687 d 4to, p. 2
-  kind: description
-  kind_doubtful: true
+  kind: kenning
+  kind_doubtful: false
   translations:
     en:
       literal: torment of women
@@ -229,8 +225,7 @@ items:
   sources:
   - work_id: wimmer-1887
     locator: p. 283, stanza 3
-  kind_note: 'Genitive + abstract noun (''torment of women''): describes what þurs causes (Wimmer reads
-    þurs as the magical rune-stave here) without metaphorical base-word shift.'
+  kind_note: 'Two nouns (genitive plural kvenna + kvǫl): ''torment of women'', where kvǫl is not a plain name for a giant (þurs).'
 - id: icelandic.3.2
   source_kind: poem_stanza
   stanza_id: icelandic.3
@@ -297,7 +292,7 @@ items:
     normalised: aldingautr
     manuscript: AM 687 d 4to, p. 2
   kind: description
-  kind_doubtful: true
+  kind_doubtful: false
   translations:
     en:
       literal: ancient Gaut (Odin)
@@ -309,8 +304,7 @@ items:
   sources:
   - work_id: wimmer-1887
     locator: p. 283, stanza 4
-  kind_note: Traditional compound heiti/by-name for Odin ('ancient Gaut'); lacks a separate determinant
-    shifting the literal base-word.
+  kind_note: 'By-name / compound epithet (''ancient Gaut'') for Odin: description under the two-noun rule.'
 - id: icelandic.4.2
   source_kind: poem_stanza
   stanza_id: icelandic.4
@@ -447,8 +441,8 @@ items:
     edition: jórs erfiði
     normalised: jórs erfiði
     manuscript: AM 687 d 4to, p. 2
-  kind: description
-  kind_doubtful: true
+  kind: kenning
+  kind_doubtful: false
   translations:
     en:
       literal: toil of the horse
@@ -469,8 +463,7 @@ items:
   sources:
   - work_id: wimmer-1887
     locator: p. 283, stanza 5
-  kind_note: 'Genitive + noun (''toil of the horse''): literally describes riding''s effect on the horse,
-    though formatted like a two-part rune kenning.'
+  kind_note: 'Two nouns (genitive singular jórs + erfiði): ''toil of the horse'', where erfiði is not a plain name for riding.'
 - id: icelandic.6.1
   source_kind: poem_stanza
   stanza_id: icelandic.6
@@ -479,8 +472,8 @@ items:
     edition: barna bǫl
     normalised: barna bǫl
     manuscript: AM 687 d 4to, p. 2
-  kind: description
-  kind_doubtful: true
+  kind: kenning
+  kind_doubtful: false
   translations:
     en:
       literal: harm of children
@@ -501,8 +494,7 @@ items:
   sources:
   - work_id: wimmer-1887
     locator: p. 283, stanza 6
-  kind_note: 'Genitive + abstract noun (''harm of children''): direct statement of affliction, borderline
-    with metonymic kenning.'
+  kind_note: 'Two nouns (genitive plural barna + bǫl): ''harm of children'', where bǫl is not a plain name for an ulcer (kaun).'
 - id: icelandic.6.2
   source_kind: poem_stanza
   stanza_id: icelandic.6
@@ -588,7 +580,7 @@ items:
   sources:
   - work_id: wimmer-1887
     locator: p. 284, stanza 7
-  kind_note: 'Adjective + noun compound (''cold grain''): plain description of hail.'
+  kind_note: 'Adjective + noun compound (''cold grain''): description under the two-noun rule.'
 - id: icelandic.7.2
   source_kind: poem_stanza
   stanza_id: icelandic.7
@@ -598,7 +590,7 @@ items:
     normalised: krapadrífa
     manuscript: AM 687 d 4to, p. 2
   kind: description
-  kind_doubtful: false
+  kind_doubtful: true
   translations:
     en:
       literal: driving sleet
@@ -613,7 +605,7 @@ items:
   sources:
   - work_id: wimmer-1887
     locator: p. 284, stanza 7
-  kind_note: 'Compound noun (''sleet-shower''): literal meteorological description.'
+  kind_note: Compound noun ('driving sleet') whose base word drífa plainly names falling sleet/precipitation; kept doubtful because krap ('slush') is a noun.
 - id: icelandic.7.3
   source_kind: poem_stanza
   stanza_id: icelandic.7
@@ -652,8 +644,8 @@ items:
     edition: þýjar þrá
     normalised: þýjar þrá
     manuscript: AM 687 d 4to, p. 2
-  kind: description
-  kind_doubtful: true
+  kind: kenning
+  kind_doubtful: false
   translations:
     en:
       literal: grief of a bondwoman
@@ -677,7 +669,7 @@ items:
   sources:
   - work_id: wimmer-1887
     locator: p. 284, stanza 8
-  kind_note: 'Genitive + abstract noun (''grief of a bondwoman''): literal condition associated with bondage/need.'
+  kind_note: 'Two nouns (genitive singular þýjar + þrá): ''grief of a bondwoman'', where þrá is not a plain name for need/bondage.'
 - id: icelandic.8.2
   source_kind: poem_stanza
   stanza_id: icelandic.8
@@ -805,8 +797,8 @@ items:
     edition: feigra manna fár
     normalised: feigra manna fár
     manuscript: AM 687 d 4to, p. 2
-  kind: description
-  kind_doubtful: true
+  kind: kenning
+  kind_doubtful: false
   translations:
     en:
       literal: danger of doomed men
@@ -833,8 +825,7 @@ items:
   sources:
   - work_id: wimmer-1887
     locator: p. 284, stanza 9
-  kind_note: Literal statement ('danger to doomed men'), though structured with genitive modifier like
-    a kenning.
+  kind_note: 'Noun phrase with genitive plural determinant (feigra manna + fár): ''peril of doomed men'', where fár is not a plain name for ice.'
 - id: icelandic.10.1
   source_kind: poem_stanza
   stanza_id: icelandic.10
@@ -843,8 +834,8 @@ items:
     edition: gumna góði
     normalised: gumna góði
     manuscript: AM 687 d 4to, p. 2
-  kind: description
-  kind_doubtful: true
+  kind: kenning
+  kind_doubtful: false
   translations:
     en:
       literal: blessing of people
@@ -865,8 +856,7 @@ items:
   sources:
   - work_id: wimmer-1887
     locator: p. 285, stanza 10
-  kind_note: 'Genitive + noun (''blessing/profit of people''): plain characterization rather than metaphorical
-    substitution.'
+  kind_note: 'Two nouns (genitive plural gumna + góði): ''blessing of people'', where góði is not a plain name for a harvest year.'
 - id: icelandic.10.2
   source_kind: poem_stanza
   stanza_id: icelandic.10
@@ -1206,8 +1196,8 @@ items:
     edition: manns gaman
     normalised: manns gaman
     manuscript: AM 687 d 4to, p. 2
-  kind: description
-  kind_doubtful: true
+  kind: kenning
+  kind_doubtful: false
   translations:
     en:
       literal: joy of a person
@@ -1228,8 +1218,7 @@ items:
   sources:
   - work_id: wimmer-1887
     locator: p. 286, stanza 14
-  kind_note: Proverbial genitive phrase ('joy of a person', echoing Havamal 47b); literal characterization
-    rather than metaphorical substitution.
+  kind_note: 'Two nouns (genitive singular manns + gaman): ''joy of a person'', where gaman is not a plain name for a person (maðr).'
 - id: icelandic.14.2
   source_kind: poem_stanza
   stanza_id: icelandic.14
@@ -1239,7 +1228,7 @@ items:
     normalised: moldar auki
     manuscript: AM 687 d 4to, p. 2
   kind: kenning
-  kind_doubtful: true
+  kind_doubtful: false
   translations:
     en:
       literal: increase of earth's dust
@@ -1260,8 +1249,7 @@ items:
   sources:
   - work_id: wimmer-1887
     locator: p. 286, stanza 14
-  kind_note: Poetic circumlocution ('increase of earth/dust'); literal sense borders on description, but
-    traditional rune-poem usage treats it as a kenning.
+  kind_note: Poetic circumlocution ('increase of earth/dust'); literal sense borders on description, but traditional rune-poem usage treats it as a kenning.
 - id: icelandic.14.3
   source_kind: poem_stanza
   stanza_id: icelandic.14
@@ -1328,8 +1316,8 @@ items:
     edition: víðr ketill
     normalised: víðr ketill
     manuscript: AM 687 d 4to, p. 2
-  kind: kenning
-  kind_doubtful: true
+  kind: description
+  kind_doubtful: false
   translations:
     en:
       literal: broad cauldron
@@ -1350,8 +1338,7 @@ items:
   sources:
   - work_id: wimmer-1887
     locator: p. 286, stanza 15
-  kind_note: Used metaphorically for a body of water / hot spring (Wimmer p. 286, n. 15b), though phrased
-    as adjective + noun rather than genitive kenning.
+  kind_note: 'Adjective + noun (''broad cauldron''): a metaphor, classified as description under the two-noun rule.'
 - id: icelandic.15.3
   source_kind: poem_stanza
   stanza_id: icelandic.15
@@ -1440,8 +1427,7 @@ items:
   sources:
   - work_id: wimmer-1887
     locator: p. 286, stanza 16
-  kind_note: 'Adjective + noun (''brittle iron''): plain description of the secondary meaning ''slag/fragile
-    iron''.'
+  kind_note: 'Adjective + noun (''brittle iron''): plain description of the secondary meaning ''slag/fragile iron''.'
 - id: icelandic.16.3
   source_kind: poem_stanza
   stanza_id: icelandic.16

@@ -72,7 +72,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography with macrons and margin rune name supplied as opening word"
     translations:
       en:
-        text: "Money comforts every mortal; still, anyone wishing to win standing with the Lord must give it out generously."
+        text: "Wealth is a comfort to every person; yet every person must share it freely, if they wish to gain glory before the Lord."
         status: unreviewed_wurda_translation
         uncertain: false
         note: "Literally 'gain of judgement/renown before the Lord' (domes hleotan)."
@@ -97,7 +97,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography with macrons and margin rune name supplied"
     translations:
       en:
-        text: "The aurochs is fierce and horned high above, a very dangerous beast; it duels using its horns, a renowned rover of the moorland: that is a bold creature."
+        text: "The aurochs is fierce and high-horned, a very dangerous beast; it fights with its horns, a famous moor-stepper: that is a bold creature."
         status: unreviewed_wurda_translation
         uncertain: false
         note: "Hickes prints 'mæne' ('wicked, mean' or misreading/error for 'mære', 'famous, mighty'). Normalised keeps standard emendation 'mǣre'."
@@ -130,7 +130,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography; Hickes prints 'anfen-gys' for 'anfeng is'"
     translations:
       en:
-        text: "Thorn is sharply pointed; for every thane it is an evil thing to grasp, immeasurably cruel to anyone who lies down among them."
+        text: "The thorn is exceedingly sharp; for every thane it is an evil thing to grasp, immeasurably cruel to anyone who rests among them."
         status: unreviewed_wurda_translation
         uncertain: false
         note: "Hickes prints 'anfen-gys' for 'anfeng is' ('taking hold / grasping is')."
@@ -155,7 +155,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography; Latin ōs 'mouth' punned with OE ōs 'god'"
     translations:
       en:
-        text: "Mouth (or god) starts all speech; it props up wisdom, consoles counselors, and brings each noble ease and expectation."
+        text: "Mouth (or god) is the source of all speech, a support of wisdom and comfort of counsellors, and for every noble ease and hope."
         status: unreviewed_wurda_translation
         uncertain: true
         note: "The poem's author uses the Latin meaning 'mouth' (ōs) for the Old English rune name ōs ('god, one of the Æsir')."
@@ -180,7 +180,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography; 'on recyde' ('in the hall') contrasts with riding outdoors"
     translations:
       en:
-        text: "Riding seems easy in the hall to every warrior, yet very strenuous for the one who sits upon a mighty-hard steed over the mile-long paths."
+        text: "Riding is soft (easy) in the hall to every warrior, and very vigorous for the one who sits upon a mighty-hard horse over the mile-long paths."
         status: unreviewed_wurda_translation
         uncertain: false
         note: "Literally 'soft and very swift/vigorous'; the sense of swiþhwæt in contrast to sefte is debated ('very active/vigorous/hardy')."
@@ -205,7 +205,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography with macrons"
     translations:
       en:
-        text: "All living beings recognize the pine-torch by its blazing light, shining clearly; most often it burns inside where rulers sleep."
+        text: "The torch is known to every living person by its fire, pale and bright; it burns most often inside where princes rest."
         status: unreviewed_wurda_translation
         uncertain: false
         note: "OE blac is ambiguous between blāc ('bright, shining, pale') and blæc ('black'). In context with beorhtlic ('bright'), 'pale/bright' is meant."
@@ -288,7 +288,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography with macrons"
     translations:
       en:
-        text: "Hail is the whitest seed-grain; it spins from heaven's upper air, wind-gusts drive it around, and later it melts into water."
+        text: "Hail is the whitest of grains; it whirls from heaven's air, gusts of wind toss it about, and afterwards it turns into water."
         status: unreviewed_wurda_translation
         uncertain: false
     manuscript_basis: "Cotton MS Otho B.x, via Hickes 1705, p. 135"
@@ -312,7 +312,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography with macrons"
     translations:
       en:
-        text: "Need is tight in the chest; yet it often turns into help and into salvation alike for human offspring, if they listen to it beforehand."
+        text: "Need is tight on the chest; yet it often becomes a help and salvation alike for the children of men, if they heed it in time."
         status: unreviewed_wurda_translation
         uncertain: false
         note: "'niþa bearnum' literally 'children of men/mortals'; 'gehwæþre' means 'each/both/nevertheless'."
@@ -337,7 +337,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography; Hickes prints 'ofer cealdunge metum' for 'oferceald, ungemetum' and 'ge poruht' (p/wynn confusion for 'geworuht')"
     translations:
       en:
-        text: "Ice feels intensely cold and slick past measure; it gleams transparent like glass, rivaling gemstones, a floor built by frost, lovely to look at."
+        text: "Ice is intensely cold and immeasurably slippery; it gleams clear as glass, most like gems, a floor wrought by frost, fair to look upon."
         status: unreviewed_wurda_translation
         uncertain: false
         note: "Page image clearly prints the mis-divided words 'ofer cealdunge metum'."
@@ -362,7 +362,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography; Hickes abbreviates 'ðonne' as 'ðon'"
     translations:
       en:
-        text: "The harvest year is the hope of people, since God, heaven's holy ruler, lets the earth give bright fruits to the wealthy and the needy."
+        text: "The harvest year is the hope of people, when God, the holy king of heaven, lets the earth give bright fruits to the wealthy and the needy."
         status: unreviewed_wurda_translation
         uncertain: false
         note: "'beornum' ('nobles, men, warriors') contrasts with 'ðearfum' ('the poor, needy')."
@@ -387,7 +387,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography; Hickes prints 'treop' for 'treoƿ' (wynn/p confusion) and 'ƿynan' for 'ƿyn' or 'ƿynna'"
     translations:
       en:
-        text: "Yew grows rough outside, a hard tree, fast in the earth, a keeper of fire, propped beneath by roots, a joy on the homeland."
+        text: "The yew is a tree rough on the outside, hard, fast in the earth, a keeper of fire, supported beneath by roots, a joy in the homeland."
         status: unreviewed_wurda_translation
         uncertain: true
         note: "Hickes prints 'treop' (common confusion of wynn and p) and 'ƿynan' (unclear inflection for 'wyn', 'joy'). 'hyrde fyres' ('keeper/shepherd of fire') refers either to long-burning yew wood or to fire-sticks."
@@ -461,7 +461,7 @@ stanzas:
         rune_in_source: "ᛋ"
         rune_name_in_source: "sigel"
         unmapped_reason: null
-        note: "Margin shows Latin value 's' and rune name 'sigel'."
+        note: "Literally 'when they carry it (hine feriaþ) over the fish's bath', often rendered as 'when they journey/make their way' over the sea."
     text:
       edition: "se mannum symble biþ on hihte ðonn hi hine feriaþ ofer fisces beþ oþ hi brim hengest bringeþ to lande :."
       edition_label: "Hickes 1705, p. 135"
@@ -470,7 +470,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography; 'se mannum' in Hickes is read as 'sēmannum' ('for seamen'), and 'oþ' as 'oþ' ('until')"
     translations:
       en:
-        text: "The sun is always a hope for seafarers, when they carry it over the fish's bath, until the sea-steed brings them to land."
+        text: "The sun is always a hope for seafarers, when they journey over the fish's bath, until the sea-steed brings them to land."
         status: unreviewed_wurda_translation
         uncertain: true
         note: "Hickes prints 'se mannum' ('to seamen' when joined as 'semannum'). 'hine feriaþ' ('carry/guide it' or 'journey by it') is grammatically puzzling for the sun, leading Kemble (1840) to guess 'sail' (segl); modern scholars generally take sigel as 'sun' with confusion between sigel and segl."
@@ -486,7 +486,7 @@ stanzas:
         rune_in_source: "ᛏ"
         rune_name_in_source: "tir"
         unmapped_reason: null
-        note: "Margin shows Latin value 't' and rune name 'tir'."
+        note: "Old English 'tācna sum' literally means 'one of the signs' (frequently interpreted as a star or constellation, e.g. the Pole Star or Tiw's sign, though the poem itself does not say 'star')."
     text:
       edition: "biþ tacna sum healdeð tryƿa ƿel. ƿiþ æþelingas a biþ onfærylde. ofer nihta genipu. næfre sƿiceþ :."
       edition_label: "Hickes 1705, p. 135"
@@ -495,7 +495,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography with macrons"
     translations:
       en:
-        text: "Tir counts among the stars; it stays loyal to princes, keeps moving above night's clouds, and never lets down."
+        text: "Tir is one of the signs; it keeps faith well with princes, is always on its course above the clouds of night, and never fails."
         status: unreviewed_wurda_translation
         uncertain: true
         note: "Whether 'tir' here means a star/planet/constellation named after the god Tiw (ON Týr) or 'glory' applied to a guiding star is debated; it is clearly treated as a heavenly sign ('tacna sum')."
@@ -545,7 +545,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography with macrons"
     translations:
       en:
-        text: "A horse delights princes before the nobles, a steed proud in its hooves, where heroes, rich upon horseback, trade words around it; and it is always a comfort to the restless."
+        text: "The horse is the joy of princes before the nobles, a steed proud on its hooves, where rich heroes on horseback exchange words about it; and it is always a comfort to the restless."
         status: unreviewed_wurda_translation
         uncertain: false
     manuscript_basis: "Cotton MS Otho B.x, via Hickes 1705, p. 135"
@@ -619,7 +619,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography; 'oþ' ('until/when'), 'eft' ('again/back')"
     translations:
       en:
-        text: "Warriors among the East-Danes first beheld Ing, until he crossed the sea again with his cart rolling behind. That is what the Heardings called that hero."
+        text: "Ing was first seen by men among the East-Danes, until afterwards he departed again over the wave; his wagon ran after him. Thus the Heardings named that hero."
         status: unreviewed_wurda_translation
         uncertain: true
         note: "The exact sense of 'wæn æfter ran' ('a wagon/wain ran after') and the identity of the 'Heardingas' remain debated in scholarship."
@@ -644,7 +644,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography; Hickes prints 'on blode' (metathesis for 'on bolde', 'in a dwelling')"
     translations:
       en:
-        text: "A homeland stays deeply dear to every person, if they may enjoy what is right and fitting there in their dwelling, most often in prosperity."
+        text: "A homeland is very dear to every person, if they may enjoy what is right and fitting there in their dwelling, most often in prosperity."
         status: unreviewed_wurda_translation
         uncertain: true
         note: "Page image clearly prints 'on blode bleadum oftast'; 'blode' is commonly emended to 'bolde' ('in a hall/dwelling'), though literally it reads 'in blood' if unemended."
@@ -692,7 +692,7 @@ stanzas:
         rune_in_source: "ᚪ"
         rune_name_in_source: "ac"
         unmapped_reason: null
-        note: "Margin shows Latin value 'a' and rune name 'ac'."
+        note: "Acorns fattened swine as meat ('fodder of flesh') for people. 'Æþele trēowe' plays on Old English 'trēow' ('tree' and 'faith/trustworthiness'), referring to an oaken ship surviving the sea."
     text:
       edition: "byþ on eorþan. elda bearnum. flæsces fodor fereþ gelome ofer ganotes bæþ garsecg fandaþ. hƿæþer ac hæbbe æþele treoƿe :."
       edition_label: "Hickes 1705, p. 135"
@@ -701,7 +701,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography with macrons"
     translations:
       en:
-        text: "Earth grows oak trees that feed human livestock with acorns; often oak timber crosses the seabird's pool, where the sea tests whether it holds true."
+        text: "The oak is on earth fodder of flesh for the children of men; often it travels over the gannet's bath; the ocean tests whether the oak keeps noble faith."
         status: unreviewed_wurda_translation
         uncertain: false
         note: "Acorns fattened swine ('food of flesh'); oak timber built ships tested by the sea."
@@ -751,7 +751,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography; close-up inspection confirms Hickes prints 'geacepa' (c/t and p/w misprints for 'geateƿa')"
     translations:
       en:
-        text: "The bow brings delight and pride to princes and nobles alike; it looks good carried on horseback, stays steady while riding, and serves as battle equipment."
+        text: "The bow (yr) is a joy and honour to every prince and noble; it is fair on a horse, reliable on a journey, a piece of battle-gear."
         status: unreviewed_wurda_translation
         uncertain: true
         note: "The exact sense of OE ȳr is disputed (usually 'bow' from yew-wood, compare ON ýr, though 'saddle' or 'horn' have also been proposed). Translated 'bow' provisionally here."
@@ -775,7 +775,7 @@ stanzas:
         rune_in_source: "ᛡ"
         rune_name_in_source: "io / iar"
         unmapped_reason: "Hickes prints the star-shaped rune U+16E1 (ᛡ) with marginal labels 'io' and 'iar' for this stanza (traditionally called Ior). wurda-alphabet maps U+16E1 to fu.ger and has no separate fu.ior letter id."
-        note: "Margin shows Latin value 'io' and rune name 'io / iar' above/beside the star rune ᛡ."
+        note: "Probably the eel, beaver, or another amphibious river creature; 'ēafixa' is genitive plural ('one of the river-fishes')."
     text:
       edition: "byþ ea fixa. and ðeah abruceþ. fodres onfaldan. hafaþ fægerne eard. ƿætre beƿorpen. ðær he ƿynnum leofaþ :."
       edition_label: "Hickes 1705, p. 135"
@@ -784,7 +784,7 @@ stanzas:
       normalised_basis: "Standard Old English poetic orthography; Hickes prints 'abruceþ' for 'ā brūceþ' and 'onfaldan' for 'on faldan' ('on the fold/land')"
     translations:
       en:
-        text: "The river creature belongs with freshwater fish, yet always feeds on dry ground; it keeps a pleasant home ringed by water, living happily there."
+        text: "Ior is a river-fish (or one of the river-fishes), and yet always takes food on land; it has a fair home surrounded by water, where it lives in joy."
         status: unreviewed_wurda_translation
         uncertain: true
         note: "The name ior / iar is uncertain and appears only in late rune lists and this poem (often interpreted as 'eel', 'beaver', or 'newt' from the clue that it eats on land yet lives in water)."

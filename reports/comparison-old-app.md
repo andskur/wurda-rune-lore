@@ -29,7 +29,7 @@ All 29 stanzas were re-transcribed visually from Hickes 1705 p. 135 (leaf `n224`
 - **Rune mappings**: Stanzas 1-27 and 29 map to `fu.*`. The old app omits `runes` entirely on stanzas 25-29 (`ac`, `æsc`, `yr`, `ior`, `ear`).
 - **Transposed margin labels**: Hickes transposes `d` and `m` marginalia on stanzas 20 (`mann`) and 24 (`dæg`), recorded in `poems/old-english.yaml`.
 - **Preserved Hickes print spellings** (versus silent normalization in the old app): `mæne`, `anfen-gys`, `ne bruceþ`, `ofer cealdunge metum`, `ge poruht` (verified on close-up crop), `treop`, `plancum`, `seccard` (for `secg eard`, per Wimmer 1887 p. 132), `se mannum`, `on blode`, `fyrd geacepa`, `ceoran`. Note also that Hickes's marginal rune names may have been supplied separately from the burned manuscript.
-- **Translation independence**: All 29 English translations are new Wurda translations marked `unreviewed_wurda_translation`, verified locally with `scripts/check_similarity.py` against both Dickins 1915 and the old app (zero substantive overlaps above threshold).
+- **Translation independence**: All 29 English translations are new Wurda translations marked `unreviewed_wurda_translation`, checked locally with `scripts/check_similarity.py` against Dickins 1915 and the old app; plain literal phrasing is kept whenever accuracy requires it.
 
 ### Per-stanza Old English check
 
@@ -70,7 +70,7 @@ Settled from Wimmer 1887 pp. 275-280 (leaves `n302`-`n307`). All 16 stanzas map 
 - **norwegian.1** (`med.fe`): Wimmer 1887 pp. 276-279; new literal Wurda translation.
 - **norwegian.2** (`med.ur`): old app closely mirrors Dickins wording; rewritten independently, and `meanings/younger-futhark.yaml` marks `yf-lb.ur` disputed.
 - **norwegian.3** (`med.thurs`): Wimmer 1887 pp. 276-279; new literal Wurda translation.
-- **norwegian.4** (`med.os`): old app rune `['ᚨ']` vs Wimmer `ᚮ` (`med.os`); `óss` meaning disputed (`god` vs `river mouth`); see `senra-silva-2010` p. 111.
+- **norwegian.4** (`med.os`): old app rune `['ᚨ']` vs Wimmer `ᚮ` (`med.os`); `óss` means `river mouth` here (vs `god` in Icelandic stanza 4); see Wimmer 1887 p. 276 and note on Senra Silva 2010 p. 111.
 - **norwegian.5** (`med.reid`): Wimmer 1887 pp. 276-279; new literal Wurda translation.
 - **norwegian.6** (`med.kaun`): old app rune `['ᚲ']` vs Wimmer `ᚴ` (`med.kaun`).
 - **norwegian.7** (`med.hagall`): old app rune `['ᚺ']` vs Wimmer `ᚼ` (`med.hagall`).
