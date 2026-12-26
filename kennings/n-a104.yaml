@@ -1,7 +1,15 @@
+# Source scope note: Checked only through Inmaculada Senra Silva (2010, Futhark 1, p. 117),
+# which prints the readings citing Jonna Louis-Jensen (1994, p. 36; opened: false). Neither
+# Norges innskrifter med de yngre runer / Nytt om runer nor Louis-Jensen 1994 was opened
+# directly during collection; the primary runological edition check remains open.
 source_group: n-a104
 source_kind: inscription
-description: Six medieval rune kennings in inscription N A104 (Bo old church, Telemark, Norway) spelling
-  Guðrún (kuþrun). Referenced by id only; no Rundata ODbL text is copied.
+description: >-
+  Six medieval rune kennings in inscription N A104 (Bo old church, Telemark, Norway) spelling
+  Guðrún (kuþrun). Referenced by id only; no Rundata ODbL text is copied. Checked only through
+  Senra Silva (2010, Futhark 1, p. 117), citing Louis-Jensen (1994, p. 36, opened: false); neither
+  Norges innskrifter med de yngre runer nor Louis-Jensen 1994 was opened directly, so the primary
+  runological edition check remains open.
 classification_rule_ref: docs/decisions.md#kenning-vs-description-rule
 items:
 - id: n-a104.1
