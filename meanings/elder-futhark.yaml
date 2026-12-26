@@ -1,0 +1,493 @@
+script_id: elder-futhark
+alphabet_note: Covers all 24 letters of elder-futhark pinned in config/alphabet-letters.yaml. Rune names remain in wurda-alphabet; entries refer only to letter_id. Non-disputed entries are marked reconstructed because no primary Elder Futhark rune poem survives.
+entries:
+- letter_id: elder.fehu
+  status: reconstructed
+  meanings:
+    en:
+      gloss: livestock, cattle, wealth
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/fehu-1
+    gloss_excerpt: livestock, cattle; property, wealth
+  poem_refs: []
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/fehu-1
+  - work_id: wurda-alphabet
+    locator: elder.fehu
+- letter_id: elder.uruz
+  status: disputed
+  meanings:
+    en:
+      gloss: aurochs; or drizzle, rain, water (disputed)
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/uraz-1
+    gloss_excerpt: aurochs
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/ura-1
+    gloss_excerpt: liquid, especially water, urine, rain; wetness
+  poem_refs: []
+  competing_explanations:
+  - proposal: Aurochs (wild ox), reconstructed as Proto-Germanic *ūruz from Old English ūr (Old English Rune Poem stanza 2) and Old Norse úrr.
+    proposed_by: Wolfgang Krause and Herbert Jankuhn (1966); Klaus Duewel (2008)
+    note: Senra Silva notes that the aurochs was little known outside continental forests, which may have encouraged homonym confusion in Scandinavia.
+    sources:
+    - work_id: krause-jankuhn-1966
+      locator: p. 4
+      cited_via: senra-silva-2010
+    - work_id: duwel-2008
+      locator: pp. 7, 198-200
+      cited_via: senra-silva-2010
+    - work_id: senra-silva-2010
+      locator: pp. 109-110
+  - proposal: Light rain, drizzle, wetness, or liquid (*ūrą), reflected in Old Norse úr (Icelandic Rune Poem stanza 2, Swedish Rune Poem stanza 2, and Norwegian inscription N A104).
+    proposed_by: Inmaculada Senra Silva (2010, discussing Nordic witnesses); English Wiktionary contributors
+    note: Also compared with Old Norse úr 'slag, cinders' in the Norwegian Rune Poem stanza 2 (see yf-lb.ur).
+    sources:
+    - work_id: senra-silva-2010
+      locator: pp. 109-110, 117
+    - work_id: wurda-lexicon-gem-pro
+      locator: gem-pro/ura-1
+  sources:
+  - work_id: senra-silva-2010
+    locator: pp. 109-117
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/uraz-1; gem-pro/ura-1
+- letter_id: elder.thurisaz
+  status: disputed
+  meanings:
+    en:
+      gloss: giant, monster; thorn in later English (disputed)
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/thurisaz-1
+    gloss_excerpt: giant; demon; monster
+  poem_refs: []
+  competing_explanations:
+  - proposal: Giant, demon, or monster (*þurisaz), continuing into Old Norse þurs in the Norwegian and Icelandic rune poems and Abecedarium Nordmannicum (thuris).
+    proposed_by: English Wiktionary contributors; Nordic rune-poem tradition
+    sources:
+    - work_id: wurda-lexicon-gem-pro
+      locator: gem-pro/thurisaz-1
+    - work_id: wimmer-1887
+      locator: pp. 276, 281-282
+  - proposal: Thorn (replacement name þorn in the Anglo-Saxon futhorc, avoiding the word for giant/demon in Christian England).
+    proposed_by: Old English Rune Poem witness (Hickes 1705, stanza 3)
+    note: Not usually treated as the Proto-Germanic etymon, but recorded here because the English branch carries a different lexical name for the same rune position.
+    sources:
+    - work_id: hickes-1705
+      locator: p. 135, stanza 3
+    - work_id: en-wiktionary-ang
+      locator: þorn#Old_English
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/thurisaz-1
+  - work_id: hickes-1705
+    locator: p. 135, stanza 3
+- letter_id: elder.ansuz
+  status: reconstructed
+  meanings:
+    en:
+      gloss: god, deity (a member of the Aesir)
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/ansuz-1
+    gloss_excerpt: deity, god
+  poem_refs: []
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/ansuz-1
+  - work_id: krause-jankuhn-1966
+    locator: p. 4
+    cited_via: senra-silva-2010
+  - work_id: duwel-2008
+    locator: pp. 8, 198-200
+    cited_via: senra-silva-2010
+  - work_id: senra-silva-2010
+    locator: p. 111
+- letter_id: elder.raido
+  status: reconstructed
+  meanings:
+    en:
+      gloss: ride, journey
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/raido-1
+    gloss_excerpt: ride, journey
+  poem_refs: []
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/raido-1
+  - work_id: wurda-alphabet
+    locator: elder.raido
+- letter_id: elder.kaunan
+  status: disputed
+  meanings:
+    en:
+      gloss: ulcer, boil, sore; or torch (disputed)
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/kauna-1
+    gloss_excerpt: cheek; jaw; boil, abscess
+  poem_refs: []
+  competing_explanations:
+  - proposal: Ulcer, boil, or sore (*kauną), attested as Old Norse kaun in the Norwegian, Icelandic, and Swedish rune poems and Abecedarium Nordmannicum (chaon).
+    proposed_by: Nordic rune-poem tradition; English Wiktionary contributors
+    sources:
+    - work_id: wurda-lexicon-gem-pro
+      locator: gem-pro/kauna-1
+    - work_id: wimmer-1887
+      locator: pp. 277, 283
+    - work_id: muellenhoff-scherer-1873
+      locator: p. 12, pp. 283-285
+  - proposal: Torch (*kēnaz), reflected in Old English cēn (Old English Rune Poem stanza 6).
+    proposed_by: Old English Rune Poem witness (Hickes 1705, stanza 6)
+    note: Wiktionary derives Old English cēn from West Germanic *kēn and separately notes Proto-Germanic *kauną.
+    sources:
+    - work_id: hickes-1705
+      locator: p. 135, stanza 6
+    - work_id: en-wiktionary-ang
+      locator: cen#Old_English
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/kauna-1
+  - work_id: hickes-1705
+    locator: p. 135, stanza 6
+- letter_id: elder.gebo
+  status: reconstructed
+  meanings:
+    en:
+      gloss: gift
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/gebo-1
+    gloss_excerpt: gift
+  poem_refs: []
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/gebo-1
+  - work_id: wurda-alphabet
+    locator: elder.gebo
+- letter_id: elder.wunjo
+  status: reconstructed
+  meanings:
+    en:
+      gloss: joy, delight
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/wunjo-1
+    gloss_excerpt: joy, delight, pleasure, lust
+  poem_refs: []
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/wunjo-1
+  - work_id: wurda-alphabet
+    locator: elder.wunjo
+- letter_id: elder.hagalaz
+  status: reconstructed
+  meanings:
+    en:
+      gloss: hail (precipitation)
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/haglaz-1
+    gloss_excerpt: hail (the precipitation)
+  poem_refs: []
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/haglaz-1
+  - work_id: wurda-alphabet
+    locator: elder.hagalaz
+- letter_id: elder.naudiz
+  status: reconstructed
+  meanings:
+    en:
+      gloss: need, distress, compulsion
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/naudiz-1
+    gloss_excerpt: need
+  poem_refs: []
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/naudiz-1
+  - work_id: wurda-alphabet
+    locator: elder.naudiz
+- letter_id: elder.isaz
+  status: reconstructed
+  meanings:
+    en:
+      gloss: ice
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/isa-1
+    gloss_excerpt: ice
+  poem_refs: []
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/isa-1
+  - work_id: wurda-alphabet
+    locator: elder.isaz
+- letter_id: elder.jera
+  status: reconstructed
+  meanings:
+    en:
+      gloss: year, harvest season
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/jera-1
+    gloss_excerpt: year
+  poem_refs: []
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/jera-1
+  - work_id: en-wiktionary-gem-pro
+    locator: Reconstruction:Proto-Germanic/jērą
+  - work_id: wimmer-1887
+    locator: p. 112
+- letter_id: elder.eihwaz
+  status: disputed
+  meanings:
+    en:
+      gloss: yew tree; reconstructed form and original vowel/consonant value disputed
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/ihwaz-1
+    gloss_excerpt: yew
+  poem_refs: []
+  competing_explanations:
+  - proposal: Yew tree (*īhwaz / *īwaz), reflected in Old English eoh / īh (Old English Rune Poem stanza 13) and linked by Wimmer to an original sound value of long i or the Germanic diphthong eu.
+    proposed_by: Ludvig F. A. Wimmer (1887); English Wiktionary contributors
+    sources:
+    - work_id: wimmer-1887
+      locator: p. 112
+    - work_id: wurda-lexicon-gem-pro
+      locator: gem-pro/ihwaz-1
+    - work_id: en-wiktionary-gem-pro
+      locator: Reconstruction:Proto-Germanic/īhwaz
+  - proposal: Alternative reconstructed Proto-Germanic form *ē₂haz (with the secondary long vowel ē₂), listed alongside *ī(h)waz in wurda-alphabet.
+    proposed_by: Sources summarized in wurda-alphabet (elder.eihwaz, citing Wikipedia eihwaz)
+    note: Exact phonological value of ᛇ in the earliest Elder Futhark inscriptions remains debated; see also fu.eoh.
+    sources:
+    - work_id: wurda-alphabet
+      locator: elder.eihwaz
+    - work_id: hickes-1705
+      locator: p. 135, stanza 13
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/ihwaz-1
+  - work_id: wimmer-1887
+    locator: p. 112
+  - work_id: wurda-alphabet
+    locator: elder.eihwaz
+- letter_id: elder.pertho
+  status: disputed
+  meanings:
+    en:
+      gloss: null
+      note: Disputed; meaning unknown from primary witnesses. The old app's 'stone, rock, hide' has no basis in the opened sources.
+  lexicon_refs: []
+  poem_refs: []
+  competing_explanations:
+  - proposal: 'Unresolved hapax legomenon: Old English peorð appears only in the Old English Rune Poem stanza 14 (play, laughter, warriors in the beer-hall), so its literal meaning can only be guessed from context.'
+    proposed_by: Inmaculada Senra Silva (2010); Ludvig F. A. Wimmer (1887, noting lack of early inscriptions outside Charnay and bracteate)
+    sources:
+    - work_id: senra-silva-2010
+      locator: p. 110
+    - work_id: hickes-1705
+      locator: p. 135, stanza 14
+    - work_id: wimmer-1887
+      locator: pp. 118-119
+  - proposal: Pear tree (*peru + *-iþō) or a Celtic tree-name analog paired with Gothic pertra / *paírþra (parallel to cweorþ / quertra).
+    proposed_by: English Wiktionary contributors; Jackson Crawford (cited in Wiktionary entry peorþ)
+    note: Wiktionary itself marks the meaning uncertain. Secondary handbooks also discuss gaming implements (dice-cup, game piece), not verified here from an opened primary handbook. The old app's 'stone, rock, hide' is unsourced and excluded.
+    sources:
+    - work_id: en-wiktionary-ang
+      locator: peorþ#Old_English
+  sources:
+  - work_id: senra-silva-2010
+    locator: p. 110
+  - work_id: hickes-1705
+    locator: p. 135, stanza 14
+  - work_id: en-wiktionary-ang
+    locator: peorþ#Old_English
+- letter_id: elder.algiz
+  status: disputed
+  meanings:
+    en:
+      gloss: elk (*algiR / *elhaz); or elk-sedge (disputed)
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/algiz-1
+    gloss_excerpt: elk
+  poem_refs: []
+  competing_explanations:
+  - proposal: Elk (Proto-Norse *algiR, Old Norse elgr, alongside *elhaz in Old English eolh), preserving the rune's original final -z / -R sound at the end of the nominative.
+    proposed_by: Ludvig F. A. Wimmer (1887)
+    sources:
+    - work_id: wimmer-1887
+      locator: p. 133 and note 1
+    - work_id: wurda-lexicon-gem-pro
+      locator: gem-pro/algiz-1
+    - work_id: en-wiktionary-gem-pro
+      locator: Reconstruction:Proto-Germanic/algiz
+  - proposal: Genitive of Old English eolh ('elk'), reading the transmitted Old English rune-poem name eolhx directly as a case form.
+    proposed_by: Christian W. M. Grein (1861, Glossar I, p. 257; rejected by Wimmer)
+    sources:
+    - work_id: grein-1861
+      locator: Glossar I, p. 257
+      cited_via: wimmer-1887
+    - work_id: wimmer-1887
+      locator: p. 132
+  - proposal: Elk-sedge (Old English eolhsecg, a marsh plant), with eolhx arising secondarily from eolh + secg to represent the letter value x after West Germanic lost final -z.
+    proposed_by: Ludvig F. A. Wimmer (1887, explaining the Old English Rune Poem line emended by W. Grimm)
+    sources:
+    - work_id: wimmer-1887
+      locator: pp. 132-133
+    - work_id: grimm-1821
+      locator: cited in Wimmer 1887, p. 132
+      cited_via: wimmer-1887
+    - work_id: hickes-1705
+      locator: p. 135, stanza 15
+  sources:
+  - work_id: wimmer-1887
+    locator: pp. 132-133
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/algiz-1
+- letter_id: elder.sowilo
+  status: reconstructed
+  meanings:
+    en:
+      gloss: sun
+  lexicon_refs: []
+  poem_refs: []
+  sources:
+  - work_id: wurda-alphabet
+    locator: elder.sowilo
+  - work_id: en-wiktionary-ang
+    locator: sigel#Old_English
+- letter_id: elder.tiwaz
+  status: reconstructed
+  meanings:
+    en:
+      gloss: god, deity (the god Tiw / Tyr)
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/tiwaz-1
+    gloss_excerpt: deity, god
+  poem_refs: []
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/tiwaz-1
+  - work_id: wurda-alphabet
+    locator: elder.tiwaz
+- letter_id: elder.berkanan
+  status: reconstructed
+  meanings:
+    en:
+      gloss: birch, birch twig
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/berko-1
+    gloss_excerpt: birch
+  poem_refs: []
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/berko-1
+  - work_id: en-wiktionary-gem-pro
+    locator: Reconstruction:Proto-Germanic/berkō
+- letter_id: elder.ehwaz
+  status: reconstructed
+  meanings:
+    en:
+      gloss: horse
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/ehwaz-1
+    gloss_excerpt: horse
+  poem_refs: []
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/ehwaz-1
+  - work_id: wurda-alphabet
+    locator: elder.ehwaz
+- letter_id: elder.mannaz
+  status: reconstructed
+  meanings:
+    en:
+      gloss: human being, person, man
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/mann-1
+    gloss_excerpt: human, human being, person, individual; man
+  poem_refs: []
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/mann-1
+  - work_id: wurda-alphabet
+    locator: elder.mannaz
+- letter_id: elder.laguz
+  status: reconstructed
+  meanings:
+    en:
+      gloss: water, lake, liquid
+      note: wurda-alphabet marks this name uncertain because early runic inscriptions also attest the word laukaz ('leek').
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/laguz-1
+    gloss_excerpt: water, liquid
+  poem_refs: []
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/laguz-1
+  - work_id: en-wiktionary-gem-pro
+    locator: Reconstruction:Proto-Germanic/laguz
+  - work_id: wurda-alphabet
+    locator: elder.laguz
+- letter_id: elder.ingwaz
+  status: reconstructed
+  meanings:
+    en:
+      gloss: Ing (legendary hero or fertility deity)
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/ingwo-1
+    gloss_excerpt: Ing, Yngvi, god of fertility; a member of the Ingaevones
+  poem_refs: []
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/ingwo-1
+  - work_id: en-wiktionary-ang
+    locator: Ing#Old_English
+- letter_id: elder.othala
+  status: reconstructed
+  meanings:
+    en:
+      gloss: ancestral land, homeland, inheritance
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/othala-1
+    gloss_excerpt: ancestral land, the land owned by one's kin; inheritance
+  poem_refs: []
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/othala-1
+  - work_id: en-wiktionary-gem-pro
+    locator: Reconstruction:Proto-Germanic/ōþalą
+- letter_id: elder.dagaz
+  status: reconstructed
+  meanings:
+    en:
+      gloss: day
+  lexicon_refs:
+  - source_id: wurda-lexicon-gem-pro
+    ref: gem-pro/dagaz-1
+    gloss_excerpt: day (the period between sunrise and sunset)
+  poem_refs: []
+  sources:
+  - work_id: wurda-lexicon-gem-pro
+    locator: gem-pro/dagaz-1
+  - work_id: wurda-alphabet
+    locator: elder.dagaz

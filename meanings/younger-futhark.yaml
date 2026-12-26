@@ -1,0 +1,369 @@
+script_id: younger-futhark.long-branch
+alphabet_note: Covers all 16 letters of younger-futhark.long-branch pinned in config/alphabet-letters.yaml. The short-twig row (younger-futhark.short-twig, yf-st.*) shares the same 16 rune names and meanings. Poem references link to Abecedarium Nordmannicum (yf-lb.*) and the Norwegian, Icelandic, and Swedish rune poems (mapped to med.*).
+entries:
+- letter_id: yf-lb.fe
+  status: attested
+  meanings:
+    en:
+      gloss: wealth, livestock, cattle
+  lexicon_refs:
+  - source_id: wurda-lexicon-non
+    ref: non/fe-1
+    gloss_excerpt: cattle; livestock, (especially sheep)
+  poem_refs:
+  - abecedarium-nordmannicum.1
+  - norwegian.1
+  - icelandic.1
+  - swedish.1
+  sources:
+  - work_id: wurda-lexicon-non
+    locator: non/fe-1
+  - work_id: wimmer-1887
+    locator: pp. 276, 281
+  - work_id: muellenhoff-scherer-1873
+    locator: p. 12
+- letter_id: yf-lb.ur
+  status: disputed
+  meanings:
+    en:
+      gloss: drizzle, light rain; or slag, dross; or aurochs (disputed across poems)
+  lexicon_refs:
+  - source_id: wurda-lexicon-non
+    ref: non/ur-2
+    gloss_excerpt: precipitation, rain
+  - source_id: wurda-lexicon-non
+    ref: non/urr-1
+    gloss_excerpt: aurochs, Bos primigenius
+  poem_refs:
+  - abecedarium-nordmannicum.2
+  - norwegian.2
+  - icelandic.2
+  - swedish.2
+  competing_explanations:
+  - proposal: Drizzle, fine rain, or bad weather (neuter úr), attested in the Icelandic Rune Poem stanza 2 (Latin ymber), Swedish Rune Poem stanza 2, and Norwegian inscription N A104 (fjón svinkanda, heys víti).
+    proposed_by: Inmaculada Senra Silva (2010); Icelandic and Swedish rune-poem witnesses
+    sources:
+    - work_id: senra-silva-2010
+      locator: pp. 109-110, 116-117
+    - work_id: wurda-lexicon-non
+      locator: non/ur-2
+    - work_id: wimmer-1887
+      locator: p. 281
+  - proposal: Slag, dross, or cinders (neuter úr, cognate with Low German ur, Dutch oer), standardly assigned to Norwegian Rune Poem stanza 2 ('úr er af illu járni').
+    proposed_by: Kristian Kalund (1884-91, citing Jon Olafsson's Runologia); Ludvig F. A. Wimmer (1887); Asgeir Bloendal Magnusson (1989)
+    sources:
+    - work_id: wimmer-1887
+      locator: p. 276
+    - work_id: kalund-1884
+      locator: pp. 7-8
+      cited_via: senra-silva-2010
+    - work_id: jon-olafsson-runologia
+      locator: KBAdd. 8 fol., p. 141
+      cited_via: senra-silva-2010
+    - work_id: asgeir-blondal-magnusson-1989
+      locator: s.v. 1 úr
+      cited_via: senra-silva-2010
+  - proposal: Sparks struck from white-hot iron, treated as a metaphor from rain-like showers (connecting both 'rain' and 'iron' senses).
+    proposed_by: Ole Worm (1636/1651, ch. 16)
+    sources:
+    - work_id: worm-1636
+      locator: ch. 16
+      cited_via: senra-silva-2010
+    - work_id: senra-silva-2010
+      locator: pp. 114-115
+  sources:
+  - work_id: senra-silva-2010
+    locator: pp. 109-117
+  - work_id: wimmer-1887
+    locator: pp. 276, 281
+- letter_id: yf-lb.thurs
+  status: attested
+  meanings:
+    en:
+      gloss: giant, ogre, monster
+  lexicon_refs:
+  - source_id: wurda-lexicon-non
+    ref: non/thurs-1
+    gloss_excerpt: a giant, ogre, monster
+  poem_refs:
+  - abecedarium-nordmannicum.3
+  - norwegian.3
+  - icelandic.3
+  - swedish.3
+  sources:
+  - work_id: wurda-lexicon-non
+    locator: non/thurs-1
+  - work_id: wimmer-1887
+    locator: pp. 276, 281-282
+- letter_id: yf-lb.ass
+  status: disputed
+  meanings:
+    en:
+      gloss: god (one of the Aesir); or river mouth (homonym substitution in Icelandic/Norwegian)
+  lexicon_refs:
+  - source_id: wurda-lexicon-non
+    ref: non/ass-3
+    gloss_excerpt: one of the gods, Aesir
+  - source_id: wurda-lexicon-non
+    ref: non/oss-1
+    gloss_excerpt: mouth; mouth or outlet of a river or lake
+  poem_refs:
+  - abecedarium-nordmannicum.4
+  - norwegian.4
+  - icelandic.4
+  - swedish.4
+  competing_explanations:
+  - proposal: God (one of the Aesir), from Proto-Germanic *ansuz -> Old Norse áss / nasalized óss, as in Abecedarium Nordmannicum (os) and the Norwegian Rune Poem (where óss is glossed as a river mouth or god in commentary; Icelandic AM 687 d 4to glosses Latin Jupiter).
+    proposed_by: Inmaculada Senra Silva (2010); Nordic rune-poem tradition
+    sources:
+    - work_id: senra-silva-2010
+      locator: p. 111
+    - work_id: wurda-lexicon-non
+      locator: non/ass-3
+    - work_id: muellenhoff-scherer-1873
+      locator: p. 12
+  - proposal: River mouth or estuary (Old Norse óss, from Proto-Germanic *ōsa-, cognate with Latin ōs), adopted in the Icelandic Rune Poem stanza 4 after áss and óss became distinct vowels.
+    proposed_by: Icelandic Rune Poem witness (AM 687 d 4to); explained by Inmaculada Senra Silva (2010)
+    sources:
+    - work_id: senra-silva-2010
+      locator: p. 111
+    - work_id: wurda-lexicon-non
+      locator: non/oss-1
+    - work_id: wimmer-1887
+      locator: pp. 276, 282
+  sources:
+  - work_id: senra-silva-2010
+    locator: p. 111
+  - work_id: wimmer-1887
+    locator: pp. 276, 282
+- letter_id: yf-lb.reid
+  status: attested
+  meanings:
+    en:
+      gloss: riding, ride, journey
+  lexicon_refs:
+  - source_id: wurda-lexicon-non
+    ref: non/reid-1
+    gloss_excerpt: ride, riding
+  poem_refs:
+  - abecedarium-nordmannicum.5
+  - norwegian.5
+  - icelandic.5
+  - swedish.5
+  sources:
+  - work_id: wurda-lexicon-non
+    locator: non/reid-1
+  - work_id: wimmer-1887
+    locator: pp. 276, 282
+- letter_id: yf-lb.kaun
+  status: attested
+  meanings:
+    en:
+      gloss: boil, ulcer, sore
+  lexicon_refs:
+  - source_id: wurda-lexicon-non
+    ref: non/kaun-1
+    gloss_excerpt: boil, abscess
+  poem_refs:
+  - abecedarium-nordmannicum.6
+  - norwegian.6
+  - icelandic.6
+  - swedish.6
+  sources:
+  - work_id: wurda-lexicon-non
+    locator: non/kaun-1
+  - work_id: wimmer-1887
+    locator: pp. 277, 283
+- letter_id: yf-lb.hagall
+  status: attested
+  meanings:
+    en:
+      gloss: hail (precipitation)
+  lexicon_refs:
+  - source_id: wurda-lexicon-non
+    ref: non/hagl-1
+    gloss_excerpt: hail.
+  poem_refs:
+  - abecedarium-nordmannicum.7
+  - norwegian.7
+  - icelandic.7
+  - swedish.7
+  sources:
+  - work_id: wurda-lexicon-non
+    locator: non/hagl-1
+  - work_id: wimmer-1887
+    locator: pp. 277, 283
+- letter_id: yf-lb.naudr
+  status: attested
+  meanings:
+    en:
+      gloss: need, distress, constraint
+  lexicon_refs:
+  - source_id: wurda-lexicon-non
+    ref: non/naud-1
+    gloss_excerpt: distress; need, necessity
+  poem_refs:
+  - abecedarium-nordmannicum.7
+  - norwegian.8
+  - icelandic.8
+  - swedish.8
+  sources:
+  - work_id: wurda-lexicon-non
+    locator: non/naud-1
+  - work_id: wimmer-1887
+    locator: pp. 277, 283
+- letter_id: yf-lb.iss
+  status: attested
+  meanings:
+    en:
+      gloss: ice
+  lexicon_refs:
+  - source_id: wurda-lexicon-non
+    ref: non/iss-1
+    gloss_excerpt: ice
+  poem_refs:
+  - abecedarium-nordmannicum.8
+  - norwegian.9
+  - icelandic.9
+  - swedish.9
+  sources:
+  - work_id: wurda-lexicon-non
+    locator: non/iss-1
+  - work_id: wimmer-1887
+    locator: pp. 277, 284
+- letter_id: yf-lb.ar
+  status: attested
+  meanings:
+    en:
+      gloss: year, harvest, good season
+  lexicon_refs:
+  - source_id: wurda-lexicon-non
+    ref: non/ar-4
+    gloss_excerpt: a year; harvest
+  poem_refs:
+  - abecedarium-nordmannicum.8
+  - norwegian.10
+  - icelandic.10
+  - swedish.10
+  sources:
+  - work_id: wurda-lexicon-non
+    locator: non/ar-4
+  - work_id: wimmer-1887
+    locator: pp. 278, 284
+- letter_id: yf-lb.sol
+  status: attested
+  meanings:
+    en:
+      gloss: sun
+  lexicon_refs:
+  - source_id: wurda-lexicon-non
+    ref: non/sol-1
+    gloss_excerpt: sun
+  poem_refs:
+  - abecedarium-nordmannicum.8
+  - norwegian.11
+  - icelandic.11
+  - swedish.11
+  sources:
+  - work_id: wurda-lexicon-non
+    locator: non/sol-1
+  - work_id: wimmer-1887
+    locator: pp. 278, 284
+- letter_id: yf-lb.tyr
+  status: attested
+  meanings:
+    en:
+      gloss: Tyr (the god); god
+  lexicon_refs:
+  - source_id: wurda-lexicon-non
+    ref: non/tyr-1
+    gloss_excerpt: Tyr, an ass in Norse mythology
+  - source_id: wurda-lexicon-non
+    ref: non/tyr-2
+    gloss_excerpt: god
+  poem_refs:
+  - abecedarium-nordmannicum.9
+  - norwegian.12
+  - icelandic.12
+  - swedish.12
+  sources:
+  - work_id: wurda-lexicon-non
+    locator: non/tyr-1; non/tyr-2
+  - work_id: wimmer-1887
+    locator: pp. 278, 285
+- letter_id: yf-lb.bjork
+  status: attested
+  meanings:
+    en:
+      gloss: birch, birch tree
+  lexicon_refs:
+  - source_id: wurda-lexicon-non
+    ref: non/bjork-1
+    gloss_excerpt: birch, birch tree
+  poem_refs:
+  - abecedarium-nordmannicum.9
+  - norwegian.13
+  - icelandic.13
+  - swedish.13
+  sources:
+  - work_id: wurda-lexicon-non
+    locator: non/bjork-1
+  - work_id: wimmer-1887
+    locator: pp. 278, 285
+- letter_id: yf-lb.madr
+  status: attested
+  meanings:
+    en:
+      gloss: human being, person, man
+  lexicon_refs:
+  - source_id: wurda-lexicon-non
+    ref: non/madr-1
+    gloss_excerpt: human, man, person
+  poem_refs:
+  - abecedarium-nordmannicum.9
+  - norwegian.14
+  - icelandic.14
+  - swedish.15
+  sources:
+  - work_id: wurda-lexicon-non
+    locator: non/madr-1
+  - work_id: wimmer-1887
+    locator: pp. 279, 285
+- letter_id: yf-lb.logr
+  status: attested
+  meanings:
+    en:
+      gloss: sea, lake, water, liquid
+  lexicon_refs:
+  - source_id: wurda-lexicon-non
+    ref: non/logr-1
+    gloss_excerpt: sea, lake; water, any liquid
+  poem_refs:
+  - abecedarium-nordmannicum.10
+  - norwegian.15
+  - icelandic.15
+  - swedish.14
+  sources:
+  - work_id: wurda-lexicon-non
+    locator: non/logr-1
+  - work_id: wimmer-1887
+    locator: pp. 279, 286
+- letter_id: yf-lb.yr
+  status: attested
+  meanings:
+    en:
+      gloss: yew tree; bow of yew
+  lexicon_refs:
+  - source_id: wurda-lexicon-non
+    ref: non/yr-1
+    gloss_excerpt: yew; yew tree; bow of yew
+  poem_refs:
+  - abecedarium-nordmannicum.11
+  - norwegian.16
+  - icelandic.16
+  - swedish.16
+  sources:
+  - work_id: wurda-lexicon-non
+    locator: non/yr-1
+  - work_id: wimmer-1887
+    locator: pp. 279, 286

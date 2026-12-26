@@ -62,7 +62,7 @@ works:
     licence: "Public domain (1887 print)"
     opened: true
     accessed: "2026-12-26"
-    notes: "Read directly on archive.org page images n302-n315 (pp. 275-288) for the Norwegian and Icelandic rune poems and AM 687 d 4to p. 3 Latin glosses."
+    notes: "Read directly on archive.org page images n112 (p. 85), n139 (p. 112), n145-n146 (pp. 118-119), n159-n160 (pp. 132-133), n262-n264 (pp. 235-237), and n302-n315 (pp. 275-288)."
 
   - id: kalund-1884
     title: "Smastykker 1-16, udgivne af Samfund til udgivelse af gammel nordisk litteratur (no. 1: Et gammel-norsk rune-rim og nogle islandske rune-remser)"
@@ -135,5 +135,107 @@ works:
     publication: "Cited via Senra Silva 2010 (Futhark 1, p. 117)"
     url: null
     licence: "Copyrighted scholarly publication"
+    opened: false
+    notes: "Not opened directly; cited via senra-silva-2010."
+
+  - id: en-wiktionary-ang
+    title: "English Wiktionary Old English (ang) rune-name entries"
+    author: "English Wiktionary contributors"
+    year: 2026
+    publication: "en.wiktionary.org API (MediaWiki revisions)"
+    url: "https://en.wiktionary.org/"
+    licence: "CC BY-SA 4.0"
+    opened: true
+    accessed: "2026-12-26"
+    notes: "Queried directly via API for all Old English rune names with attested Wiktionary Old English sections (omitting calc and eolhx, which lack Old English entries)."
+
+  - id: en-wiktionary-gem-pro
+    title: "English Wiktionary Proto-Germanic (gem-pro) reconstruction entries"
+    author: "English Wiktionary contributors"
+    year: 2026
+    publication: "en.wiktionary.org API (MediaWiki revisions)"
+    url: "https://en.wiktionary.org/"
+    licence: "CC BY-SA 4.0"
+    opened: true
+    accessed: "2026-12-26"
+    notes: "Queried directly via API for etymology checks of reconstructed Proto-Germanic rune names alongside wurda-lexicon-gem-pro."
+
+  - id: kemble-1840
+    title: "On Anglo-Saxon Runes"
+    author: "John M. Kemble"
+    year: 1840
+    publication: "Archaeologia 28, pp. 327-372"
+    url: "https://zenodo.org/records/1932108"
+    licence: "Public domain (1840 print)"
+    opened: false
+    notes: "Direct PDF download from Zenodo returned an HTML page instead of PDF during automated retrieval; cited only where quoted in Wimmer 1887 (p. 132, note 1)."
+
+  - id: grimm-1821
+    title: "Ueber deutsche Runen"
+    author: "Wilhelm Grimm"
+    year: 1821
+    publication: "Goettingen: Dieterichsche Buchhandlung"
+    url: "https://archive.org/details/ueberdeutscheru00grimgoog"
+    licence: "Public domain (1821 print)"
+    opened: false
+    notes: "Fraktur OCR was unusable for reliable reading; cited only where quoted in Wimmer 1887 (p. 132)."
+
+  - id: grein-1861
+    title: "Sprachschatz der angelsaechsischen Dichter (Glossar I, p. 257)"
+    author: "Christian Wilhelm Michael Grein"
+    year: 1861
+    publication: "Cassel & Goettingen (cited via Wimmer 1887, p. 132)"
+    url: null
+    licence: "Public domain (1861 print)"
+    opened: false
+    notes: "Not opened directly; cited via wimmer-1887 (p. 132)."
+
+  - id: krause-jankuhn-1966
+    title: "Die Runeninschriften im aelteren Futhark"
+    author: "Wolfgang Krause and Herbert Jankuhn"
+    year: 1966
+    publication: "Goettingen (cited via Senra Silva 2010, pp. 110-111)"
+    url: null
+    licence: "Copyrighted scholarly publication"
+    opened: false
+    notes: "Not opened directly; cited via senra-silva-2010."
+
+  - id: duwel-2008
+    title: "Runenkunde (4th ed.)"
+    author: "Klaus Duewel"
+    year: 2008
+    publication: "Stuttgart: Metzler (cited via Senra Silva 2010, pp. 110-111)"
+    url: null
+    licence: "Copyrighted scholarly publication"
+    opened: false
+    notes: "Not opened directly; cited via senra-silva-2010."
+
+  - id: asgeir-blondal-magnusson-1989
+    title: "Islensk ordhsifjabok"
+    author: "Asgeir Bloendal Magnusson"
+    year: 1989
+    publication: "Reykjavik: Ordhabok Haskolans (cited via Senra Silva 2010, pp. 110, 114)"
+    url: null
+    licence: "Copyrighted scholarly publication"
+    opened: false
+    notes: "Not opened directly; cited via senra-silva-2010."
+
+  - id: worm-1636
+    title: "Runer seu Danica literatura antiquissima (1636; 2nd ed. 1651), ch. 16"
+    author: "Ole Worm"
+    year: 1636
+    publication: "Copenhagen (cited via Senra Silva 2010, pp. 114-115)"
+    url: null
+    licence: "Public domain (1636 print)"
+    opened: false
+    notes: "Not opened directly; cited via senra-silva-2010."
+
+  - id: jon-olafsson-runologia
+    title: "Runologia (KBAdd. 8 fol., p. 141)"
+    author: "Jon Olafsson"
+    year: "18th century"
+    publication: "Manuscript (cited via Kalund 1884-91, pp. 7-8, in Senra Silva 2010, p. 114)"
+    url: null
+    licence: "Manuscript"
     opened: false
     notes: "Not opened directly; cited via senra-silva-2010."

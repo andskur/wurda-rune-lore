@@ -1,0 +1,581 @@
+script_id: anglo-frisian-futhorc
+alphabet_note: Covers all 31 letters of anglo-frisian-futhorc pinned in config/alphabet-letters.yaml from wurda-alphabet branch old-english. Rune names remain in wurda-alphabet. Stanza old-english.28 (Hickes ᛡ, Ior) is unmapped and excluded from poem_refs because wurda-alphabet assigns U+16E1 to fu.ger.
+entries:
+- letter_id: fu.feoh
+  status: attested
+  meanings:
+    en:
+      gloss: wealth, money, livestock, property
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/feoh#Old_English
+    gloss_excerpt: money; livestock, cattle; property
+  poem_refs:
+  - old-english.1
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: feoh#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 1
+- letter_id: fu.ur
+  status: attested
+  meanings:
+    en:
+      gloss: aurochs (wild ox)
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/ur#Old_English
+    gloss_excerpt: aurochs
+  poem_refs:
+  - old-english.2
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: ur#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 2
+  - work_id: senra-silva-2010
+    locator: pp. 109-110
+- letter_id: fu.thorn
+  status: attested
+  meanings:
+    en:
+      gloss: thorn, thornbush
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/þorn#Old_English
+    gloss_excerpt: thorn; thornbush
+  poem_refs:
+  - old-english.3
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: þorn#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 3
+- letter_id: fu.os
+  status: disputed
+  meanings:
+    en:
+      gloss: god (inherited *ansuz); or mouth (Latin os, as in the Old English Rune Poem)
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/os#Old_English
+    gloss_excerpt: a god; (rare) a mouth (alternative sense for rune ᚩ)
+  poem_refs:
+  - old-english.4
+  competing_explanations:
+  - proposal: A god (cognate with Old Norse áss, from Proto-Germanic *ansuz), matching the inherited Germanic rune name.
+    proposed_by: English Wiktionary contributors; comparative Germanic etymology
+    sources:
+    - work_id: en-wiktionary-ang
+      locator: os#Old_English
+    - work_id: wurda-lexicon-gem-pro
+      locator: gem-pro/ansuz-1
+  - proposal: 'Mouth (reinterpreted via Latin ōs, matching stanza 4: ''ordfruma ælcre spræce'', source of all speech).'
+    proposed_by: Old English Rune Poem witness (Hickes 1705, stanza 4)
+    sources:
+    - work_id: hickes-1705
+      locator: p. 135, stanza 4
+    - work_id: en-wiktionary-ang
+      locator: os#Old_English
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 4
+  - work_id: en-wiktionary-ang
+    locator: os#Old_English
+- letter_id: fu.rad
+  status: attested
+  meanings:
+    en:
+      gloss: riding, ride, journey
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/rad#Old_English
+    gloss_excerpt: journey, ride, the act of riding
+  poem_refs:
+  - old-english.5
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: rad#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 5
+- letter_id: fu.cen
+  status: attested
+  meanings:
+    en:
+      gloss: torch
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/cen#Old_English
+    gloss_excerpt: (poetic) torch
+  poem_refs:
+  - old-english.6
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: cen#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 6
+- letter_id: fu.gyfu
+  status: attested
+  meanings:
+    en:
+      gloss: gift, present, grace
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/giefu#Old_English
+    gloss_excerpt: present, gift; grace
+  poem_refs:
+  - old-english.7
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: giefu#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 7
+- letter_id: fu.wynn
+  status: attested
+  meanings:
+    en:
+      gloss: joy, delight
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/wynn#Old_English
+    gloss_excerpt: joy, delight
+  poem_refs:
+  - old-english.8
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: wynn#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 8
+- letter_id: fu.haegl
+  status: attested
+  meanings:
+    en:
+      gloss: hail (precipitation)
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/hægl#Old_English
+    gloss_excerpt: hail
+  poem_refs:
+  - old-english.9
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: hægl#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 9
+- letter_id: fu.nyd
+  status: attested
+  meanings:
+    en:
+      gloss: need, distress, compulsion
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/nied#Old_English
+    gloss_excerpt: force, compulsion; need, distress
+  poem_refs:
+  - old-english.10
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: nied#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 10
+- letter_id: fu.is
+  status: attested
+  meanings:
+    en:
+      gloss: ice
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/is#Old_English
+    gloss_excerpt: ice
+  poem_refs:
+  - old-english.11
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: is#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 11
+- letter_id: fu.ger
+  status: attested
+  meanings:
+    en:
+      gloss: year, harvest
+      note: In Hickes 1705, the star rune ᛡ appears at stanza 28 (Ior), not stanza 12 (ger, printed as ᛄ/ᛡ variant). See docs/decisions.md.
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/gear#Old_English
+    gloss_excerpt: year; (good) harvest
+  poem_refs:
+  - old-english.12
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: gear#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 12
+- letter_id: fu.eoh
+  status: attested
+  meanings:
+    en:
+      gloss: yew tree
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/eoh#Old_English
+    gloss_excerpt: (poetic) yew tree (sense for rune ᛇ)
+  poem_refs:
+  - old-english.13
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: eoh#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 13
+  - work_id: wimmer-1887
+    locator: p. 112
+- letter_id: fu.peorth
+  status: disputed
+  meanings:
+    en:
+      gloss: null
+      note: Hapax legomenon in Old English; literal meaning unresolved.
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/peorþ#Old_English
+    gloss_excerpt: rune name for ᛈ (no independent lexical gloss)
+  poem_refs:
+  - old-english.14
+  competing_explanations:
+  - proposal: Unresolved hapax legomenon known only from stanza 14 (play, laughter, warriors in the beer-hall).
+    proposed_by: Inmaculada Senra Silva (2010)
+    sources:
+    - work_id: senra-silva-2010
+      locator: p. 110
+    - work_id: hickes-1705
+      locator: p. 135, stanza 14
+  - proposal: Pear tree (*peru + *-iþō) or a Celtic tree-name analog paired with Gothic pertra / *paírþra.
+    proposed_by: English Wiktionary contributors; Jackson Crawford (cited in Wiktionary entry peorþ)
+    sources:
+    - work_id: en-wiktionary-ang
+      locator: peorþ#Old_English
+  sources:
+  - work_id: senra-silva-2010
+    locator: p. 110
+  - work_id: hickes-1705
+    locator: p. 135, stanza 14
+  - work_id: en-wiktionary-ang
+    locator: peorþ#Old_English
+- letter_id: fu.eolhx
+  status: disputed
+  meanings:
+    en:
+      gloss: elk; or elk-sedge (compound eolhsecg, disputed form)
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/eolh#Old_English
+    gloss_excerpt: elk (UK), moose (US)
+  poem_refs:
+  - old-english.15
+  competing_explanations:
+  - proposal: Genitive of Old English eolh ('elk'), reading Hickes's marginal label eolhx as an inflected noun form.
+    proposed_by: Christian W. M. Grein (1861, Glossar I, p. 257; rejected by Wimmer)
+    sources:
+    - work_id: grein-1861
+      locator: Glossar I, p. 257
+      cited_via: wimmer-1887
+    - work_id: wimmer-1887
+      locator: p. 132
+  - proposal: Elk-sedge (compound eolhsecg), with redundant x inserted into the spelling to mark the secondary letter value x (from hs).
+    proposed_by: Ludvig F. A. Wimmer (1887, following W. Grimm's emendation of Hickes's seccard to secg eard)
+    sources:
+    - work_id: wimmer-1887
+      locator: pp. 132-133
+    - work_id: grimm-1821
+      locator: cited in Wimmer 1887, p. 132
+      cited_via: wimmer-1887
+    - work_id: kemble-1840
+      locator: cited in Wimmer 1887, p. 132 n. 1
+      cited_via: wimmer-1887
+    - work_id: hickes-1705
+      locator: p. 135, stanza 15
+  sources:
+  - work_id: wimmer-1887
+    locator: pp. 132-133
+  - work_id: hickes-1705
+    locator: p. 135, stanza 15
+- letter_id: fu.sigel
+  status: attested
+  meanings:
+    en:
+      gloss: sun
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/sigel#Old_English
+    gloss_excerpt: the sun; also jewel, brooch (homonym)
+  poem_refs:
+  - old-english.16
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: sigel#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 16
+- letter_id: fu.tir
+  status: attested
+  meanings:
+    en:
+      gloss: glory, honour, fame (and name of a guiding star/sign in stanza 17)
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/tir#Old_English
+    gloss_excerpt: fame; glory; honour
+  poem_refs:
+  - old-english.17
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: tir#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 17
+- letter_id: fu.beorc
+  status: attested
+  meanings:
+    en:
+      gloss: birch tree; poplar
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/beorc#Old_English
+    gloss_excerpt: birch tree; poplar
+  poem_refs:
+  - old-english.18
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: beorc#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 18
+- letter_id: fu.eh
+  status: attested
+  meanings:
+    en:
+      gloss: horse, steed
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/eoh#Old_English
+    gloss_excerpt: (poetic) horse, steed (sense for rune ᛖ)
+  poem_refs:
+  - old-english.19
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: eoh#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 19
+- letter_id: fu.mann
+  status: attested
+  meanings:
+    en:
+      gloss: person, human being, man
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/mann#Old_English
+    gloss_excerpt: person; mankind; man
+  poem_refs:
+  - old-english.20
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: mann#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 20
+- letter_id: fu.lagu
+  status: attested
+  meanings:
+    en:
+      gloss: sea, water, lake
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/lagu#Old_English
+    gloss_excerpt: sea, water, lake
+  poem_refs:
+  - old-english.21
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: lagu#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 21
+- letter_id: fu.ing
+  status: attested
+  meanings:
+    en:
+      gloss: Ing (legendary hero or ancestor)
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/Ing#Old_English
+    gloss_excerpt: given name, male, from legend; rune ᛝ
+  poem_refs:
+  - old-english.22
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: Ing#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 22
+- letter_id: fu.ethel
+  status: attested
+  meanings:
+    en:
+      gloss: homeland, native country, ancestral estate
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/eþel#Old_English
+    gloss_excerpt: one's native country, homeland
+  poem_refs:
+  - old-english.23
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: eþel#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 23
+- letter_id: fu.daeg
+  status: attested
+  meanings:
+    en:
+      gloss: day
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/dæg#Old_English
+    gloss_excerpt: day
+  poem_refs:
+  - old-english.24
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: dæg#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 24
+- letter_id: fu.ac
+  status: attested
+  meanings:
+    en:
+      gloss: oak (tree or wood)
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/ac#Old_English
+    gloss_excerpt: oak (wood or tree)
+  poem_refs:
+  - old-english.25
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: ac#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 25
+- letter_id: fu.aesc
+  status: attested
+  meanings:
+    en:
+      gloss: ash tree; (poetic) spear
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/æsc#Old_English
+    gloss_excerpt: ash tree; spear
+  poem_refs:
+  - old-english.26
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: æsc#Old_English
+  - work_id: hickes-1705
+    locator: p. 135, stanza 26
+- letter_id: fu.yr
+  status: disputed
+  meanings:
+    en:
+      gloss: bow (in Old English Rune Poem stanza 27); etymology debated
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/yr#Old_English
+    gloss_excerpt: rune ᚣ (no independent lexical gloss)
+  poem_refs:
+  - old-english.27
+  competing_explanations:
+  - proposal: Bow (weapon/gear carried on horseback), matching Old English Rune Poem stanza 27 and borrowed from or parallel to Old Norse ýr ('yew, bow').
+    proposed_by: Old English Rune Poem witness (Hickes 1705, stanza 27); English Wiktionary contributors
+    sources:
+    - work_id: hickes-1705
+      locator: p. 135, stanza 27
+    - work_id: en-wiktionary-ang
+      locator: yr#Old_English
+  - proposal: Alteration of Old English ūr (the u-rune name) to match the modified rune-naming pattern (like cweorð based on peorð).
+    proposed_by: English Wiktionary contributors
+    sources:
+    - work_id: en-wiktionary-ang
+      locator: yr#Old_English
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 27
+  - work_id: en-wiktionary-ang
+    locator: yr#Old_English
+- letter_id: fu.ear
+  status: disputed
+  meanings:
+    en:
+      gloss: grave / earth (in stanza 29); or sea / wave (homonym, disputed)
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/ear#Old_English
+    gloss_excerpt: billow, wave; sea, ocean; earth
+  poem_refs:
+  - old-english.29
+  competing_explanations:
+  - proposal: Grave or earth (Old English ēar, 'earth/gravel/mud', cognate with Old Norse aurr), matching Old English Rune Poem stanza 29 (flesh cooling, choosing earth as a bedfellow).
+    proposed_by: Old English Rune Poem witness (Hickes 1705, stanza 29); English Wiktionary contributors
+    sources:
+    - work_id: hickes-1705
+      locator: p. 135, stanza 29
+    - work_id: en-wiktionary-ang
+      locator: ear#Old_English
+  - proposal: Wave, billow, or sea (a homonymous poetic Old English noun ēar, listed first in Wiktionary).
+    proposed_by: English Wiktionary contributors
+    note: Does not fit the cooling-corpse imagery of stanza 29 without special reading, and is listed here because Wiktionary records both senses under ear.
+    sources:
+    - work_id: en-wiktionary-ang
+      locator: ear#Old_English
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 29
+  - work_id: en-wiktionary-ang
+    locator: ear#Old_English
+- letter_id: fu.calc
+  status: unknown
+  meanings:
+    en:
+      gloss: null
+      note: Not included in the Old English Rune Poem; English Wiktionary has no Old English entry under 'calc'.
+  lexicon_refs: []
+  poem_refs: []
+  unknown_reason: Rune ᛣ is not given a stanza in Hickes 1705 p. 135 (Old English Rune Poem) and lacks an Old English Wiktionary entry under 'calc'. It is often associated in later manuscripts with 'chalk' (cealc) or 'chalice' (calic), but no opened primary witness in this repository settles the name meaning.
+  sources:
+  - work_id: wurda-alphabet
+    locator: fu.calc
+- letter_id: fu.cealc
+  status: unknown
+  meanings:
+    en:
+      gloss: null
+      note: Old English cealc means 'chalk, plaster, mortar', but the rune name assignment to ᛤ is uncertain.
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/cealc#Old_English
+    gloss_excerpt: plaster, mortar; chalk
+  poem_refs: []
+  unknown_reason: Rune ᛤ is an epigraphic Northumbrian variant not present in Hickes 1705 p. 135; wurda-alphabet marks the name uncertain (Unicode convention). Although the Old English word cealc means 'chalk, plaster, mortar', its assignment as the historical rune name is unattested in the opened rune poems.
+  sources:
+  - work_id: wurda-alphabet
+    locator: fu.cealc
+  - work_id: en-wiktionary-ang
+    locator: cealc#Old_English
+- letter_id: fu.gar
+  status: attested
+  meanings:
+    en:
+      gloss: spear, arrow, dart
+      note: Not given a stanza in the Old English Rune Poem (Hickes 1705 p. 135 prints an unlabelled trident-like glyph below stanza 29).
+  lexicon_refs:
+  - source_id: en-wiktionary-ang
+    ref: en.wiktionary.org/wiki/gar#Old_English
+    gloss_excerpt: (poetic) spear, arrow, dart
+  poem_refs: []
+  sources:
+  - work_id: en-wiktionary-ang
+    locator: gar#Old_English
+  - work_id: wurda-alphabet
+    locator: fu.gar
