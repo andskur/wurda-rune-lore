@@ -52,3 +52,24 @@ works:
     opened: true
     accessed: "2026-12-26"
     notes: "Read directly on archive.org page images n223 (p. 134) and n224 (p. 135). Sole witness to the Old English Rune Poem after the 1731 Cotton Library fire."
+
+  - id: wimmer-1887
+    title: "Die Runenschrift"
+    author: "Ludvig F. A. Wimmer"
+    year: 1887
+    publication: "Berlin: Weidmannsche Buchhandlung (translated from Danish by F. Holthausen), pp. 275-288"
+    url: "https://archive.org/details/dierunenschrif00wimm"
+    licence: "Public domain (1887 print)"
+    opened: true
+    accessed: "2026-12-26"
+    notes: "Read directly on archive.org page images n302-n315 (pp. 275-288) for the Norwegian and Icelandic rune poems and AM 687 d 4to p. 3 Latin glosses."
+
+  - id: kalund-1884
+    title: "Smastykker 1-16, udgivne af Samfund til udgivelse af gammel nordisk litteratur (no. 1: Et gammel-norsk rune-rim og nogle islandske rune-remser)"
+    author: "Kristian Kalund"
+    year: "1884-1891"
+    publication: "Copenhagen: S. L. Mollers Bogtrykkeri, pp. 1-21 and 100-113"
+    url: null
+    licence: "Public domain (1884-1891 print)"
+    opened: false
+    notes: "Not found openly digitized online during collection. Cited only via Wimmer 1887."

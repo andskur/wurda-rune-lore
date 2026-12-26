@@ -1,0 +1,516 @@
+# Norwegian Rune Poem
+# Transcribed directly from page images of Ludvig F. A. Wimmer, Die Runenschrift
+# (Berlin: Weidmannsche Buchhandlung, 1887), pp. 275-280 (archive.org dierunenschrif00wimm,
+# leaves n302-n307). Wimmer builds his edition from the two surviving 17th-century
+# copies of the lost medieval manuscript (A = Arni Magnusson; B = Jon Eggertsson)
+# and Kr. Kalund's Smastykker (1884-1891, pp. 1-16, 100 ff.).
+# The edition text reproduces Wimmer's Old Norwegian orthography verbatim; the
+# normalised field supplies standard Old West Norse (Fornnordisk) orthography where
+# Wimmer's Old Norwegian spelling differs.
+
+id: norwegian
+name: "Norwegian Rune Poem"
+native_name: "Norsk rúnakvæði"
+language: "Old Norwegian"
+language_code: "non"
+date: "late 12th or early 13th century (per Wimmer 1887, p. 276)"
+place: "Norway (possibly western Norway, per Bugge cited in Wimmer 1887, pp. 279-280)"
+script_id: "medieval-runes"
+script_choice_note: >-
+  Wimmer 1887 prints medieval Norwegian rune forms including óss (ᚮ, med.os, not
+  yf-lb.ass), hagall (ᚼ), nauðr (ᚿ), ár (ᛆ), sól, týr, bjarkan (ᛒ), maðr (ᛘ),
+  lǫgr (ᛚ), and ýr (ᛦ). All 16 stanzas map to med.* in medieval-runes.
+
+manuscripts:
+  - id: lost-copenhagen-law-ms
+    name: "Lost medieval Norwegian law manuscript (Copenhagen University Library)"
+    date: "c. 1200"
+    repository: "Formerly Copenhagen University Library"
+    url: null
+    status: "destroyed in the Copenhagen fire of 1728"
+    notes: >-
+      Ole Worm printed the poem from this manuscript in Danica Literatura antiquissima
+      (1636, p. 105; 2nd ed. 1651, p. 95). Cited via Wimmer 1887, p. 275.
+  - id: am-copy-a
+    name: "Copy A by Arni Magnusson (Copenhagen University Library)"
+    date: "c. 1686-1689"
+    repository: "Copenhagen University Library (Arnamagnaean Collection)"
+    url: null
+    status: "extant (per Wimmer 1887, p. 275)"
+    notes: "Occasionally diverges slightly from B; cited via Wimmer 1887, pp. 275-280."
+  - id: stockholm-copy-b
+    name: "Copy B by Jon Eggertsson (Royal Library, Stockholm)"
+    date: "c. 1680-1689"
+    repository: "Royal Library (Kungliga biblioteket), Stockholm"
+    url: null
+    status: "extant (per Wimmer 1887, p. 275)"
+    notes: "Wimmer considers B to preserve the manuscript's orthography faithfully; cited via Wimmer 1887, pp. 275-280."
+
+edition:
+  work_id: wimmer-1887
+  locator: "pp. 275-280 (archive.org leaves n302-n307)"
+  url: "https://archive.org/details/dierunenschrif00wimm"
+  licence: "Public domain (1887 print)"
+  notes: >-
+    Read directly from page images of Wimmer 1887 (dierunenschrif00wimm). Wimmer notes
+    (p. 276) that the manuscript gives only the rune characters at the head of each
+    stanza; the rune names in parentheses are supplied by Wimmer. Kålund's Smastykker
+    (1884-1891) was not found openly digitized online during collection, so Wimmer 1887
+    is the opened edition.
+
+sources:
+  - work_id: wimmer-1887
+    locator: "pp. 275-280 (leaves n302-n307)"
+  - work_id: kalund-1884
+    locator: "pp. 1-16, 100 ff."
+    cited_via: wimmer-1887
+    note: "Not opened directly; not found openly digitized online."
+
+stanzas:
+  - id: norwegian.1
+    order: 1
+    runes:
+      - letter_id: med.fe
+        rune_in_source: "ᚠ"
+        rune_name_in_source: "fé"
+        unmapped_reason: null
+        note: "Rune name in parentheses supplied by Wimmer; manuscript shows rune only."
+    text:
+      edition: "vældr frænda róge; / føðesk ulfr í skóge."
+      edition_label: "Wimmer 1887, p. 276 (rune stands for opening word fé)"
+      normalised: "Fé vældr frænda rógi; føðisk ulfr í skógi."
+      normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
+    translations:
+      en:
+        text: "Wealth brings conflict among kinsfolk; the wolf grows up in the forest."
+        status: unreviewed_wurda_translation
+        uncertain: false
+        note: "Old Norwegian 'føðesk' ('is fed / grows up / lives')."
+    variants:
+      - reading: "frenda (A, B) for frænda"
+        manuscript: "A, B"
+        changes_meaning: false
+        note: "Orthographic variant noted by Wimmer (p. 276, n. 1a)."
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 276, n. 1a"
+    manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 276"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 276, stanza 1"
+
+  - id: norwegian.2
+    order: 2
+    runes:
+      - letter_id: med.ur
+        rune_in_source: "ᚢ"
+        rune_name_in_source: "úr"
+        unmapped_reason: null
+    text:
+      edition: "er af illu jarne; / opt løypr ræinn á hjarne."
+      edition_label: "Wimmer 1887, p. 276 (rune stands for opening word úr)"
+      normalised: "Úr er af illu járni; opt løypr hreinn á hjarni."
+      normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
+    translations:
+      en:
+        text: "Slag (dross) comes from bad iron; the reindeer often runs over frozen snow."
+        status: unreviewed_wurda_translation
+        uncertain: true
+        note: "Wimmer (pp. 276-277, n. 2a) cites Jon Olafsson that Icelandic úr meant 'slag, iron-dross' (compare úrt járn), whereas in other contexts úr means 'drizzle/rain'."
+    manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 276"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 276, stanza 2"
+
+  - id: norwegian.3
+    order: 3
+    runes:
+      - letter_id: med.thurs
+        rune_in_source: "ᚦ"
+        rune_name_in_source: "þurs"
+        unmapped_reason: null
+    text:
+      edition: "vældr kvenna kvillu; / kátr værðr fár af illu."
+      edition_label: "Wimmer 1887, p. 277 (rune stands for opening word þurs)"
+      normalised: "Þurs vældr kvenna kvillu; kátr verðr fár af illu."
+      normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
+    translations:
+      en:
+        text: "Thurs (giant or rune-sign) causes sickness in women; few grow cheerful from misfortune."
+        status: unreviewed_wurda_translation
+        uncertain: true
+        note: "Wimmer (p. 277, n. 3a) interprets þurs here as the magical rune-stave carved against/causing illness rather than 'giant' (contra Bugge), comparing Skírnismál v. 36 and Egils saga ch. 75. A and B show only the initial letter of kvillu."
+    variants:
+      - reading: "kvillu restored from initial 'k' in A and B"
+        manuscript: "A, B"
+        changes_meaning: false
+        note: "Restored by rhyme with illu (Wimmer 1887, p. 277, n. 3a)."
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 277, n. 3a"
+    manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 277"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 277, stanza 3"
+
+  - id: norwegian.4
+    order: 4
+    runes:
+      - letter_id: med.os
+        rune_in_source: "ᚮ"
+        rune_name_in_source: "óss"
+        unmapped_reason: null
+        note: "Wimmer prints the medieval reversed/short-branch óss rune."
+    text:
+      edition: "er flestra færða / fǫr, en skalpr er sværða."
+      edition_label: "Wimmer 1887, p. 277 (rune stands for opening word óss)"
+      normalised: "Óss er flestra ferða fǫr, en skalpr er sverða."
+      normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
+    translations:
+      en:
+        text: "Estuary (river-mouth) is the path of most voyages, while a scabbard is that of swords."
+        status: unreviewed_wurda_translation
+        uncertain: true
+        note: "Wimmer (p. 277) interprets óss as 'river-mouth, estuary' (compare the reading 'læið' in A and B), rather than 'god' (áss)."
+    variants:
+      - reading: "ᚮ er læið (subpuncted) f. f. (A); ᚮ er lęid f. f. (B)"
+        manuscript: "A, B"
+        changes_meaning: true
+        note: "Wimmer adopts 'fǫr' from AM 738 4to (1680) for metre; Bugge and B. Olsen propose 'færill'."
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 277, n. 4a-b"
+    manuscript_basis: "Copies A and B, with AM 738 4to noted in Wimmer 1887, p. 277"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 277, stanza 4"
+
+  - id: norwegian.5
+    order: 5
+    runes:
+      - letter_id: med.reid
+        rune_in_source: "ᚱ"
+        rune_name_in_source: "ræið"
+        unmapped_reason: null
+    text:
+      edition: "kvæða rossom væsta; / Reginn sló sværðet bæzta."
+      edition_label: "Wimmer 1887, p. 277 (rune stands for opening word ræið)"
+      normalised: "Reið kveða hrossum vesta; Reginn sló sverðit bezta."
+      normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
+    translations:
+      en:
+        text: "Riding, people say, is hardest on horses; Regin forged the finest sword."
+        status: unreviewed_wurda_translation
+        uncertain: false
+    variants:
+      - reading: "sló (Bugge) vs skóp (Munch) vs sauð (B. Olsen); A and B have only the initial 's'"
+        manuscript: "A, B"
+        changes_meaning: true
+        note: "Wimmer notes A and B preserve only the first letter of the verb (p. 278, n. 5b)."
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 278, n. 5b"
+    manuscript_basis: "Copies A and B, edited in Wimmer 1887, pp. 277-278"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 277, stanza 5"
+
+  - id: norwegian.6
+    order: 6
+    runes:
+      - letter_id: med.kaun
+        rune_in_source: "ᚴ"
+        rune_name_in_source: "kaun"
+        unmapped_reason: null
+    text:
+      edition: "er barna bǫlvan; / bǫl gørver mann fǫlvan."
+      edition_label: "Wimmer 1887, p. 278 (rune stands for opening word kaun)"
+      normalised: "Kaun er barna bǫlvan; bǫl gørvir mann fǫlvan."
+      normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
+    translations:
+      en:
+        text: "Ulcer (sore) is the ruin of children; calamity turns a person pale."
+        status: unreviewed_wurda_translation
+        uncertain: false
+    variants:
+      - reading: "er bæggja barna (A, B) vs B. Olsen emendation 'er barna bǫlvan'; naan (A, B) vs mann (B. Olsen) / ná(n) (Bugge)"
+        manuscript: "A, B"
+        changes_meaning: true
+        note: "Wimmer rejects Bugge's reading 'both children (boys and girls)' and adopts B. Olsen's 'barna bǫlvan' and 'mann' (p. 278, n. 6a-b)."
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 278, n. 6a-b"
+    manuscript_basis: "Copies A and B, emended after B. Olsen in Wimmer 1887, p. 278"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 278, stanza 6"
+
+  - id: norwegian.7
+    order: 7
+    runes:
+      - letter_id: med.hagall
+        rune_in_source: "ᚼ"
+        rune_name_in_source: "hagall"
+        unmapped_reason: null
+        note: "Wimmer prints the 6-arm asterisk-shaped medieval/long-branch hagall rune."
+    text:
+      edition: "er kaldastr korna; / Kristr skóp hæimenn forna."
+      edition_label: "Wimmer 1887, p. 278 (rune stands for opening word hagall)"
+      normalised: "Hagall er kaldastr korna; Kristr skóp heiminn forna."
+      normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
+    translations:
+      en:
+        text: "Hail is the coldest grain; Christ shaped the ancient world."
+        status: unreviewed_wurda_translation
+        uncertain: false
+    manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 278"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 278, stanza 7"
+
+  - id: norwegian.8
+    order: 8
+    runes:
+      - letter_id: med.naudr
+        rune_in_source: "ᚿ"
+        rune_name_in_source: "nauð"
+        unmapped_reason: null
+        note: "Wimmer prints the single-sided medieval/short-twig nauð rune (U+16BF)."
+    text:
+      edition: "gerer næppa koste; / nøktan kælr í froste."
+      edition_label: "Wimmer 1887, p. 278 (rune stands for opening word nauð)"
+      normalised: "Nauð gerir neppa kosti; nǫktan kelr í frosti."
+      normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
+    translations:
+      en:
+        text: "Hardship creates narrow choices; the bare person freezes in the frost."
+        status: unreviewed_wurda_translation
+        uncertain: false
+    manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 278"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 278, stanza 8"
+
+  - id: norwegian.9
+    order: 9
+    runes:
+      - letter_id: med.iss
+        rune_in_source: "ᛁ"
+        rune_name_in_source: "ís"
+        unmapped_reason: null
+    text:
+      edition: "kǫllum brú bræiða; / blindan þarf at læiða."
+      edition_label: "Wimmer 1887, p. 278 (rune stands for opening word ís)"
+      normalised: "Ís kǫllum brú breiða; blindan þarf at leiða."
+      normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
+    translations:
+      en:
+        text: "We call ice the wide bridge; a blind person needs to be led."
+        status: unreviewed_wurda_translation
+        uncertain: false
+    variants:
+      - reading: "bræ (A, B) emended to 'brú' by Worm, Munch, Kalund, and Bugge"
+        manuscript: "A, B"
+        changes_meaning: true
+        note: "Wimmer expresses doubt about 'brú bræiða' and compares 'breða fǫnn' in Volsunga saga ch. 1 (p. 278, n. 9a)."
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 278, n. 9a"
+    manuscript_basis: "Copies A and B, emended after Worm/Kalund in Wimmer 1887, p. 278"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 278, stanza 9"
+
+  - id: norwegian.10
+    order: 10
+    runes:
+      - letter_id: med.ar
+        rune_in_source: "ᛆ"
+        rune_name_in_source: "ár"
+        unmapped_reason: null
+        note: "Wimmer prints the single-sided medieval/short-twig ár rune (U+16C6)."
+    text:
+      edition: "er gumna góðe; / get ek at ǫrr var Fróðe."
+      edition_label: "Wimmer 1887, p. 279 (rune stands for opening word ár)"
+      normalised: "Ár er gumna góði; get ek at ǫrr var Fróði."
+      normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
+    translations:
+      en:
+        text: "A good harvest year benefits humankind; I declare that Frodi was generous."
+        status: unreviewed_wurda_translation
+        uncertain: false
+    variants:
+      - reading: "gufna (A, B) for gumna"
+        manuscript: "A, B"
+        changes_meaning: false
+        note: "Bugge takes the spelling gufna as evidence of a western Norwegian scribe (Wimmer 1887, p. 279, n. 10a)."
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 279, n. 10a"
+    manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 279"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 279, stanza 10"
+
+  - id: norwegian.11
+    order: 11
+    runes:
+      - letter_id: med.sol
+        rune_in_source: "ᛌ"
+        rune_name_in_source: "sól"
+        unmapped_reason: null
+        note: "Wimmer prints a short-twig/ringed sól rune variant (short vertical stave with small circle at bottom)."
+    text:
+      edition: "er landa ljóme; / lúti ek helgum dóme."
+      edition_label: "Wimmer 1887, p. 279 (rune stands for opening word sól)"
+      normalised: "Sól er landa ljómi; lúti ek helgum dómi."
+      normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
+    translations:
+      en:
+        text: "The sun is the radiance of lands; I bow before the holy decree (sanctity)."
+        status: unreviewed_wurda_translation
+        uncertain: true
+        note: "'helgum dómi' literally 'holy judgement/relic/holiness' (dómr)."
+    manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 279"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 279, stanza 11"
+
+  - id: norwegian.12
+    order: 12
+    runes:
+      - letter_id: med.tyr
+        rune_in_source: "ᛏ"
+        rune_name_in_source: "Týr"
+        unmapped_reason: null
+        note: "Wimmer prints the single-sided medieval/short-twig týr rune (U+16D0)."
+    text:
+      edition: "er æinendr ása; / opt værðr smiðr at blása."
+      edition_label: "Wimmer 1887, p. 279 (rune stands for opening word Týr)"
+      normalised: "Týr er einhendr Ása; opt verðr smiðr at blása."
+      normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
+    translations:
+      en:
+        text: "Tyr is the one-handed god among the Aesir; a smith often has to blow the bellows."
+        status: unreviewed_wurda_translation
+        uncertain: false
+        note: "Wimmer explains 'æinendr' = 'æinhændr' ('one-handed') (p. 279, n. 12a)."
+    manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 279"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 279, stanza 12"
+
+  - id: norwegian.13
+    order: 13
+    runes:
+      - letter_id: med.bjork
+        rune_in_source: "ᛒ"
+        rune_name_in_source: "bjarkan"
+        unmapped_reason: null
+    text:
+      edition: "er laufgrónstr líma; / Loki bar flærðar tíma."
+      edition_label: "Wimmer 1887, p. 279 (rune stands for opening word bjarkan)"
+      normalised: "Bjarkan er laufgrœnstr líma; Loki bar flærðar tíma."
+      normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
+    translations:
+      en:
+        text: "Birch-bough is the leafiest-green of branches; Loki brought a time of deceit."
+        status: unreviewed_wurda_translation
+        uncertain: true
+        note: "Wimmer (pp. 279-280, n. 13a-b) notes bjarkan means 'leafy birch twig' (distinct from bjǫrk 'birch tree'), and 'flærðar tíma' refers to misfortune/ill-luck brought by deceit."
+    variants:
+      - reading: "Loki (A) vs Loke (B)"
+        manuscript: "A, B"
+        changes_meaning: false
+        note: "Wimmer discusses the i/e ending alternation (pp. 279-280, n. 13b)."
+        sources:
+          - work_id: wimmer-1887
+            locator: "pp. 279-280, n. 13b"
+    manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 279"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 279, stanza 13"
+
+  - id: norwegian.14
+    order: 14
+    runes:
+      - letter_id: med.madr
+        rune_in_source: "ᛘ"
+        rune_name_in_source: "maðr"
+        unmapped_reason: null
+    text:
+      edition: "er moldar auki; / mikil er græip á hauki."
+      edition_label: "Wimmer 1887, p. 280 (rune stands for opening word maðr)"
+      normalised: "Maðr er moldar auki; mikil er greip á hauki."
+      normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
+    translations:
+      en:
+        text: "Humankind increases the dust of earth; great is the talon on a hawk."
+        status: unreviewed_wurda_translation
+        uncertain: false
+    manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 280"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 280, stanza 14"
+
+  - id: norwegian.15
+    order: 15
+    runes:
+      - letter_id: med.logr
+        rune_in_source: "ᛚ"
+        rune_name_in_source: "lǫgr"
+        unmapped_reason: null
+    text:
+      edition: "er, er fællr ór fjalle / foss; en gull ero nosser."
+      edition_label: "Wimmer 1887, p. 280 (rune stands for opening word lǫgr)"
+      normalised: "Lǫgr er, er fellr ór fjalli foss; en gull eru hnossir."
+      normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
+    translations:
+      en:
+        text: "Water is what pours down from a mountain as a waterfall; yet gold objects are treasures."
+        status: unreviewed_wurda_translation
+        uncertain: true
+        note: "Stanza 15 uses internal rhyme instead of end rhyme (Wimmer 1887, p. 276 and p. 280, n. 15a). Wimmer takes lǫgr as the subject ('water is when a waterfall falls from a mountain'), while F. Jonsson and Bugge take foss as the subject."
+    variants:
+      - reading: "ᛚ er þat er (A, B) vs 'lǫgr er, er' (F. Jonsson, Wimmer)"
+        manuscript: "A, B"
+        changes_meaning: false
+        note: "Wimmer (p. 280, n. 15a) reads 'lǫgr'r er' for metre."
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 280, n. 15a"
+    manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 280"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 280, stanza 15"
+
+  - id: norwegian.16
+    order: 16
+    runes:
+      - letter_id: med.yr
+        rune_in_source: "ᛦ"
+        rune_name_in_source: "ýr"
+        unmapped_reason: null
+    text:
+      edition: "er vetrgrónstr viða; / vant er, er brennr, at svíða."
+      edition_label: "Wimmer 1887, p. 280 (rune stands for opening word ýr)"
+      normalised: "Ýr er vetrgrœnstr viða; vant er, er brennr, at svíða."
+      normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
+    translations:
+      en:
+        text: "Yew is the greenest of trees in winter; when it burns, it tends to singe."
+        status: unreviewed_wurda_translation
+        uncertain: false
+        note: "Fixes the truncated spelling 'ew' in the old app."
+    variants:
+      - reading: "vant (uant B) er þar er (A, B) vs 'vant er, er' (Wimmer)"
+        manuscript: "A, B"
+        changes_meaning: false
+        note: "Metrical adjustment by Wimmer (p. 280, n. 16b)."
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 280, n. 16b"
+    manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 280"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 280, stanza 16"

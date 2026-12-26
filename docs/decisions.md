@@ -91,3 +91,17 @@ here when that poem is added.
   stanzas 20 (`m`) and 24 (`d`) and are likely supplemented from another
   manuscript source; they are recorded as notes separate from the Cotton Otho
   B.x verse text.
+
+### Norwegian, Icelandic, and Swedish Rune Poems (`med.*`)
+
+The three later Nordic rune poems map their 16 rune stanzas to `med.*` in
+`medieval-runes` (`med.fe`, `med.ur`, `med.thurs`, `med.os`, `med.reid`,
+`med.kaun`, `med.hagall`, `med.naudr`, `med.iss`, `med.ar`, `med.sol`,
+`med.tyr`, `med.bjork`, `med.madr`, `med.logr`, `med.yr`). On the Wimmer 1887
+page images (pp. 276-286), both the Norwegian and Icelandic poems show medieval
+forms including `óss` (`ᚮ`, matching `med.os` rather than `yf-lb.ass`),
+`hagall` (`ᚼ`), `nauð` (`ᚿ`), `ár` (`ᛆ`), medieval `sól`, `bjarkan` (`ᛒ`),
+`maðr` (`ᛘ`), and `ýr` (`ᛦ`, with Icelandic double-arrow variant in stanza
+16). Swedish stanzas 17-19 (the three calendar golden-number signs `ᛮ`, `ᛯ`,
+`ᛰ`) have no id in `wurda-alphabet` and carry `letter_id: null` with an
+explicit `unmapped_reason`.
