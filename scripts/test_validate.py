@@ -22,7 +22,7 @@ def copy_base(tmp: pathlib.Path) -> pathlib.Path:
             shutil.copytree(src, dst)
         else:
             shutil.copy2(src, dst)
-    for d in ("poems", "restricted", "kennings", "meanings", "docs", "reports"):
+    for d in ("poems", "third-party", "kennings", "meanings", "docs", "reports"):
         (tmp / d).mkdir(exist_ok=True)
     return tmp
 
@@ -221,6 +221,41 @@ class ValidateRepoTests(unittest.TestCase):
             errs = validate_repo(tmp)
             self.assertTrue(any("em dash" in e for e in errs), errs)
             self.assertTrue(any("tracker id" in e for e in errs), errs)
+
+    def test_third_party_requires_credit_link_and_rights(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            tmp = copy_base(pathlib.Path(td))
+            base_tp = {
+                "id": "sample-en",
+                "poem_id": "sample",
+                "language": "en",
+                "rights": "© Author. Used with permission. Not covered by this repository's licence.",
+                "open_licence": False,
+                "credit": "Author Name",
+                "source_url": "https://example.org/poem",
+                "stanzas": [
+                    {
+                        "stanza_id": "sample.1",
+                        "text": "Sample translation.",
+                        "status": "third_party_permission",
+                    }
+                ],
+            }
+            for field in ("credit", "source_url", "rights"):
+                bad = dict(base_tp)
+                del bad[field]
+                write_yaml(tmp / "third-party" / "sample-en.yaml", bad)
+                errs = validate_repo(tmp)
+                self.assertTrue(any(field in e for e in errs), (field, errs))
+
+                blank = dict(base_tp)
+                blank[field] = "   "
+                write_yaml(tmp / "third-party" / "sample-en.yaml", blank)
+                errs = validate_repo(tmp)
+                self.assertTrue(any(field in e for e in errs), (field, errs))
+
+            write_yaml(tmp / "third-party" / "sample-en.yaml", base_tp)
+            self.assertEqual(validate_repo(tmp), [])
 
 
 if __name__ == "__main__":
