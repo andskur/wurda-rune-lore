@@ -330,11 +330,11 @@ stanzas:
         unmapped_reason: null
         note: "Margin shows Latin value 'i' and rune name 'is'."
     text:
-      edition: "byþ ofer cealdunge metum slidor glisnaþ glæs hluttur gimmum gelicust. flor forste ge ƿoruht fæger ansyne :."
+      edition: "byþ ofer cealdunge metum slidor glisnaþ glæs hluttur gimmum gelicust. flor forste ge poruht fæger ansyne :."
       edition_label: "Hickes 1705, p. 135"
       edition_verbatim_punctuation: true
       normalised: "Īs byþ oferceald, ungemetum slidor; glisnaþ glæshlūttur, gimmum gelīcust, flōr forste geworuht, fæger ansȳne."
-      normalised_basis: "Standard Old English poetic orthography; Hickes prints 'ofer cealdunge metum' for 'oferceald, ungemetum' and 'ge ƿoruht' (image: check exact letters)"
+      normalised_basis: "Standard Old English poetic orthography; Hickes prints 'ofer cealdunge metum' for 'oferceald, ungemetum' and 'ge poruht' (p/wynn confusion for 'geworuht')"
     translations:
       en:
         text: "Ice feels intensely cold and slick past measure; it gleams transparent like glass, rivaling gemstones, a floor built by frost, lovely to look at."
