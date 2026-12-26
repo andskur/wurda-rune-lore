@@ -116,3 +116,24 @@ works:
     opened: true
     accessed: "2026-12-26"
     notes: "Read directly on archive.org page images n57 (p. 12) and n328-n330 (pp. 283-285)."
+
+  - id: senra-silva-2010
+    title: "The Names of the u-Rune"
+    author: "Inmaculada Senra Silva"
+    year: 2010
+    publication: "Futhark: International Journal of Runic Studies 1 (2010), pp. 109-122"
+    url: "https://www.diva-portal.org/smash/get/diva2:381122/FULLTEXT01.pdf"
+    licence: "Open access journal (Futhark 1, 2010)"
+    opened: true
+    accessed: "2026-12-26"
+    notes: "Read directly from DiVA PDF; p. 117 prints and translates the six rune kennings of N A104 (Bo old church, Telemark), citing Louis-Jensen 1994, p. 36."
+
+  - id: louis-jensen-1994
+    title: "Norrone runekenningar (cited in Senra Silva 2010, p. 117)"
+    author: "Jonna Louis-Jensen"
+    year: 1994
+    publication: "Cited via Senra Silva 2010 (Futhark 1, p. 117)"
+    url: null
+    licence: "Copyrighted scholarly publication"
+    opened: false
+    notes: "Not opened directly; cited via senra-silva-2010."
