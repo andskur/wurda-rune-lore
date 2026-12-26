@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wurda.org/schemas/rune-lore/meanings.schema.json",
+  "title": "Wurda Rune Name Meanings",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["script_id", "alphabet_note", "entries"],
+  "$defs": {
+    "sourceRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["work_id"],
+      "properties": {
+        "work_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "locator": { "type": "string", "minLength": 1 },
+        "cited_via": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "note": { "type": "string" }
+      }
+    }
+  },
+  "properties": {
+    "script_id": { "type": "string", "minLength": 1 },
+    "alphabet_note": { "type": "string", "minLength": 1 },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["letter_id", "status", "meanings", "lexicon_refs", "poem_refs", "sources"],
+        "properties": {
+          "letter_id": { "type": "string", "minLength": 1 },
+          "status": {
+            "type": "string",
+            "enum": ["attested", "reconstructed", "disputed", "unknown"]
+          },
+          "meanings": {
+            "type": "object",
+            "minProperties": 1,
+            "propertyNames": { "pattern": "^[a-z]{2,3}$" },
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["gloss"],
+              "properties": {
+                "gloss": { "type": ["string", "null"] },
+                "note": { "type": "string" }
+              }
+            }
+          },
+          "lexicon_refs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["source_id", "ref"],
+              "properties": {
+                "source_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+                "ref": { "type": "string", "minLength": 1 },
+                "gloss_excerpt": { "type": "string" }
+              }
+            }
+          },
+          "poem_refs": {
+            "type": "array",
+            "items": { "type": "string", "pattern": "^[a-z0-9-]+\\.[0-9]+$" }
+          },
+          "competing_explanations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["proposal", "proposed_by", "sources"],
+              "properties": {
+                "proposal": { "type": "string", "minLength": 1 },
+                "proposed_by": { "type": "string", "minLength": 1 },
+                "note": { "type": "string" },
+                "sources": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": { "$ref": "#/$defs/sourceRef" }
+                }
+              }
+            }
+          },
+          "unknown_reason": { "type": "string", "minLength": 1 },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "#/$defs/sourceRef" }
+          }
+        },
+        "allOf": [
+          {
+            "if": { "properties": { "status": { "const": "disputed" } } },
+            "then": {
+              "required": ["competing_explanations"],
+              "properties": {
+                "competing_explanations": { "minItems": 2 }
+              }
+            }
+          },
+          {
+            "if": { "properties": { "status": { "const": "unknown" } } },
+            "then": {
+              "required": ["unknown_reason"]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

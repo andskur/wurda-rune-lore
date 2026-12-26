@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wurda.org/schemas/rune-lore/works.schema.json",
+  "title": "Wurda Rune Lore Bibliography",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["works"],
+  "properties": {
+    "works": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "author", "year", "publication", "url", "licence", "opened"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+          "title": { "type": "string", "minLength": 1 },
+          "author": { "type": "string", "minLength": 1 },
+          "year": { "type": ["integer", "string"] },
+          "publication": { "type": "string", "minLength": 1 },
+          "url": { "type": ["string", "null"] },
+          "archive_url": { "type": ["string", "null"] },
+          "licence": { "type": "string", "minLength": 1 },
+          "opened": { "type": "boolean" },
+          "accessed": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+          "notes": { "type": "string" }
+        }
+      }
+    }
+  }
+}

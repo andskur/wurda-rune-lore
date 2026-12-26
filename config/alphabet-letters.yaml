@@ -1,0 +1,264 @@
+# Pinned letter ids from andskur/wurda-alphabet.
+# Generated from the commits listed below; rune names remain in wurda-alphabet.
+repository: andskur/wurda-alphabet
+sources:
+  main: 62f22acf9f79a0681c7cabaf339b99f6babeb894
+  old-english: cf2b329b58d8235037eba8572cbb84e2cbd61f2c
+scripts:
+  elder-futhark:
+    branch: main
+    commit: 62f22acf9f79a0681c7cabaf339b99f6babeb894
+    path: data/scripts/elder-futhark.toml
+    letters:
+      - id: elder.fehu
+        char: "ᚠ"
+      - id: elder.uruz
+        char: "ᚢ"
+      - id: elder.thurisaz
+        char: "ᚦ"
+      - id: elder.ansuz
+        char: "ᚨ"
+      - id: elder.raido
+        char: "ᚱ"
+      - id: elder.kaunan
+        char: "ᚲ"
+      - id: elder.gebo
+        char: "ᚷ"
+      - id: elder.wunjo
+        char: "ᚹ"
+      - id: elder.hagalaz
+        char: "ᚺ"
+      - id: elder.naudiz
+        char: "ᚾ"
+      - id: elder.isaz
+        char: "ᛁ"
+      - id: elder.jera
+        char: "ᛃ"
+      - id: elder.eihwaz
+        char: "ᛇ"
+      - id: elder.pertho
+        char: "ᛈ"
+      - id: elder.algiz
+        char: "ᛉ"
+      - id: elder.sowilo
+        char: "ᛊ"
+      - id: elder.tiwaz
+        char: "ᛏ"
+      - id: elder.berkanan
+        char: "ᛒ"
+      - id: elder.ehwaz
+        char: "ᛖ"
+      - id: elder.mannaz
+        char: "ᛗ"
+      - id: elder.laguz
+        char: "ᛚ"
+      - id: elder.ingwaz
+        char: "ᛜ"
+      - id: elder.othala
+        char: "ᛟ"
+      - id: elder.dagaz
+        char: "ᛞ"
+  younger-futhark.long-branch:
+    branch: main
+    commit: 62f22acf9f79a0681c7cabaf339b99f6babeb894
+    path: data/scripts/younger-futhark.long-branch.toml
+    letters:
+      - id: yf-lb.fe
+        char: "ᚠ"
+      - id: yf-lb.ur
+        char: "ᚢ"
+      - id: yf-lb.thurs
+        char: "ᚦ"
+      - id: yf-lb.ass
+        char: "ᚬ"
+      - id: yf-lb.reid
+        char: "ᚱ"
+      - id: yf-lb.kaun
+        char: "ᚴ"
+      - id: yf-lb.hagall
+        char: "ᚼ"
+      - id: yf-lb.naudr
+        char: "ᚾ"
+      - id: yf-lb.iss
+        char: "ᛁ"
+      - id: yf-lb.ar
+        char: "ᛅ"
+      - id: yf-lb.sol
+        char: "ᛋ"
+      - id: yf-lb.tyr
+        char: "ᛏ"
+      - id: yf-lb.bjork
+        char: "ᛒ"
+      - id: yf-lb.madr
+        char: "ᛘ"
+      - id: yf-lb.logr
+        char: "ᛚ"
+      - id: yf-lb.yr
+        char: "ᛦ"
+  younger-futhark.short-twig:
+    branch: main
+    commit: 62f22acf9f79a0681c7cabaf339b99f6babeb894
+    path: data/scripts/younger-futhark.short-twig.toml
+    letters:
+      - id: yf-st.fe
+        char: "ᚠ"
+      - id: yf-st.ur
+        char: "ᚢ"
+      - id: yf-st.thurs
+        char: "ᚦ"
+      - id: yf-st.ass
+        char: "ᚭ"
+      - id: yf-st.reid
+        char: "ᚱ"
+      - id: yf-st.kaun
+        char: "ᚴ"
+      - id: yf-st.hagall
+        char: "ᚽ"
+      - id: yf-st.naudr
+        char: "ᚿ"
+      - id: yf-st.iss
+        char: "ᛁ"
+      - id: yf-st.ar
+        char: "ᛆ"
+      - id: yf-st.sol
+        char: "ᛌ"
+      - id: yf-st.tyr
+        char: "ᛐ"
+      - id: yf-st.bjork
+        char: "ᛓ"
+      - id: yf-st.madr
+        char: "ᛙ"
+      - id: yf-st.logr
+        char: "ᛚ"
+      - id: yf-st.yr
+        char: "ᛧ"
+  medieval-runes:
+    branch: main
+    commit: 62f22acf9f79a0681c7cabaf339b99f6babeb894
+    path: data/scripts/medieval-runes.toml
+    letters:
+      - id: med.fe
+        char: "ᚠ"
+      - id: med.ur
+        char: "ᚢ"
+      - id: med.thurs
+        char: "ᚦ"
+      - id: med.os
+        char: "ᚮ"
+      - id: med.reid
+        char: "ᚱ"
+      - id: med.kaun
+        char: "ᚴ"
+      - id: med.hagall
+        char: "ᚼ"
+      - id: med.naudr
+        char: "ᚿ"
+      - id: med.iss
+        char: "ᛁ"
+      - id: med.ar
+        char: "ᛆ"
+      - id: med.sol
+        char: "ᛌ"
+      - id: med.tyr
+        char: "ᛏ"
+      - id: med.bjork
+        char: "ᛒ"
+      - id: med.madr
+        char: "ᛘ"
+      - id: med.logr
+        char: "ᛚ"
+      - id: med.yr
+        char: "ᛦ"
+      - id: med.e
+        char: "ᛂ"
+      - id: med.g
+        char: "ᚵ"
+      - id: med.d
+        char: "ᛑ"
+      - id: med.p
+        char: "ᛔ"
+      - id: med.y
+        char: "ᚤ"
+      - id: med.ae
+        char: "ᛅ"
+      - id: med.oe
+        char: "ᚯ"
+      - id: med.v
+        char: "ᚡ"
+      - id: med.eth
+        char: "ᚧ"
+      - id: med.s-long
+        char: "ᛋ"
+      - id: med.n-long
+        char: "ᚾ"
+      - id: med.eng
+        char: "ᚶ"
+      - id: med.l-dotted
+        char: "ᛛ"
+  anglo-frisian-futhorc:
+    branch: old-english
+    commit: cf2b329b58d8235037eba8572cbb84e2cbd61f2c
+    path: data/scripts/anglo-frisian-futhorc.toml
+    letters:
+      - id: fu.feoh
+        char: "ᚠ"
+      - id: fu.ur
+        char: "ᚢ"
+      - id: fu.thorn
+        char: "ᚦ"
+      - id: fu.os
+        char: "ᚩ"
+      - id: fu.rad
+        char: "ᚱ"
+      - id: fu.cen
+        char: "ᚳ"
+      - id: fu.gyfu
+        char: "ᚷ"
+      - id: fu.wynn
+        char: "ᚹ"
+      - id: fu.haegl
+        char: "ᚻ"
+      - id: fu.nyd
+        char: "ᚾ"
+      - id: fu.is
+        char: "ᛁ"
+      - id: fu.ger
+        char: "ᛡ"
+      - id: fu.eoh
+        char: "ᛇ"
+      - id: fu.peorth
+        char: "ᛈ"
+      - id: fu.eolhx
+        char: "ᛉ"
+      - id: fu.sigel
+        char: "ᛋ"
+      - id: fu.tir
+        char: "ᛏ"
+      - id: fu.beorc
+        char: "ᛒ"
+      - id: fu.eh
+        char: "ᛖ"
+      - id: fu.mann
+        char: "ᛗ"
+      - id: fu.lagu
+        char: "ᛚ"
+      - id: fu.ing
+        char: "ᛝ"
+      - id: fu.ethel
+        char: "ᛟ"
+      - id: fu.daeg
+        char: "ᛞ"
+      - id: fu.ac
+        char: "ᚪ"
+      - id: fu.aesc
+        char: "ᚫ"
+      - id: fu.yr
+        char: "ᚣ"
+      - id: fu.ear
+        char: "ᛠ"
+      - id: fu.calc
+        char: "ᛣ"
+      - id: fu.cealc
+        char: "ᛤ"
+      - id: fu.gar
+        char: "ᚸ"
