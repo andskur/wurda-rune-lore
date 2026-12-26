@@ -467,7 +467,7 @@ stanzas:
       normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
     translations:
       en:
-        text: "Water is what pours down from a mountain as a waterfall; yet gold objects are treasures."
+        text: "Water is what pours down from a mountain as a waterfall; and ornaments are made of gold."
         status: unreviewed_wurda_translation
         uncertain: true
         note: "Stanza 15 uses internal rhyme instead of end rhyme (Wimmer 1887, p. 276 and p. 280, n. 15a). Wimmer takes lǫgr as the subject ('water is when a waterfall falls from a mountain'), while F. Jonsson and Bugge take foss as the subject."

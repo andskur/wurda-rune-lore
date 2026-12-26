@@ -105,3 +105,9 @@ forms including `óss` (`ᚮ`, matching `med.os` rather than `yf-lb.ass`),
 16). Swedish stanzas 17-19 (the three calendar golden-number signs `ᛮ`, `ᛯ`,
 `ᛰ`) have no id in `wurda-alphabet` and carry `letter_id: null` with an
 explicit `unmapped_reason`.
+
+Because the Norwegian, Icelandic, and Swedish stanzas use `med.*` rather than
+`yf-lb.*`, links from those stanzas to Younger Futhark rune name meanings
+(`meanings/younger-futhark.yaml`, keyed by `yf-lb.*`) will go through the
+cross-alphabet rune link layer planned in a later task rather than direct id
+equality.
