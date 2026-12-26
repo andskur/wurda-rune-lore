@@ -4,12 +4,7 @@
 # directly during collection; the primary runological edition check remains open.
 source_group: n-a104
 source_kind: inscription
-description: >-
-  Six medieval rune kennings in inscription N A104 (Bo old church, Telemark, Norway) spelling
-  Guðrún (kuþrun). Referenced by id only; no Rundata ODbL text is copied. Checked only through
-  Senra Silva (2010, Futhark 1, p. 117), citing Louis-Jensen (1994, p. 36, opened: false); neither
-  Norges innskrifter med de yngre runer nor Louis-Jensen 1994 was opened directly, so the primary
-  runological edition check remains open.
+description: 'Six medieval rune kennings in inscription N A104 (Bo old church, Telemark, Norway) spelling Guðrún (kuþrun). Referenced by id only; no Rundata ODbL text is copied. Checked only through Senra Silva (2010, Futhark 1, p. 117), citing Louis-Jensen (1994, p. 36, opened: false); neither Norges innskrifter med de yngre runer nor Louis-Jensen 1994 was opened directly, so the primary runological edition check remains open.'
 classification_rule_ref: docs/decisions.md#kenning-vs-description-rule
 items:
 - id: n-a104.1
@@ -17,16 +12,14 @@ items:
   inscription_id: n-a104
   inscription_signum: N A104
   letter_id: med.kaun
-  rune_value_note: Encodes the rune kaun (k), standing for g in the name Guðrún (Senra Silva 2010, p.
-    117).
+  rune_value_note: Encodes the rune kaun (k), standing for g in the name Guðrún (Senra Silva 2010, p. 117).
   expression:
     edition: null
     normalised: sótt er barna
     manuscript: null
-  kind: description
-  kind_doubtful: true
-  kind_note: States what kaun is ('sickness of children'); borderline between literal definition and metonymic
-    rune kenning.
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive plural barna + sótt): ''sickness of children'', standing for kaun (k/g).'
   reading_uncertain: false
   translations:
     en:
@@ -58,16 +51,14 @@ items:
   inscription_id: n-a104
   inscription_signum: N A104
   letter_id: med.ur
-  rune_value_note: Encodes the rune úr (u) as 'light rain' (contrasting with Norwegian poem 'slag'; Senra
-    Silva 2010, p. 117).
+  rune_value_note: Encodes the rune úr (u) as 'light rain' (contrasting with Norwegian poem 'slag'; Senra Silva 2010, p. 117).
   expression:
     edition: null
     normalised: fjón svinkanda
     manuscript: null
-  kind: description
+  kind: kenning
   kind_doubtful: true
-  kind_note: Literally 'hatred of the worker' (describing rain's hostility to labourers); borderline with
-    metonymic kenning.
+  kind_note: 'Genitive determinant svinkanda + noun fjón (''hatred of the worker''): doubtful only because svinkandi is a substantivised present participle acting as a noun.'
   reading_uncertain: false
   translations:
     en:
@@ -129,6 +120,7 @@ items:
     cited_via: senra-silva-2010
   - work_id: wurda-inscriptions-n-a104
     locator: id n-a104 (reference only; no Rundata text copied)
+  kind_note: 'Two nouns (genitive singular fjalls + íbúi): ''inhabitant of the mountain'', standing for þurs (þ).'
 - id: n-a104.4
   source_kind: inscription
   inscription_id: n-a104
@@ -139,10 +131,9 @@ items:
     edition: null
     normalised: hests erfaði
     manuscript: null
-  kind: description
-  kind_doubtful: true
-  kind_note: Literal description of riding ('toil of the horse'), formatted like a rune kenning (compare
-    Icelandic 'jórs erfiði'). Note spelling 'ærfaði' in Senra Silva 2010, p. 117.
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive singular hests + erfaði): ''toil of the horse'', standing for reið (r).'
   reading_uncertain: false
   translations:
     en:
@@ -179,9 +170,9 @@ items:
     edition: null
     normalised: heys víti
     manuscript: null
-  kind: description
-  kind_doubtful: true
-  kind_note: States rain's harm to hay ('destruction/penalty of hay'); borderline with metonymic kenning.
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive singular heys + víti): ''destruction of hay'', standing for úr (u).'
   reading_uncertain: false
   translations:
     en:
@@ -218,10 +209,9 @@ items:
     edition: null
     normalised: þræls vansæla
     manuscript: null
-  kind: description
-  kind_doubtful: true
-  kind_note: Literal description of need/bondage ('unhappiness of a thrall'); borderline with metonymic
-    kenning.
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive singular þræls + vansæla): ''unhappiness of a thrall'', standing for nauð (n).'
   reading_uncertain: false
   translations:
     en:
