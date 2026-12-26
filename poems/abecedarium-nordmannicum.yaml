@@ -1,0 +1,420 @@
+# Abecedarium Nordmannicum
+# Transcribed directly from page images of:
+# 1. K. Muellenhoff and W. Scherer, Denkmaeler deutscher Poesie und Prosa aus dem VIII-XII
+#    Jahrhundert, 2nd ed. (Berlin, 1873), section V, p. 12 and commentary pp. 283-285
+#    (archive.org denkmlerdeutsc00mluoft, leaves n57, n328-n330).
+# 2. L. F. A. Wimmer, Die Runenschrift (Berlin, 1887), pp. 235-237 (archive.org
+#    dierunenschrif00wimm, leaves n262-n264), printing a facsimile of Cod. Sang. 878 p. 321
+#    after Ildefons von Arx's second drawing (with Massmann and Hattemer adjustments).
+
+id: abecedarium-nordmannicum
+name: "Abecedarium Nordmannicum"
+native_name: "Abecedarium Nord(mannicum)"
+language: "Hybrid Old Norse, Old Saxon, and Old High German"
+language_code: "osx"
+date: "9th century"
+place: "St. Gallen (possibly composed in northern Germany / Fulda)"
+script_id: "younger-futhark.long-branch"
+script_choice_note: >-
+  Maps the 16 Younger Futhark signs in the manuscript facsimile (Wimmer 1887, p. 236;
+  Muellenhoff & Scherer 1873, p. 12) to yf-lb.* in younger-futhark.long-branch, noting
+  the early m-before-l sequence (man before lagu, as in the Elder Futhark), the short-twig
+  ar/naud-like diagonal bar printed by Muellenhoff, and the early looped m-shape.
+
+manuscripts:
+  - id: cod-sang-878
+    name: "St. Gallen, Stiftsbibliothek, Cod. Sang. 878, p. 321"
+    date: "9th century (Walahfrid Strabo's vademecum)"
+    repository: "Stiftsbibliothek St. Gallen"
+    url: "https://www.e-codices.unifr.ch/en/list/one/csg/0878"
+    status: "extant, severely damaged by 19th-century chemical reagent treatment"
+    notes: >-
+      Wimmer 1887 (pp. 235-236) and Muellenhoff & Scherer 1873 (pp. 283-285) record that
+      Ildefons von Arx applied a chemical reagent before his second drawing (printed by
+      W. Grimm in 1828), followed by inspections by Massmann (1830) and Hattemer (1844).
+      Because the manuscript ink darkened afterward, these 19th-century facsimiles remain
+      essential witnesses. Above/below the Nordic runes appear Anglo-Saxon gloss runes
+      (including four disputed Anglo-Saxon runes under 'feu forman').
+
+edition:
+  work_id: muellenhoff-scherer-1873
+  locator: "section V, p. 12 (leaf n57); commentary pp. 283-285 (leaves n328-n330)"
+  url: "https://archive.org/details/denkmlerdeutsc00mluoft"
+  licence: "Public domain (1873 print)"
+  notes: >-
+    Cross-checked directly against Wimmer 1887, pp. 235-236 (leaves n262-n263).
+    Note that the manuscript distributes the 16 runes across three rows (corresponding to
+    lines 1-5, 6-8, and 9-11) with vertical bars dividing phrases.
+
+sources:
+  - work_id: muellenhoff-scherer-1873
+    locator: "p. 12; pp. 283-285"
+  - work_id: wimmer-1887
+    locator: "pp. 235-237 (leaves n262-n264)"
+
+stanzas:
+  - id: abecedarium-nordmannicum.1
+    order: 1
+    runes:
+      - letter_id: yf-lb.fe
+        rune_in_source: "ᚠ"
+        rune_name_in_source: "feu"
+        unmapped_reason: null
+        note: "Manuscript places four unclear Anglo-Saxon runes beneath 'feu forman' (vArx wreaw, Massmann wreal, Hattemer wreat; Muellenhoff p. 284)."
+    text:
+      edition: "Feu forman,"
+      edition_label: "Muellenhoff & Scherer 1873, p. 12"
+      normalised: "Feu forman,"
+      normalised_basis: "Muellenhoff & Scherer 1873, p. 12"
+    translations:
+      en:
+        text: "Wealth (comes) first,"
+        status: unreviewed_wurda_translation
+        uncertain: false
+        note: "Muellenhoff (p. 284) connects 'forman' (instrumental of first ordinal) with 'stabu' in line 3."
+    manuscript_basis: "Cod. Sang. 878, p. 321 (via vArx, Massmann, Hattemer)"
+    sources:
+      - work_id: muellenhoff-scherer-1873
+        locator: "p. 12, line 1; p. 284"
+      - work_id: wimmer-1887
+        locator: "p. 236"
+
+  - id: abecedarium-nordmannicum.2
+    order: 2
+    runes:
+      - letter_id: yf-lb.ur
+        rune_in_source: "ᚢ"
+        rune_name_in_source: "ûr"
+        unmapped_reason: null
+    text:
+      edition: "Ûr after,"
+      edition_label: "Muellenhoff & Scherer 1873, p. 12"
+      normalised: "Ûr after,"
+      normalised_basis: "Muellenhoff & Scherer 1873, p. 12"
+    translations:
+      en:
+        text: "ur (aurochs / slag / drizzle) after,"
+        status: unreviewed_wurda_translation
+        uncertain: true
+        note: "The poem gives only the rune name without glossing which sense of ur is intended."
+    manuscript_basis: "Cod. Sang. 878, p. 321 (via vArx, Massmann, Hattemer)"
+    sources:
+      - work_id: muellenhoff-scherer-1873
+        locator: "p. 12, line 2; p. 284"
+      - work_id: wimmer-1887
+        locator: "p. 236"
+
+  - id: abecedarium-nordmannicum.3
+    order: 3
+    runes:
+      - letter_id: yf-lb.thurs
+        rune_in_source: "ᚦ"
+        rune_name_in_source: "thuris"
+        unmapped_reason: null
+    text:
+      edition: "Thuris thritten stabu;"
+      edition_label: "Muellenhoff & Scherer 1873, p. 12"
+      normalised: "Thuris thritten stabu;"
+      normalised_basis: "Muellenhoff & Scherer 1873, p. 12"
+    translations:
+      en:
+        text: "thurs (giant) as the third stave;"
+        status: unreviewed_wurda_translation
+        uncertain: false
+        note: "Muellenhoff (p. 284) notes 'thuris' matches Norse þurs, not Old English þorn."
+    variants:
+      - reading: "thritn (vArx 2nd drawing), thritten (Massmann), thrieten (Hattemer)"
+        manuscript: "Cod. Sang. 878, p. 321"
+        changes_meaning: false
+        sources:
+          - work_id: muellenhoff-scherer-1873
+            locator: "p. 284"
+    manuscript_basis: "Cod. Sang. 878, p. 321 (via vArx, Massmann, Hattemer)"
+    sources:
+      - work_id: muellenhoff-scherer-1873
+        locator: "p. 12, line 3; p. 284"
+      - work_id: wimmer-1887
+        locator: "p. 236"
+
+  - id: abecedarium-nordmannicum.4
+    order: 4
+    runes:
+      - letter_id: yf-lb.ass
+        rune_in_source: "ᚬ"
+        rune_name_in_source: "ôs"
+        unmapped_reason: null
+        note: "Wimmer p. 236 prints the two-branch downward-slanted Danish óss rune."
+    text:
+      edition: "Ôs ist himo oboro,"
+      edition_label: "Muellenhoff & Scherer 1873, p. 12"
+      normalised: "Ôs ist himo oboro,"
+      normalised_basis: "Muellenhoff & Scherer 1873, p. 12"
+    translations:
+      en:
+        text: "os (god / river-mouth) comes after it,"
+        status: unreviewed_wurda_translation
+        uncertain: true
+        note: "Muellenhoff (p. 284) reads 'oboro' as 'further/following' ('ulterior, posterior') rather than 'higher'."
+    variants:
+      - reading: "imo (vArx 2nd drawing), ist hiemo/keno? (Massmann), heno (Hattemer)"
+        manuscript: "Cod. Sang. 878, p. 321"
+        changes_meaning: true
+        sources:
+          - work_id: muellenhoff-scherer-1873
+            locator: "p. 284"
+    manuscript_basis: "Cod. Sang. 878, p. 321 (via vArx, Massmann, Hattemer)"
+    sources:
+      - work_id: muellenhoff-scherer-1873
+        locator: "p. 12, line 4; p. 284"
+      - work_id: wimmer-1887
+        locator: "p. 236"
+
+  - id: abecedarium-nordmannicum.5
+    order: 5
+    runes:
+      - letter_id: yf-lb.reid
+        rune_in_source: "ᚱ"
+        rune_name_in_source: "rât"
+        unmapped_reason: null
+        note: "Muellenhoff (p. 284) notes 'rât' follows Old English rād rather than Old Norse reið."
+    text:
+      edition: "Rât endôst ritan."
+      edition_label: "Muellenhoff & Scherer 1873, p. 12"
+      normalised: "Rât endôst (w)rîtan."
+      normalised_basis: "Muellenhoff & Scherer 1873, p. 12; Wimmer p. 236 facsimile prints 'uuritan'"
+    translations:
+      en:
+        text: "rad (riding) is written at the end (of the first row)."
+        status: unreviewed_wurda_translation
+        uncertain: true
+        note: "Muellenhoff (pp. 284-285) explains 'endôst' as Lachmann's emendation for 'endos' ('at the end') and 'ritan' (MS 'uuritan') as past participle 'written' (for giwritan)."
+    variants:
+      - reading: "rat end / os uuritan (vArx 2nd drawing); rat end(i?) os uurit(a?) (Massmann); raesn os uurita (Hattemer)"
+        manuscript: "Cod. Sang. 878, p. 321"
+        changes_meaning: true
+        sources:
+          - work_id: muellenhoff-scherer-1873
+            locator: "p. 284"
+          - work_id: wimmer-1887
+            locator: "p. 236"
+    manuscript_basis: "Cod. Sang. 878, p. 321 (via vArx, Massmann, Hattemer)"
+    sources:
+      - work_id: muellenhoff-scherer-1873
+        locator: "p. 12, line 5; pp. 284-285"
+      - work_id: wimmer-1887
+        locator: "p. 236"
+
+  - id: abecedarium-nordmannicum.6
+    order: 6
+    runes:
+      - letter_id: yf-lb.kaun
+        rune_in_source: "ᚴ"
+        rune_name_in_source: "chaon"
+        unmapped_reason: null
+        note: "Muellenhoff (p. 285) notes 'chaon' points to Old Norse kaun, not Old English cen."
+    text:
+      edition: "Chaon thanne cliuôt,"
+      edition_label: "Muellenhoff & Scherer 1873, p. 12"
+      normalised: "Chaon thanne cliuôt,"
+      normalised_basis: "Muellenhoff & Scherer 1873, p. 12"
+    translations:
+      en:
+        text: "Kaun then clings (follows closely),"
+        status: unreviewed_wurda_translation
+        uncertain: true
+        note: "Muellenhoff (p. 285) compares Old High German kleben ('to stick, adhere') for 'cliuôt' (vArx reads 'diuet', Massmann 'diuot')."
+    variants:
+      - reading: "diuet (vArx 2nd drawing), diuot (Massmann), omitted (Hattemer, vArx 1st); J. Grimm proposed chuimet"
+        manuscript: "Cod. Sang. 878, p. 321"
+        changes_meaning: true
+        sources:
+          - work_id: muellenhoff-scherer-1873
+            locator: "p. 285"
+          - work_id: wimmer-1887
+            locator: "p. 236"
+    manuscript_basis: "Cod. Sang. 878, p. 321 (via vArx, Massmann, Hattemer)"
+    sources:
+      - work_id: muellenhoff-scherer-1873
+        locator: "p. 12, line 6; p. 285"
+      - work_id: wimmer-1887
+        locator: "p. 236"
+
+  - id: abecedarium-nordmannicum.7
+    order: 7
+    runes:
+      - letter_id: yf-lb.hagall
+        rune_in_source: "ᚼ"
+        rune_name_in_source: "hagal"
+        unmapped_reason: null
+      - letter_id: yf-lb.naudr
+        rune_in_source: "ᚾ"
+        rune_name_in_source: "naut"
+        unmapped_reason: null
+        note: "Muellenhoff prints the crossing-bar long-branch naut rune (U+16BE)."
+    text:
+      edition: "Hagal Naut habêt,"
+      edition_label: "Muellenhoff & Scherer 1873, p. 12"
+      normalised: "Hagal Naut habêt,"
+      normalised_basis: "Muellenhoff & Scherer 1873, p. 12"
+    translations:
+      en:
+        text: "Hagal (hail) holds Naut (need),"
+        status: unreviewed_wurda_translation
+        uncertain: false
+        note: "Muellenhoff (p. 285) interprets 'habet' as one letter holding/carrying the next."
+    variants:
+      - reading: "nau: (vArx), naut (Massmann), na (Hattemer)"
+        manuscript: "Cod. Sang. 878, p. 321"
+        changes_meaning: false
+        sources:
+          - work_id: muellenhoff-scherer-1873
+            locator: "p. 285"
+    manuscript_basis: "Cod. Sang. 878, p. 321 (via vArx, Massmann, Hattemer)"
+    sources:
+      - work_id: muellenhoff-scherer-1873
+        locator: "p. 12, line 7; p. 285"
+      - work_id: wimmer-1887
+        locator: "p. 236"
+
+  - id: abecedarium-nordmannicum.8
+    order: 8
+    runes:
+      - letter_id: yf-lb.iss
+        rune_in_source: "ᛁ"
+        rune_name_in_source: "îs"
+        unmapped_reason: null
+      - letter_id: yf-lb.ar
+        rune_in_source: "ᛅ"
+        rune_name_in_source: "âr"
+        unmapped_reason: null
+      - letter_id: yf-lb.sol
+        rune_in_source: "ᛋ"
+        rune_name_in_source: "sôl"
+        unmapped_reason: null
+        note: "In the manuscript, the sól rune stands before 'endi' (Muellenhoff p. 284)."
+    text:
+      edition: "Îs Âr endi Sôl,"
+      edition_label: "Muellenhoff & Scherer 1873, p. 12"
+      normalised: "Îs, Âr endi Sôl,"
+      normalised_basis: "Muellenhoff & Scherer 1873, p. 12"
+    translations:
+      en:
+        text: "Is (ice), Ar (year), and Sol (sun),"
+        status: unreviewed_wurda_translation
+        uncertain: false
+    manuscript_basis: "Cod. Sang. 878, p. 321 (via vArx, Massmann, Hattemer)"
+    sources:
+      - work_id: muellenhoff-scherer-1873
+        locator: "p. 12, line 8; p. 285"
+      - work_id: wimmer-1887
+        locator: "p. 236"
+
+  - id: abecedarium-nordmannicum.9
+    order: 9
+    runes:
+      - letter_id: yf-lb.tyr
+        rune_in_source: "ᛏ"
+        rune_name_in_source: "Tiu"
+        unmapped_reason: null
+        note: "The rune is mutilated in the MS (missing left arm, appearing like a single-sided or hooked stave; Muellenhoff p. 285, Wimmer p. 236)."
+      - letter_id: yf-lb.bjork
+        rune_in_source: "ᛒ"
+        rune_name_in_source: "brica"
+        unmapped_reason: null
+      - letter_id: yf-lb.madr
+        rune_in_source: "ᛘ"
+        rune_name_in_source: "man"
+        unmapped_reason: null
+        note: "Manuscript places m BEFORE l (like Elder Futhark), with an early looped m-form (Wimmer p. 236)."
+    text:
+      edition: "Tiu Brica endi Man midi,"
+      edition_label: "Muellenhoff & Scherer 1873, p. 12"
+      normalised: "Tiu, Brica endi Man midi,"
+      normalised_basis: "Muellenhoff & Scherer 1873, p. 12"
+    translations:
+      en:
+        text: "Tiu (Tyr), Brica (birch), and Man (man) in the middle,"
+        status: unreviewed_wurda_translation
+        uncertain: true
+        note: "Muellenhoff (p. 285) notes 'Tiu' is Lachmann's conjecture where vArx 2nd drawing has traces 'III' and Massmann read 'isu'; 'brica' appears as 'brita' in vArx and Hattemer."
+    variants:
+      - reading: "brita (vArx 2nd, Hattemer), brica / brita? (Massmann); 'isu' (Massmann) for 'Tiu'"
+        manuscript: "Cod. Sang. 878, p. 321"
+        changes_meaning: true
+        sources:
+          - work_id: muellenhoff-scherer-1873
+            locator: "p. 285"
+          - work_id: wimmer-1887
+            locator: "p. 236"
+    manuscript_basis: "Cod. Sang. 878, p. 321 (via vArx, Massmann, Hattemer)"
+    sources:
+      - work_id: muellenhoff-scherer-1873
+        locator: "p. 12, line 9; p. 285"
+      - work_id: wimmer-1887
+        locator: "p. 236"
+
+  - id: abecedarium-nordmannicum.10
+    order: 10
+    runes:
+      - letter_id: yf-lb.logr
+        rune_in_source: "ᛚ"
+        rune_name_in_source: "lagu"
+        unmapped_reason: null
+    text:
+      edition: "Lagu thê leohto:"
+      edition_label: "Muellenhoff & Scherer 1873, p. 12"
+      normalised: "Lagu thê leohto:"
+      normalised_basis: "Muellenhoff & Scherer 1873, p. 12"
+    translations:
+      en:
+        text: "Lagu (water) the bright:"
+        status: unreviewed_wurda_translation
+        uncertain: true
+        note: "Reading 'the leohto' ('the bright/clear'); Massmann read 'ihc' for 'the', and vArx 1st drawing / Hattemer have 'laga' (Muellenhoff p. 285)."
+    variants:
+      - reading: "laga (vArx 1st, Hattemer); ihc (Massmann) for the"
+        manuscript: "Cod. Sang. 878, p. 321"
+        changes_meaning: false
+        sources:
+          - work_id: muellenhoff-scherer-1873
+            locator: "p. 285"
+    manuscript_basis: "Cod. Sang. 878, p. 321 (via vArx, Massmann, Hattemer)"
+    sources:
+      - work_id: muellenhoff-scherer-1873
+        locator: "p. 12, line 10; p. 285"
+      - work_id: wimmer-1887
+        locator: "p. 236"
+
+  - id: abecedarium-nordmannicum.11
+    order: 11
+    runes:
+      - letter_id: yf-lb.yr
+        rune_in_source: "ᛦ"
+        rune_name_in_source: "ŷr"
+        unmapped_reason: null
+    text:
+      edition: "Ŷr al bihabêt."
+      edition_label: "Muellenhoff & Scherer 1873, p. 12"
+      normalised: "Ŷr al bihabêt."
+      normalised_basis: "Muellenhoff & Scherer 1873, p. 12"
+    translations:
+      en:
+        text: "Yr (yew) encloses all."
+        status: unreviewed_wurda_translation
+        uncertain: true
+        note: "Muellenhoff (p. 285) reads 'bihabêt' ('holds/encloses all', i.e. ends the row), rejecting Grimm/Lachmann's 'bihabendi' which merged 'midi' from line 9."
+    variants:
+      - reading: "bihabe (vArx 2nd), bihabet (Massmann), bihab (Hattemer); J. Grimm proposed bihabendi"
+        manuscript: "Cod. Sang. 878, p. 321"
+        changes_meaning: true
+        sources:
+          - work_id: muellenhoff-scherer-1873
+            locator: "p. 285"
+          - work_id: wimmer-1887
+            locator: "p. 236"
+    manuscript_basis: "Cod. Sang. 878, p. 321 (via vArx, Massmann, Hattemer)"
+    sources:
+      - work_id: muellenhoff-scherer-1873
+        locator: "p. 12, line 11; p. 285"
+      - work_id: wimmer-1887
+        locator: "p. 236"

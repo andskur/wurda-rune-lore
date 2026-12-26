@@ -1,0 +1,916 @@
+# Icelandic Rune Poem
+# Transcribed directly from page images of Ludvig F. A. Wimmer, Die Runenschrift
+# (Berlin: Weidmannsche Buchhandlung, 1887), pp. 281-288 (archive.org dierunenschrif00wimm,
+# leaves n308-n315). Wimmer prints normalised Icelandic orthography grounded in AM 687 d 4to
+# (late 15th c., p. 2), supplementing illegible words from AM 461 12mo, AM 749 4to, and
+# Jon Olafsson's Runologia (AM 413 fol., JOa and JOb), and prints the 15 Latin-to-Icelandic
+# word-chain glosses from AM 687 d 4to p. 3 on pp. 287-288.
+
+id: icelandic
+name: "Icelandic Rune Poem"
+native_name: "Íslenzka rúnakvæði"
+language: "Old Icelandic"
+language_code: "non"
+date: "late 15th century (earliest manuscript AM 687 d 4to)"
+place: "Iceland"
+script_id: "medieval-runes"
+script_choice_note: >-
+  Wimmer 1887 prints medieval rune shapes matching the Norwegian poem (óss ᚮ med.os,
+  hagall ᚼ, nauð ᚿ, ár ᛆ, sól, týr, bjarkan ᛒ, maðr ᛘ, lǫgr ᛚ, and ýr shown with the
+  late Icelandic double-arrow shape ᛨ/med.yr). All 16 stanzas map to med.* in
+  medieval-runes.
+
+manuscripts:
+  - id: am-687-d-4to
+    name: "AM 687 d 4to (Arnamagnaean Collection, Copenhagen)"
+    date: "late 15th century"
+    repository: "Arnamagnaean Collection, Copenhagen University Library (per Wimmer 1887, p. 281)"
+    url: null
+    status: "extant (parchment; partly illegible in places)"
+    notes: >-
+      Shows the rune characters only (without names in the poem itself) on p. 2, adding
+      after each stanza a Latin word and a poetic term for 'king' (for example 'aurum. fylkir').
+      On the facing p. 3 it contains a Latin-to-Icelandic word chain for 15 of the 16 runes
+      (omitting maðr). Cited via Wimmer 1887, pp. 281-288.
+  - id: am-461-12mo
+    name: "AM 461 12mo (Arnamagnaean Collection, Copenhagen)"
+    date: "16th century"
+    repository: "Arnamagnaean Collection, Copenhagen University Library (per Wimmer 1887, p. 281)"
+    url: null
+    status: "extant (parchment)"
+    notes: "Gives the rune names without rune characters; omits stanza 16 (ýr). Cited via Wimmer 1887, pp. 281-287."
+  - id: am-749-4to
+    name: "AM 749 4to (Arnamagnaean Collection, Copenhagen)"
+    date: "17th century"
+    repository: "Arnamagnaean Collection, Copenhagen University Library (per Wimmer 1887, p. 281)"
+    url: null
+    status: "extant (paper)"
+    notes: "Gives both names and rune signs in Latin alphabetical order, adding later dotted runes. Cited via Wimmer 1887, pp. 281-287."
+  - id: am-413-fol
+    name: "AM 413 fol. (Runologia of Jon Olafsson of Grunnavik; formerly Addit. 8 fol.)"
+    date: "1732 (rewritten and expanded 1752)"
+    repository: "Arnamagnaean Collection, Copenhagen University Library (per Wimmer 1887, p. 281)"
+    url: null
+    status: "extant (paper)"
+    notes: >-
+      Contains two closely matching texts: JOa (pp. 130-135, Latin order with dotted runes)
+      and JOb (p. 140 f., traditional order with lǫgr before maðr, twig-runes). Cited via
+      Wimmer 1887, pp. 281-287.
+
+edition:
+  work_id: wimmer-1887
+  locator: "pp. 281-288 (archive.org leaves n308-n315)"
+  url: "https://archive.org/details/dierunenschrif00wimm"
+  licence: "Public domain (1887 print)"
+  notes: >-
+    Read directly from page images of Wimmer 1887 (dierunenschrif00wimm). Main readings
+    follow AM 687 d 4to p. 2 as edited by Wimmer, with illegible spots filled from AM 461,
+    AM 749, and AM 413 fol. (JOa/JOb). Wimmer also prints the 15 AM 687 d 4to p. 3
+    word-chain glosses (pp. 287-288). Together with the 16 inline Latin + king-name notes,
+    each stanza carries 2 notes (stanza 14 carries 1 because maðr is omitted on p. 3),
+    giving 31 notes in total.
+
+sources:
+  - work_id: wimmer-1887
+    locator: "pp. 281-288 (leaves n308-n315)"
+  - work_id: kalund-1884
+    locator: "pp. 16-21, 102 f., 111-113"
+    cited_via: wimmer-1887
+    note: "Not opened directly; not found openly digitized online."
+
+stanzas:
+  - id: icelandic.1
+    order: 1
+    runes:
+      - letter_id: med.fe
+        rune_in_source: "ᚠ"
+        rune_name_in_source: "fé"
+        unmapped_reason: null
+        note: "AM 687 d 4to p. 2 shows the rune only; name supplied from p. 3 (Wimmer 1887, p. 281)."
+    text:
+      edition: "er frænda róg / ok flæðar viti / ok grafseiðs gata."
+      edition_label: "Wimmer 1887, p. 282 (base: AM 687 d 4to p. 2; rune stands for fé)"
+      normalised: "Fé er frænda róg ok flæðar viti ok grafseiðs gata."
+      normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
+    translations:
+      en:
+        text: "Wealth is strife of kinsfolk, beacon of the flood-tide (sea), and path of the grave-fish (serpent)."
+        status: unreviewed_wurda_translation
+        uncertain: false
+        note: "Gold in mythic poetry is called 'fire/beacon of the sea' and 'path/bed of the serpent (Fafnir)'."
+    stanza_notes:
+      - kind: "latin_and_king_heiti"
+        text: "aurum. fylkir."
+        manuscript: "AM 687 d 4to, p. 2"
+        translations:
+          en:
+            text: "gold; leader (king-word starting with f)"
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 282, stanza 1"
+      - kind: "latin_word_chain"
+        text: "Aurum gull, gull er fé, fé er rúnastafr."
+        manuscript: "AM 687 d 4to, p. 3"
+        translations:
+          en:
+            text: "Aurum is gold; gold is fé (wealth); fé is a rune-stave."
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 287"
+    variants:
+      - reading: "fyrða gaman ('joy of men') for flæðar viti"
+        manuscript: "AM 461 12mo, AM 749 4to, JOb"
+        changes_meaning: true
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 282, n. 1b"
+      - reading: "Fofnis bani ('Fafnir's bane') for flæðar viti"
+        manuscript: "JOa"
+        changes_meaning: true
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 282, n. 1b"
+      - reading: "grafþvengs (gata) for grafseiðs"
+        manuscript: "AM 461 12mo"
+        changes_meaning: false
+        note: "Both grafseiðr and grafþvengr are serpent kennings (Wimmer p. 282, n. 1c)."
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 282, n. 1c"
+    manuscript_basis: "AM 687 d 4to, p. 2"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 282, stanza 1"
+
+  - id: icelandic.2
+    order: 2
+    runes:
+      - letter_id: med.ur
+        rune_in_source: "ᚢ"
+        rune_name_in_source: "úr"
+        unmapped_reason: null
+    text:
+      edition: "er skýja grátr / ok skara þverrir / ok hirðis hatr."
+      edition_label: "Wimmer 1887, p. 282 (base: AM 687 d 4to p. 2; rune stands for úr)"
+      normalised: "Úr er skýja grátr ok skara þverrir ok hirðis hatr."
+      normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
+    translations:
+      en:
+        text: "Drizzle is the weeping of clouds, reducer of ice-crust, and hatred of the herdsman."
+        status: unreviewed_wurda_translation
+        uncertain: false
+        note: "Wimmer (p. 282, n. 2b) follows F. Jonsson in reading skara as gen. pl. of skǫr ('edge of an ice sheet' / crusted snow)."
+    stanza_notes:
+      - kind: "latin_and_king_heiti"
+        text: "umbre. vísi."
+        manuscript: "AM 687 d 4to, p. 2"
+        translations:
+          en:
+            text: "shade/rain (error for imber 'rain-shower'); prince (king-word starting with v/u)"
+            status: unreviewed_wurda_translation
+        note: "Wimmer (p. 282, n. 2b) notes 'umbre' is a mistake for Latin 'imber' ('rain-shower')."
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 282, stanza 2 and n. 2b"
+      - kind: "latin_word_chain"
+        text: "Ymber skúr, skúr er úr, úr er rúnastafr."
+        manuscript: "AM 687 d 4to, p. 3"
+        translations:
+          en:
+            text: "Imber (shower) is skúr (shower); skúr is úr (drizzle); úr is a rune-stave."
+            status: unreviewed_wurda_translation
+        note: "Wimmer (p. 287, n. 1) notes the MS abbreviates 'ybs' indistinctly for 'imber'."
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 287"
+    manuscript_basis: "AM 687 d 4to, p. 2"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 282, stanza 2"
+
+  - id: icelandic.3
+    order: 3
+    runes:
+      - letter_id: med.thurs
+        rune_in_source: "ᚦ"
+        rune_name_in_source: "þurs"
+        unmapped_reason: null
+    text:
+      edition: "er kvenna kvǫl / ok kletta búi / ok varðrúnar verr."
+      edition_label: "Wimmer 1887, p. 283 (base: AM 687 d 4to p. 2, supplemented from AM 749 and JO; rune stands for þurs)"
+      normalised: "Þurs er kvenna kvǫl ok kletta búi ok varðrúnar verr."
+      normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
+    translations:
+      en:
+        text: "Thurs is women's torment, rock-dweller, and a giantess's spouse."
+        status: unreviewed_wurda_translation
+        uncertain: true
+        note: "Wimmer (p. 283, n. 3a) interprets þurs in line 1 as the runic sign/stave causing torment, and in lines 2-3 as 'giant'. Varðrúnar (lit. 'guardian-rune' or giantess name) is partly indistinct in AM 687 d 4to."
+    stanza_notes:
+      - kind: "latin_and_king_heiti"
+        text: "saturnus. þengill."
+        manuscript: "AM 687 d 4to, p. 2"
+        translations:
+          en:
+            text: "Saturn (classical giant/Titan parallel); lord (king-word starting with þ)"
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 283, stanza 3"
+      - kind: "latin_word_chain"
+        text: "Fantasma er skrimsl, skrimsl er þu(rs), þ(urs) er rúnastafr."
+        manuscript: "AM 687 d 4to, p. 3"
+        translations:
+          en:
+            text: "Phantasma (apparition/monster) is skrimsl (monster); skrimsl is þurs; þurs is a rune-stave."
+            status: unreviewed_wurda_translation
+        note: "Wimmer (p. 287, n. 2) notes the final letters of þurs/þuss are nearly illegible."
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 287"
+    variants:
+      - reading: "síðfǫrull seggr ('late-travelling man') for varðrúnar verr"
+        manuscript: "AM 461 12mo"
+        changes_meaning: true
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 283, n. 3c"
+      - reading: "íbúi ('inhabitant') for búi (illegible in AM 687)"
+        manuscript: "AM 461 12mo"
+        changes_meaning: false
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 283, n. 3b"
+    manuscript_basis: "AM 687 d 4to, p. 2, supplemented by AM 749 4to and AM 413 fol."
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 283, stanza 3"
+
+  - id: icelandic.4
+    order: 4
+    runes:
+      - letter_id: med.os
+        rune_in_source: "ᚮ"
+        rune_name_in_source: "óss"
+        unmapped_reason: null
+        note: "AM 687 d 4to p. 2 treats óss here as 'god' (Odin, Jupiter), whereas p. 3 glosses it as Latin 'flumen' ('river-mouth, stream')."
+    text:
+      edition: "er aldingautr / ok ásgarðs jǫfurr / ok valhallar vísi."
+      edition_label: "Wimmer 1887, p. 283 (base: AM 687 d 4to p. 2; rune stands for óss)"
+      normalised: "Óss er aldingautr ok Ásgarðs jǫfurr ok Valhallar vísi."
+      normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
+    translations:
+      en:
+        text: "God (Odin) is the ancient Gaut, prince of Asgard, and ruler of Valhalla."
+        status: unreviewed_wurda_translation
+        uncertain: false
+    stanza_notes:
+      - kind: "latin_and_king_heiti"
+        text: "jupiter. oddviti."
+        manuscript: "AM 687 d 4to, p. 2"
+        translations:
+          en:
+            text: "Jupiter (Latin equivalent of Odin here); chieftain (king-word starting with o)"
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 283, stanza 4"
+      - kind: "latin_word_chain"
+        text: "Flumen straumr, straumr er óss, óss er rúnastafr."
+        manuscript: "AM 687 d 4to, p. 3"
+        translations:
+          en:
+            text: "Flumen (river) is straumr (stream); straumr is óss (river-mouth); óss is a rune-stave."
+            status: unreviewed_wurda_translation
+        note: "Wimmer (p. 288) points out that p. 3 gives the younger river-mouth meaning here and moves 'Jupiter' to Týr."
+        sources:
+          - work_id: wimmer-1887
+            locator: "pp. 287-288"
+    manuscript_basis: "AM 687 d 4to, p. 2"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 283, stanza 4"
+
+  - id: icelandic.5
+    order: 5
+    runes:
+      - letter_id: med.reid
+        rune_in_source: "ᚱ"
+        rune_name_in_source: "reið"
+        unmapped_reason: null
+    text:
+      edition: "er sitjandi sæla / ok snúðig ferð / ok jórs erfiði."
+      edition_label: "Wimmer 1887, p. 283 (base: AM 687 d 4to p. 2; rune stands for reið)"
+      normalised: "Reið er sitjandi sæla ok snúðig ferð ok jórs erfiði."
+      normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
+    translations:
+      en:
+        text: "Riding is seated comfort, a brisk journey, and toil for the steed."
+        status: unreviewed_wurda_translation
+        uncertain: false
+        note: "Wimmer (p. 283, n. 5c) notes 'jórs' stands for older 'jós' ('horse' gen. sg.)."
+    stanza_notes:
+      - kind: "latin_and_king_heiti"
+        text: "iter. ræsir."
+        manuscript: "AM 687 d 4to, p. 2"
+        translations:
+          en:
+            text: "journey; leader/king (king-word starting with r)"
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 283, stanza 5"
+      - kind: "latin_word_chain"
+        text: "Iter vegr, vegr fǫr, [fǫr] (e)r reið, reið er rúnastafr."
+        manuscript: "AM 687 d 4to, p. 3"
+        translations:
+          en:
+            text: "Iter (journey) is vegr (road); vegr is fǫr (journey); fǫr is reið (riding); reið is a rune-stave."
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 287"
+    manuscript_basis: "AM 687 d 4to, p. 2"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 283, stanza 5"
+
+  - id: icelandic.6
+    order: 6
+    runes:
+      - letter_id: med.kaun
+        rune_in_source: "ᚴ"
+        rune_name_in_source: "kaun"
+        unmapped_reason: null
+    text:
+      edition: "er barna bǫl / ok bardagi / ok holdfúa hús."
+      edition_label: "Wimmer 1887, p. 283 (base: AM 687 d 4to p. 2; rune stands for kaun)"
+      normalised: "Kaun er barna bǫl ok bardagi ok holdfúa hús."
+      normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
+    translations:
+      en:
+        text: "Ulcer is harm to children, a scourging, and a house of rotting flesh."
+        status: unreviewed_wurda_translation
+        uncertain: true
+        note: "Wimmer (pp. 283-284, n. 6b) takes 'bardagi' as 'chastisement/scourging' (matching Latin 'flagella')."
+    stanza_notes:
+      - kind: "latin_and_king_heiti"
+        text: "flagella. konungr."
+        manuscript: "AM 687 d 4to, p. 2"
+        translations:
+          en:
+            text: "scourges/whips (matching bardagi); king (king-word starting with k)"
+            status: unreviewed_wurda_translation
+        note: "Wimmer (p. 284, n. 6b) confirms the MS reads 'flagella', correcting Bugge's conjecture 'flag[mona]'."
+        sources:
+          - work_id: wimmer-1887
+            locator: "pp. 283-284"
+      - kind: "latin_word_chain"
+        text: "Wulnus sár, sár er kaun, kaun er rúnastafr."
+        manuscript: "AM 687 d 4to, p. 3"
+        translations:
+          en:
+            text: "Vulnus (wound) is sár (wound/sore); sár is kaun (ulcer); kaun is a rune-stave."
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 287"
+    variants:
+      - reading: "bardaga fǫr ('marks/traces of beating') for bardagi"
+        manuscript: "JOb (printed by Kalund)"
+        changes_meaning: true
+        note: "Wimmer (p. 284, n. 6b) prefers single-word 'bardagi' attested in AM 687, AM 461, AM 749, and JOa."
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 284, n. 6b"
+    manuscript_basis: "AM 687 d 4to, p. 2"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 283, stanza 6"
+
+  - id: icelandic.7
+    order: 7
+    runes:
+      - letter_id: med.hagall
+        rune_in_source: "ᚼ"
+        rune_name_in_source: "hagall"
+        unmapped_reason: null
+    text:
+      edition: "er kaldakorn / ok krapadrífa / ok snáka sótt."
+      edition_label: "Wimmer 1887, p. 284 (base: AM 687 d 4to p. 2; rune stands for hagall)"
+      normalised: "Hagall er kaldakorn ok krapadrífa ok snáka sótt."
+      normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
+    translations:
+      en:
+        text: "Hail is a cold grain, driving sleet, and the sickness of snakes."
+        status: unreviewed_wurda_translation
+        uncertain: false
+    stanza_notes:
+      - kind: "latin_and_king_heiti"
+        text: "grando. hildingr."
+        manuscript: "AM 687 d 4to, p. 2"
+        translations:
+          en:
+            text: "hail; warrior-king (king-word starting with h)"
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 284, stanza 7"
+      - kind: "latin_word_chain"
+        text: "(Niv)es er snjór, snjór er hagl, hagall er rúnastafr."
+        manuscript: "AM 687 d 4to, p. 3"
+        translations:
+          en:
+            text: "Nives (snows) is snjór (snow); snjór is hagl (hail); hagall is a rune-stave."
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 287"
+    manuscript_basis: "AM 687 d 4to, p. 2"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 284, stanza 7"
+
+  - id: icelandic.8
+    order: 8
+    runes:
+      - letter_id: med.naudr
+        rune_in_source: "ᚿ"
+        rune_name_in_source: "nauð"
+        unmapped_reason: null
+    text:
+      edition: "er þýjar þrá / ok þungr kostr / ok vássamlig verk."
+      edition_label: "Wimmer 1887, p. 284 (base: AM 687 d 4to p. 2, supplemented by AM 749 and JO; rune stands for nauð)"
+      normalised: "Nauð er þýjar þrá ok þungr kostr ok vássamlig verk."
+      normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
+    translations:
+      en:
+        text: "Need (bondage) is the grief of a bondwoman, a hard lot, and exhausting labour."
+        status: unreviewed_wurda_translation
+        uncertain: false
+        note: "Wimmer (p. 284, n. 8a) glosses 'þrá' as grief/sorrow ('aegritudo animi, maeror')."
+    stanza_notes:
+      - kind: "latin_and_king_heiti"
+        text: "opera. niflungr."
+        manuscript: "AM 687 d 4to, p. 2"
+        translations:
+          en:
+            text: "labour/works (matching 'verk'); Niflung (king-word starting with n)"
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 284, stanza 8"
+      - kind: "latin_word_chain"
+        text: "Flagella er bardagi, bardagi er nauð, nauð er rúnastafr."
+        manuscript: "AM 687 d 4to, p. 3"
+        translations:
+          en:
+            text: "Flagella (scourges) is bardagi (beating/strife); bardagi is nauð (need/hardship); nauð is a rune-stave."
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 287"
+    variants:
+      - reading: "þvera erfiði ('irksome/contrary toil') for þungr kostr"
+        manuscript: "AM 461 12mo"
+        changes_meaning: true
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 284, n. 8b"
+    manuscript_basis: "AM 687 d 4to, p. 2, supplemented by AM 749 4to and AM 413 fol."
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 284, stanza 8"
+
+  - id: icelandic.9
+    order: 9
+    runes:
+      - letter_id: med.iss
+        rune_in_source: "ᛁ"
+        rune_name_in_source: "íss"
+        unmapped_reason: null
+    text:
+      edition: "er árbǫrkr / ok unnar þak / ok feigra manna fár."
+      edition_label: "Wimmer 1887, p. 284 (base: AM 687 d 4to p. 2, supplemented by AM 461, AM 749, and JO; rune stands for íss)"
+      normalised: "Íss er árbǫrkr ok unnar þak ok feigra manna fár."
+      normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
+    translations:
+      en:
+        text: "Ice is bark of the river, roof of the wave, and peril of doomed men."
+        status: unreviewed_wurda_translation
+        uncertain: false
+    stanza_notes:
+      - kind: "latin_and_king_heiti"
+        text: "glacies. jǫfurr."
+        manuscript: "AM 687 d 4to, p. 2"
+        translations:
+          en:
+            text: "ice; prince/king (king-word starting with i/j)"
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 284, stanza 9"
+      - kind: "latin_word_chain"
+        text: "(Fr)ig(us) er frost, frost er íss, íss er rúnastafr."
+        manuscript: "AM 687 d 4to, p. 3"
+        translations:
+          en:
+            text: "Frigus (cold) is frost; frost is íss (ice); íss is a rune-stave."
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 287"
+    variants:
+      - reading: "unnar þekja ('roofing of the wave') for unnar þak"
+        manuscript: "JOa"
+        changes_meaning: false
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 284, n. 9b"
+      - reading: "feigs fár (JOa), feigs manns forað (AM 461), feigs forað (AM 749, JOb) for feigra manna fár"
+        manuscript: "AM 461, AM 749, JOa, JOb"
+        changes_meaning: false
+        sources:
+          - work_id: wimmer-1887
+            locator: "pp. 284-285, n. 9c"
+    manuscript_basis: "AM 687 d 4to, p. 2, supplemented by AM 461 12mo, AM 749 4to, and AM 413 fol."
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 284, stanza 9"
+
+  - id: icelandic.10
+    order: 10
+    runes:
+      - letter_id: med.ar
+        rune_in_source: "ᛆ"
+        rune_name_in_source: "ár"
+        unmapped_reason: null
+    text:
+      edition: "er gumna góði / ok gott sumar / ok algróinn akr."
+      edition_label: "Wimmer 1887, p. 285 (base: AM 687 d 4to p. 2, supplemented by AM 749 and JO; rune stands for ár)"
+      normalised: "Ár er gumna góði ok gott sumar ok algróinn akr."
+      normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
+    translations:
+      en:
+        text: "A good year is a blessing to people, a fine summer, and a fully grown field."
+        status: unreviewed_wurda_translation
+        uncertain: false
+        note: "Some later printings (including the old app) omit the second 'ok' between 'gott sumar' and 'algróinn akr', so splitting only on 'ok' yields two parts instead of three; Wimmer 1887 p. 285 prints both 'ok' conjunctions."
+    stanza_notes:
+      - kind: "latin_and_king_heiti"
+        text: "annus. allvaldr."
+        manuscript: "AM 687 d 4to, p. 2"
+        translations:
+          en:
+            text: "year; all-ruler (king-word starting with a)"
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 285, stanza 10"
+      - kind: "latin_word_chain"
+        text: "Estas er sumar, sumar er ár, ár er rúnastafr."
+        manuscript: "AM 687 d 4to, p. 3"
+        translations:
+          en:
+            text: "Aestas (summer) is sumar; sumar is ár (good year); ár is a rune-stave."
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 287"
+    variants:
+      - reading: "dala dreyri ('moisture/blood of valleys', i.e. rivers, taking ár as nom. pl. of á 'river') for algróinn akr"
+        manuscript: "AM 687 d 4to"
+        changes_meaning: true
+        note: "Wimmer (p. 285, n. 10c) notes 'dala' is indistinct in AM 687; this reading puns on á 'river' rather than ár 'harvest year'."
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 285, n. 10c"
+      - reading: "glatt sumar (JOb) for gott sumar; ok vel flest þat er vill (AM 461) for algróinn akr"
+        manuscript: "AM 461, JOb"
+        changes_meaning: true
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 285, n. 10b-c"
+    manuscript_basis: "AM 687 d 4to, p. 2, supplemented by AM 749 4to and AM 413 fol."
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 285, stanza 10"
+
+  - id: icelandic.11
+    order: 11
+    runes:
+      - letter_id: med.sol
+        rune_in_source: "ᛌ"
+        rune_name_in_source: "sól"
+        unmapped_reason: null
+        note: "Wimmer prints the ringed short-twig sól rune variant."
+    text:
+      edition: "er skýja skjǫldr / ok skínandi rǫðull / ok ísa aldrtregi."
+      edition_label: "Wimmer 1887, p. 285 (base: AM 687 d 4to p. 2; rune stands for sól)"
+      normalised: "Sól er skýja skjǫldr ok skínandi rǫðull ok ísa aldrtregi."
+      normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
+    translations:
+      en:
+        text: "Sun is shield of the clouds, shining halo (sun-disc), and life-bane of ice."
+        status: unreviewed_wurda_translation
+        uncertain: false
+        note: "Wimmer (p. 285, n. 11a) notes 'skýja skjǫldr' probably reflects a misunderstanding of Grímnismál v. 38."
+    stanza_notes:
+      - kind: "latin_and_king_heiti"
+        text: "rota. siklingr."
+        manuscript: "AM 687 d 4to, p. 2"
+        translations:
+          en:
+            text: "wheel (sun-disc); prince/king (king-word starting with s)"
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 285, stanza 11"
+      - kind: "latin_word_chain"
+        text: "Ignis er eldr, eldr er sól, sól er rúnastafr."
+        manuscript: "AM 687 d 4to, p. 3"
+        translations:
+          en:
+            text: "Ignis (fire) is eldr (fire); eldr is sól (sun); sól is a rune-stave."
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 287"
+    variants:
+      - reading: "hverfandi hvél ('turning wheel') for ísa aldrtregi"
+        manuscript: "AM 749 4to, AM 413 fol. (JO)"
+        changes_meaning: true
+        note: "Matches Latin 'rota' (Wimmer 1887, p. 285, n. 11a)."
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 285, n. 11a"
+    manuscript_basis: "AM 687 d 4to, p. 2"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 285, stanza 11"
+
+  - id: icelandic.12
+    order: 12
+    runes:
+      - letter_id: med.tyr
+        rune_in_source: "ᛏ"
+        rune_name_in_source: "Týr"
+        unmapped_reason: null
+        note: "Wimmer (p. 285, n. 12) notes that AM 687 d 4to swaps the runes týr and lǫgr together with their glosses."
+    text:
+      edition: "er einhendr áss / ok úlfs leifar / ok hofa hilmir."
+      edition_label: "Wimmer 1887, p. 285 (base: AM 687 d 4to p. 2; rune stands for Týr)"
+      normalised: "Týr er einhendr áss ok úlfs leifar ok hofa hilmir."
+      normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
+    translations:
+      en:
+        text: "Tyr is the one-handed god, leftovers of the wolf, and ruler of temples."
+        status: unreviewed_wurda_translation
+        uncertain: false
+        note: "Wimmer (p. 285, n. 12b-c) notes 'úlfs leifar' alludes to Fenrir biting off Tyr's hand, and 'hofa hilmir' was transferred from Odin."
+    stanza_notes:
+      - kind: "latin_and_king_heiti"
+        text: "mars. tiggi."
+        manuscript: "AM 687 d 4to, p. 2"
+        translations:
+          en:
+            text: "Mars (Latin equivalent of Tyr); prince/king (king-word starting with t)"
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 285, stanza 12"
+      - kind: "latin_word_chain"
+        text: "Jupiter er Þórr, Þórr er áss, áss er Týr, Týr er rúnastafr."
+        manuscript: "AM 687 d 4to, p. 3"
+        translations:
+          en:
+            text: "Jupiter is Thor; Thor is áss (god); áss is Tyr; Tyr is a rune-stave."
+            status: unreviewed_wurda_translation
+        note: "Wimmer (p. 288) notes Jupiter appears under Týr on p. 3 while 'flumen' takes óss."
+        sources:
+          - work_id: wimmer-1887
+            locator: "pp. 287-288"
+    manuscript_basis: "AM 687 d 4to, p. 2"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 285, stanza 12"
+
+  - id: icelandic.13
+    order: 13
+    runes:
+      - letter_id: med.bjork
+        rune_in_source: "ᛒ"
+        rune_name_in_source: "bjarkan"
+        unmapped_reason: null
+    text:
+      edition: "er laufgat lim / ok lítit tré / ok ungsamligr viðr."
+      edition_label: "Wimmer 1887, p. 286 (base: AM 687 d 4to p. 2; rune stands for bjarkan)"
+      normalised: "Bjarkan er laufgat lim ok lítit tré ok ungsamligr viðr."
+      normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
+    translations:
+      en:
+        text: "Birch-bough is a leafy branch, a little tree, and youthful wood."
+        status: unreviewed_wurda_translation
+        uncertain: false
+        note: "Wimmer (p. 286, n. 13c) glosses 'ungsamligr' as 'fresh/youthful-looking because of green leaves'."
+    stanza_notes:
+      - kind: "latin_and_king_heiti"
+        text: "abies. buðlungr."
+        manuscript: "AM 687 d 4to, p. 2"
+        translations:
+          en:
+            text: "fir tree (Latin tree name used loosely here); prince/king (king-word starting with b)"
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 286, stanza 13"
+      - kind: "latin_word_chain"
+        text: "Flos er blóm, blóm er viðr, viðr er bjarkan, bjarkan er rúnastafr."
+        manuscript: "AM 687 d 4to, p. 3"
+        translations:
+          en:
+            text: "Flos (blossom) is blóm (flower/bloom); blóm is viðr (wood/tree); viðr is bjarkan (birch); bjarkan is a rune-stave."
+            status: unreviewed_wurda_translation
+        note: "Corrects the old app's error translating 'viðr' as 'an escape'."
+        sources:
+          - work_id: wimmer-1887
+            locator: "pp. 287-288"
+    variants:
+      - reading: "vegsamligr ('splendid, glorious') proposed for ungsamligr"
+        manuscript: "editorial conjecture (Bugge)"
+        changes_meaning: true
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 286, n. 13c"
+    manuscript_basis: "AM 687 d 4to, p. 2"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 286, stanza 13"
+
+  - id: icelandic.14
+    order: 14
+    runes:
+      - letter_id: med.madr
+        rune_in_source: "ᛘ"
+        rune_name_in_source: "maðr"
+        unmapped_reason: null
+        note: "AM 687 d 4to p. 3 omits the Latin word-chain entry for maðr (Wimmer 1887, p. 281)."
+    text:
+      edition: "er manns gaman / ok moldar auki / ok skipa skreytir."
+      edition_label: "Wimmer 1887, p. 286 (base: AM 687 d 4to p. 2; rune stands for maðr)"
+      normalised: "Maðr er manns gaman ok moldar auki ok skipa skreytir."
+      normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
+    translations:
+      en:
+        text: "Man is joy of man, increase of dust, and adorner of ships."
+        status: unreviewed_wurda_translation
+        uncertain: false
+        note: "Wimmer (p. 286, n. 14a) compares Hávamál v. 47b ('maðr er manns gaman')."
+    stanza_notes:
+      - kind: "latin_and_king_heiti"
+        text: "homo. mildingr."
+        manuscript: "AM 687 d 4to, p. 2"
+        translations:
+          en:
+            text: "human/person; generous ruler (king-word starting with m)"
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 286, stanza 14"
+    manuscript_basis: "AM 687 d 4to, p. 2"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 286, stanza 14"
+
+  - id: icelandic.15
+    order: 15
+    runes:
+      - letter_id: med.logr
+        rune_in_source: "ᛚ"
+        rune_name_in_source: "lǫgr"
+        unmapped_reason: null
+        note: "AM 687 d 4to p. 2 swaps the runes týr and lǫgr with their glosses (Wimmer 1887, p. 285, n. 12)."
+    text:
+      edition: "er vellanda vatn / ok víðr ketill / ok glǫmmunga grund."
+      edition_label: "Wimmer 1887, p. 286 (base: AM 687 d 4to p. 2; rune stands for lǫgr)"
+      normalised: "Lǫgr er vellanda vatn ok víðr ketill ok glǫmmunga grund."
+      normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
+    translations:
+      en:
+        text: "Water is welling water, a broad cauldron, and ground of fish."
+        status: unreviewed_wurda_translation
+        uncertain: true
+        note: "Wimmer (p. 286, n. 15b) suggests 'víðr ketill' alludes to Icelandic hot springs (hverr). 'glǫmmungr' is a poetic term for a fish."
+    stanza_notes:
+      - kind: "latin_and_king_heiti"
+        text: "lacus. lofðungr."
+        manuscript: "AM 687 d 4to, p. 2"
+        translations:
+          en:
+            text: "lake; praised king (king-word starting with l)"
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 286, stanza 15"
+      - kind: "latin_word_chain"
+        text: "Palus er gormr, gormr er sjór, sjór er lǫgr, lǫgr er rúnastafr."
+        manuscript: "AM 687 d 4to, p. 3"
+        translations:
+          en:
+            text: "Palus (marsh/pool) is gormr (mud/ooze); gormr is sjór (sea); sjór is lǫgr (water); lǫgr is a rune-stave."
+            status: unreviewed_wurda_translation
+        note: "Wimmer (p. 288, n. 1) notes the first two letters of gormr are indistinct."
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 288"
+    variants:
+      - reading: "vellandi vimr (i.e. vimur, 'welling flood') for vellanda vatn"
+        manuscript: "AM 461 12mo, AM 749 4to, AM 413 fol. (JO)"
+        changes_meaning: true
+        note: "Wimmer notes 'vatn' is uncertain in AM 687 d 4to and 'vimr' may be more original (p. 286, n. 15a)."
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 286, n. 15a"
+    manuscript_basis: "AM 687 d 4to, p. 2"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 286, stanza 15"
+
+  - id: icelandic.16
+    order: 16
+    runes:
+      - letter_id: med.yr
+        rune_in_source: "ᛨ"
+        rune_name_in_source: "ýr"
+        unmapped_reason: null
+        note: "Wimmer prints the late Icelandic double-arrow ýr rune (U+16E8, used for y in Icelandic runic inscriptions)."
+    text:
+      edition: "er bendr bogi / ok brotgjarnt járn / ok fífu fárbauti."
+      edition_label: "Wimmer 1887, p. 286 (base: AM 687 d 4to p. 2, supplemented by JO; rune stands for ýr)"
+      normalised: "Ýr er bendr bogi ok brotgjarnt járn ok fífu fárbauti."
+      normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
+    translations:
+      en:
+        text: "Yew is a strung bow, fragile iron, and the arrow's striker (giant)."
+        status: unreviewed_wurda_translation
+        uncertain: true
+        note: "Wimmer (p. 287, n. 16) explains the stanza combines two meanings of ýr: 'bow' and 'brittle iron' (compare úr 'slag'). Fífu fárbauti ('giant/striker of the arrow') is a kenning for the bow."
+    stanza_notes:
+      - kind: "latin_and_king_heiti"
+        text: "arcus. ynglingr."
+        manuscript: "AM 687 d 4to, p. 2"
+        translations:
+          en:
+            text: "bow; Yngling (king-word starting with y)"
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 286, stanza 16"
+      - kind: "latin_word_chain"
+        text: "Arcus er bogi, bogi er ýr, ýr er rúnastafr."
+        manuscript: "AM 687 d 4to, p. 3"
+        translations:
+          en:
+            text: "Arcus (bow) is bogi (bow); bogi is ýr (yew-bow); ýr is a rune-stave."
+            status: unreviewed_wurda_translation
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 288"
+    variants:
+      - reading: "stanza 16 omitted entirely"
+        manuscript: "AM 461 12mo"
+        changes_meaning: true
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 287, n. 16"
+      - reading: "tvíbendr bogi ('twice-bent bow') for bendr bogi"
+        manuscript: "JOb (and 'tví' written above 'bendr' in AM 749)"
+        changes_meaning: false
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 287, n. 16a"
+      - reading: "óbrotgjarnt ('unbrittle', Kalund's reading of 'o' before brotgjarnt, vs Wimmer reading abbreviation for 'ok')"
+        manuscript: "Kalund reading of AM 687 d 4to"
+        changes_meaning: true
+        note: "Wimmer (p. 287, n. 16b) argues the mark before 'brotgjarnt' is the 'ok' abbreviation, not 'ó-', matching 'kaldýr' ('brittle iron')."
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 287, n. 16b"
+      - reading: "bardaga gangr ('course of battle') or bardaga gagn ('implement of battle') for brotgjarnt járn"
+        manuscript: "AM 749 4to (gangr); JOb (gagn)"
+        changes_meaning: true
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 287, n. 16b"
+      - reading: "fenju fleygir ('sender/flinger of the arrow') for fífu fárbauti (blank in AM 687)"
+        manuscript: "AM 749 4to"
+        changes_meaning: false
+        sources:
+          - work_id: wimmer-1887
+            locator: "p. 287, n. 16c"
+    manuscript_basis: "AM 687 d 4to, p. 2, supplemented by AM 413 fol. (JOa/JOb)"
+    sources:
+      - work_id: wimmer-1887
+        locator: "p. 286, stanza 16"
