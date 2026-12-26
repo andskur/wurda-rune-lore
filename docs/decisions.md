@@ -113,3 +113,10 @@ Because the Norwegian, Icelandic, and Swedish stanzas use `med.*` rather than
 (`meanings/younger-futhark.yaml`, keyed by `yf-lb.*`) will go through the
 cross-alphabet rune link layer planned in a later task rather than direct id
 equality.
+
+### Abecedarium Nordmannicum (`yf-lb.*`)
+
+The *Abecedarium Nordmannicum* (Cod. Sang. 878, p. 321, 9th century) maps all
+16 runes to `yf-lb.*` in `younger-futhark.long-branch` in exact manuscript
+order (`man` before `lagu`, matching Elder Futhark order), following the
+facsimile in Wimmer 1887, p. 236 and Muellenhoff & Scherer 1873, p. 12.

@@ -105,3 +105,14 @@ works:
     licence: "Public domain (1685 print)"
     opened: false
     notes: "Reproduced in Schnippel 1883, p. 124; cited via schnippel-1883."
+
+  - id: muellenhoff-scherer-1873
+    title: "Denkmaeler deutscher Poesie und Prosa aus dem VIII-XII Jahrhundert (2nd ed.)"
+    author: "Karl Muellenhoff and Wilhelm Scherer"
+    year: 1873
+    publication: "Berlin: Weidmannsche Buchhandlung (section V, p. 12; commentary pp. 283-285)"
+    url: "https://archive.org/details/denkmlerdeutsc00mluoft"
+    licence: "Public domain (1873 print)"
+    opened: true
+    accessed: "2026-12-26"
+    notes: "Read directly on archive.org page images n57 (p. 12) and n328-n330 (pp. 283-285)."
