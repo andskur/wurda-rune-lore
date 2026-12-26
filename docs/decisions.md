@@ -55,19 +55,21 @@ The Icelandic rune poem gives three expressions per rune (48 in total), and
 inscriptions such as `N A104` give rune kennings. Not every expression is a
 kenning in the strict sense. This repository uses one rule:
 
-- `kind: kenning`: a nominal base word (*stofnorð*) combined with a
-  determinant (*kenniorð*, typically a genitive noun or compound first element)
-  that refers to the rune's referent indirectly or metaphorically by shifting
-  the literal sense of the base word (for example *flæðar viti*, "beacon of the
-  sea", for gold/wealth, or *grafseiðs gata*, "path of the grave-fish", for
-  gold).
-- `kind: description`: a plain literal epithet, noun phrase, or direct
-  statement of what the referent is, does, or causes, without metaphorical
-  substitution of the base word (for example *lítit tré*, "a little tree", for
-  *bjarkan*, or *gott sumar*, "good summer", for *ár*).
-- `kind_doubtful: true`: set on borderline cases (such as personification,
-  mild metonymy, or conventional poetic phrases whose base word may or may not
-  be felt as metaphorical), with an explanation in `kind_note`.
+- `kind: kenning`: two nouns, one of them in the genitive or as the first part
+  of a compound, that together stand for the thing, where the base word is not
+  itself a plain name of that thing (for example *frænda róg*, "strife of
+  kinsfolk", *flæðar viti*, "beacon of the flood-tide", *jórs erfiði*, "toil of
+  the horse", or *sótt er barna*, "sickness of children").
+- `kind: description`: everything else: an adjective or participle with a noun,
+  a single word, a by-name, or a compound whose base word plainly names the
+  thing (for example *víðr ketill*, "broad cauldron", *aldingautr*, "ancient
+  Gaut", *kaldakorn*, "cold grain", or *lítit tré*, "a little tree").
+- `kind_doubtful: true`: kept only where the rule itself leaves a doubt (for
+  example *krapadrífa* and *fjón svinkanda*, with an explanation in
+  `kind_note`).
+
+Under this rule, `kennings/icelandic.yaml` has 29 kennings and 19 descriptions
+(1 doubtful), and `kennings/n-a104.yaml` has 6 of 6 kennings (1 doubtful).
 
 ## Separation from Rundata
 

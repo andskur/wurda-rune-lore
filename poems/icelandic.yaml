@@ -94,7 +94,7 @@ stanzas:
       normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
     translations:
       en:
-        text: "Wealth brings strife to kin, a sea-beacon, and a grave-fish's path."
+        text: "Wealth is strife of kinsfolk, beacon of the flood-tide (sea), and path of the grave-fish (serpent)."
         status: unreviewed_wurda_translation
         uncertain: false
         note: "Gold in mythic poetry is called 'fire/beacon of the sea' and 'path/bed of the serpent (Fafnir)'."
@@ -498,7 +498,7 @@ stanzas:
       normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
     translations:
       en:
-        text: "Ice is river-bark, wave's canopy, and peril for doomed men."
+        text: "Ice is bark of the river, roof of the wave, and peril of doomed men."
         status: unreviewed_wurda_translation
         uncertain: false
     stanza_notes:
@@ -764,7 +764,7 @@ stanzas:
       normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
     translations:
       en:
-        text: "A person is joy of a person, increase of earth's dust, and adorner of ships."
+        text: "Man is joy of man, increase of dust, and adorner of ships."
         status: unreviewed_wurda_translation
         uncertain: false
         note: "Wimmer (p. 286, n. 14a) compares Hávamál v. 47b ('maðr er manns gaman')."
