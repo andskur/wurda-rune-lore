@@ -1,0 +1,237 @@
+# Source scope note: Checked only through Inmaculada Senra Silva (2010, Futhark 1, p. 117),
+# which prints the readings citing Jonna Louis-Jensen (1994, p. 36; opened: false). Neither
+# Norges innskrifter med de yngre runer / Nytt om runer nor Louis-Jensen 1994 was opened
+# directly during collection; the primary runological edition check remains open.
+source_group: n-a104
+source_kind: inscription
+description: 'Six medieval rune kennings in inscription N A104 (Bo old church, Telemark, Norway) spelling Guðrún (kuþrun). Referenced by id only; no Rundata ODbL text is copied. Checked only through Senra Silva (2010, Futhark 1, p. 117), citing Louis-Jensen (1994, p. 36, opened: false); neither Norges innskrifter med de yngre runer nor Louis-Jensen 1994 was opened directly, so the primary runological edition check remains open.'
+classification_rule_ref: docs/decisions.md#kenning-vs-description-rule
+items:
+- id: n-a104.1
+  source_kind: inscription
+  inscription_id: n-a104
+  inscription_signum: N A104
+  letter_id: med.kaun
+  rune_value_note: Encodes the rune kaun (k), standing for g in the name Guðrún (Senra Silva 2010, p. 117).
+  expression:
+    edition: null
+    normalised: sótt er barna
+    manuscript: null
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive plural barna + sótt): ''sickness of children'', standing for kaun (k/g).'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: sickness of children
+      status: unreviewed_wurda_translation
+  words:
+  - surface: sótt
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/sott-1
+      status: accepted
+      basis: unambiguous lemma sótt 'sickness'
+  - surface: barna
+    role: gen. pl. determinant
+    lemma_candidates:
+    - entry_id: non/barn-1
+      status: accepted
+      basis: unambiguous lemma barn 'child'
+  sources:
+  - work_id: senra-silva-2010
+    locator: p. 117
+  - work_id: louis-jensen-1994
+    locator: p. 36
+    cited_via: senra-silva-2010
+  - work_id: wurda-inscriptions-n-a104
+    locator: id n-a104 (reference only; no Rundata text copied)
+- id: n-a104.2
+  source_kind: inscription
+  inscription_id: n-a104
+  inscription_signum: N A104
+  letter_id: med.ur
+  rune_value_note: Encodes the rune úr (u) as 'light rain' (contrasting with Norwegian poem 'slag'; Senra Silva 2010, p. 117).
+  expression:
+    edition: null
+    normalised: fjón svinkanda
+    manuscript: null
+  kind: kenning
+  kind_doubtful: true
+  kind_note: 'Genitive determinant svinkanda + noun fjón (''hatred of the worker''): doubtful only because svinkandi is a substantivised present participle acting as a noun.'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: hatred of the worker
+      status: unreviewed_wurda_translation
+  words:
+  - surface: fjón
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/fjon-2
+      status: accepted
+      basis: unambiguous lemma fjón 'hatred'
+  - surface: svinkanda
+    role: gen. sg. determinant
+    lemma_candidates:
+    - entry_id: non/svinkandi-1
+      status: accepted
+      basis: unambiguous lemma svinkandi 'labourer, workman'
+  sources:
+  - work_id: senra-silva-2010
+    locator: p. 117
+  - work_id: louis-jensen-1994
+    locator: p. 36
+    cited_via: senra-silva-2010
+  - work_id: wurda-inscriptions-n-a104
+    locator: id n-a104 (reference only; no Rundata text copied)
+- id: n-a104.3
+  source_kind: inscription
+  inscription_id: n-a104
+  inscription_signum: N A104
+  letter_id: med.thurs
+  rune_value_note: Encodes the rune þurs (þ), standing for ð in Guðrún (Senra Silva 2010, p. 117).
+  expression:
+    edition: null
+    normalised: fjalls íbúi
+    manuscript: null
+  kind: kenning
+  kind_doubtful: false
+  reading_uncertain: false
+  translations:
+    en:
+      literal: inhabitant of the mountain
+      status: unreviewed_wurda_translation
+  words:
+  - surface: fjalls
+    role: gen. sg. determinant
+    lemma_candidates:
+    - entry_id: non/fjall-1
+      status: accepted
+      basis: unambiguous lemma fjall 'mountain'
+  - surface: íbúi
+    role: base-word
+    lemma_candidates: []
+  sources:
+  - work_id: senra-silva-2010
+    locator: p. 117
+  - work_id: louis-jensen-1994
+    locator: p. 36
+    cited_via: senra-silva-2010
+  - work_id: wurda-inscriptions-n-a104
+    locator: id n-a104 (reference only; no Rundata text copied)
+  kind_note: 'Two nouns (genitive singular fjalls + íbúi): ''inhabitant of the mountain'', standing for þurs (þ).'
+- id: n-a104.4
+  source_kind: inscription
+  inscription_id: n-a104
+  inscription_signum: N A104
+  letter_id: med.reid
+  rune_value_note: Encodes the rune reið (r) in Guðrún (Senra Silva 2010, p. 117).
+  expression:
+    edition: null
+    normalised: hests erfaði
+    manuscript: null
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive singular hests + erfaði): ''toil of the horse'', standing for reið (r).'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: toil of the horse
+      status: unreviewed_wurda_translation
+  words:
+  - surface: hests
+    role: gen. sg. determinant
+    lemma_candidates:
+    - entry_id: non/hestr-1
+      status: accepted
+      basis: unambiguous lemma hestr 'horse'
+  - surface: erfaði
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/erfadi-1
+      status: accepted
+      basis: unambiguous lemma erfaði (variant of erfiði) 'toil'
+  sources:
+  - work_id: senra-silva-2010
+    locator: p. 117
+  - work_id: louis-jensen-1994
+    locator: p. 36
+    cited_via: senra-silva-2010
+  - work_id: wurda-inscriptions-n-a104
+    locator: id n-a104 (reference only; no Rundata text copied)
+- id: n-a104.5
+  source_kind: inscription
+  inscription_id: n-a104
+  inscription_signum: N A104
+  letter_id: med.ur
+  rune_value_note: Encodes the second rune úr (u) in Guðrún as 'light rain' (Senra Silva 2010, p. 117).
+  expression:
+    edition: null
+    normalised: heys víti
+    manuscript: null
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive singular heys + víti): ''destruction of hay'', standing for úr (u).'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: destruction of hay
+      status: unreviewed_wurda_translation
+  words:
+  - surface: heys
+    role: gen. sg. determinant
+    lemma_candidates:
+    - entry_id: non/hey-1
+      status: accepted
+      basis: unambiguous lemma hey 'hay'
+  - surface: víti
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/viti-2
+      status: accepted
+      basis: NOUN víti 'penalty, harm' (distinct from viti 'beacon')
+  sources:
+  - work_id: senra-silva-2010
+    locator: p. 117
+  - work_id: louis-jensen-1994
+    locator: p. 36
+    cited_via: senra-silva-2010
+  - work_id: wurda-inscriptions-n-a104
+    locator: id n-a104 (reference only; no Rundata text copied)
+- id: n-a104.6
+  source_kind: inscription
+  inscription_id: n-a104
+  inscription_signum: N A104
+  letter_id: med.naudr
+  rune_value_note: Encodes the rune nauð (n) in Guðrún (Senra Silva 2010, p. 117).
+  expression:
+    edition: null
+    normalised: þræls vansæla
+    manuscript: null
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive singular þræls + vansæla): ''unhappiness of a thrall'', standing for nauð (n).'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: unhappiness of a thrall
+      status: unreviewed_wurda_translation
+  words:
+  - surface: þræls
+    role: gen. sg. determinant
+    lemma_candidates:
+    - entry_id: non/thraell-1
+      status: accepted
+      basis: unambiguous lemma þræll 'thrall, slave'
+  - surface: vansæla
+    role: head noun
+    lemma_candidates: []
+  sources:
+  - work_id: senra-silva-2010
+    locator: p. 117
+  - work_id: louis-jensen-1994
+    locator: p. 36
+    cited_via: senra-silva-2010
+  - work_id: wurda-inscriptions-n-a104
+    locator: id n-a104 (reference only; no Rundata text copied)

@@ -1,0 +1,760 @@
+# Swedish Rune Poem
+# Open curated data (CC BY-SA 4.0). The English translation by Nordic Animism
+# (Rune Hjarnø Rasmussen) lives separately in third-party/swedish-en-nordic-animism.yaml
+# and is not covered by this repository's CC BY-SA 4.0 licence.
+#
+# Primary witnesses opened directly on page images:
+# 1. Emil Schnippel, Ueber einen merkwurdigen Runen-Kalender (Oldenburg: Stalling, 1883),
+#    pp. 26 and 124 (BSB/MDZ bsb00028567, images 28 and 126), printing all 19 golden-number
+#    "nomina peculiaria" and prognostica from Georg Stiernhielm's Anticluverius (1685).
+# 2. P. C. Molhuysen, "Een runendicht", Tijdschrift voor Nederlandse Taal- en Letterkunde
+#    27 (1908), pp. 33-37 (DBNL), printing Nicolaus Andreae Granius's letter of 12 Feb. 1600
+#    to Bonaventura Vulcanius (partial poem covering stanzas 1-14, without 13 and 15-19).
+#    All inline character GIFs (fi50-fi64) were inspected visually and matched by MD5.
+
+id: swedish
+name: "Swedish Rune Poem"
+native_name: "Svenska runrim"
+language: "Early Modern Swedish"
+language_code: "sv"
+date: "1600 (Granius letter); 1685 (Stiernhielm Anticluverius)"
+place: "Sweden"
+script_id: "medieval-runes"
+script_choice_note: >-
+  Stanzas 1-16 map to med.* in medieval-runes (matching the 16-rune Scandinavian row
+  used in early modern Swedish runestave calendars, with óss ᚮ = med.os and ýr ᛦ = med.yr).
+  Stanzas 17-19 represent the three extra calendar golden-number runes (ᛮ arlaug, ᛯ tvimadur,
+  ᛰ belgthor), which are not present in wurda-alphabet; they keep letter_id: null with an
+  explicit unmapped_reason.
+
+manuscripts:
+  - id: granius-letter-1600
+    name: "Letter of Nicolaus Andreae Granius to Bonaventura Vulcanius (12 Feb. 1600)"
+    date: "1600-02-12"
+    repository: "Leiden University Library (per Molhuysen 1908, pp. 33-34)"
+    url: "https://www.dbnl.org/tekst/_tij003190801_01/_tij003190801_01_0009.php"
+    status: "extant; printed in Molhuysen 1908"
+    notes: >-
+      Incomplete witness (ends with "Lagh är Landsens ära etc.", omitting bjarkan,
+      maðr, ýr, and the three calendar signs). Does not draw rune glyphs beside the verses.
+  - id: stiernhielm-anticluverius-1685
+    name: "Georg Stiernhielm, Anticluverius (Stockholm, 1685), cited as 'ex antiquissimis fastorum libris'"
+    date: "1685"
+    repository: "Swedish Royal Archive manuscripts cited by Stiernhielm"
+    url: null
+    status: "printed 1685; reproduced in Schnippel 1883, p. 124"
+    notes: >-
+      Gives all 19 golden-number year names ("nomina peculiaria") and agrarian calendar
+      prognostica ("id est ...") for the 19-year lunar cycle. Cited via Schnippel 1883, p. 124.
+
+edition:
+  work_id: schnippel-1883
+  locator: "p. 124 (BSB/MDZ bsb00028567, image 126); p. 26 (image 28)"
+  url: "https://www.digitale-sammlungen.de/de/details/bsb00028567"
+  licence: "Public domain (1883 print)"
+  notes: >-
+    Each stanza stores Schnippel 1883 p. 124 (Stiernhielm 1685) as the full 19-item edition
+    text, with Granius's 1600 readings (Molhuysen 1908, p. 36) recorded verbatim in variants
+    wherever Granius attests that rune. The English translation is stored separately in
+    third-party/swedish-en-nordic-animism.yaml (© Nordic Animism. Used with permission. Not covered by this repository's licence.).
+
+sources:
+  - work_id: schnippel-1883
+    locator: "pp. 26, 124 (MDZ bsb00028567 images 28, 126)"
+  - work_id: molhuysen-1908
+    locator: "pp. 33-37 (DBNL)"
+  - work_id: stiernhielm-1685
+    locator: "Anticluverius, quoted in Schnippel 1883, p. 124"
+    cited_via: schnippel-1883
+
+stanzas:
+  - id: swedish.1
+    order: 1
+    runes:
+      - letter_id: med.fe
+        rune_in_source: "ᚠ"
+        rune_name_in_source: "f"
+        unmapped_reason: null
+    text:
+      edition: "Fugle frände roo"
+      edition_label: "Schnippel 1883, p. 124 (quoting Stiernhielm 1685)"
+      normalised: "Fä frände ro"
+      normalised_basis: "Granius 1600 reading (Molhuysen 1908, p. 36)"
+    translations:
+      en:
+        text: null
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
+    stanza_notes:
+      - kind: "calendar_prognosticon"
+        text: "Frid all roo id est Frucht Ahr"
+        manuscript: "Stiernhielm 1685 (via Schnippel 1883, p. 124)"
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 1"
+    variants:
+      - reading: "Fä frande ro"
+        manuscript: "Granius 1600 (Molhuysen 1908, p. 36; DBNL fi50.gif verified visually as ä)"
+        changes_meaning: true
+        note: "Stiernhielm/Schnippel prints 'Fugle frände roo' ('birds'?), whereas Granius 1600 prints 'Fä frande ro' ('wealth/cattle, peace of kinsfolk'), matching the Old Norse poem."
+        sources:
+          - work_id: molhuysen-1908
+            locator: "p. 36"
+    manuscript_basis: "Stiernhielm 1685 (via Schnippel 1883, p. 124) and Granius 1600 (via Molhuysen 1908, p. 36)"
+    sources:
+      - work_id: schnippel-1883
+        locator: "p. 124, no. 1"
+      - work_id: molhuysen-1908
+        locator: "p. 36"
+
+  - id: swedish.2
+    order: 2
+    runes:
+      - letter_id: med.ur
+        rune_in_source: "ᚢ"
+        rune_name_in_source: "u"
+        unmapped_reason: null
+    text:
+      edition: "Vur i Wästanwäder"
+      edition_label: "Schnippel 1883, p. 124 (quoting Stiernhielm 1685)"
+      normalised: "Ur väder värst"
+      normalised_basis: "Granius 1600 reading (Molhuysen 1908, p. 36)"
+    translations:
+      en:
+        text: null
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
+    stanza_notes:
+      - kind: "calendar_prognosticon"
+        text: "id est Urwäder / vrwinter."
+        manuscript: "Stiernhielm 1685 (via Schnippel 1883, p. 124)"
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 2"
+    variants:
+      - reading: "Ur väder varst"
+        manuscript: "Granius 1600 (Molhuysen 1908, p. 36; DBNL fi51.gif verified as ä)"
+        changes_meaning: true
+        note: "Granius prints 'varst' (without umlaut) for 'värst' ('worst'); Stiernhielm/Schnippel prints 'Wästanwäder' ('west wind/weather')."
+        sources:
+          - work_id: molhuysen-1908
+            locator: "p. 36"
+    manuscript_basis: "Stiernhielm 1685 (via Schnippel 1883, p. 124) and Granius 1600 (via Molhuysen 1908, p. 36)"
+    sources:
+      - work_id: schnippel-1883
+        locator: "p. 124, no. 2"
+      - work_id: molhuysen-1908
+        locator: "p. 36"
+
+  - id: swedish.3
+    order: 3
+    runes:
+      - letter_id: med.thurs
+        rune_in_source: "ᚦ"
+        rune_name_in_source: "th"
+        unmapped_reason: null
+    text:
+      edition: "Thors Qwinne-Qwaal"
+      edition_label: "Schnippel 1883, p. 124 (quoting Stiernhielm 1685)"
+      normalised: "Tors qŭinne qŭāl"
+      normalised_basis: "Granius 1600 reading (Molhuysen 1908, p. 36)"
+    translations:
+      en:
+        text: null
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
+    stanza_notes:
+      - kind: "calendar_prognosticon"
+        text: "id est Swar Qwinnefödsell."
+        manuscript: "Stiernhielm 1685 (via Schnippel 1883, p. 124)"
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 3"
+    variants:
+      - reading: "Tors qŭinne qŭāl"
+        manuscript: "Granius 1600 (Molhuysen 1908, p. 36)"
+        changes_meaning: false
+        sources:
+          - work_id: molhuysen-1908
+            locator: "p. 36"
+    manuscript_basis: "Stiernhielm 1685 (via Schnippel 1883, p. 124) and Granius 1600 (via Molhuysen 1908, p. 36)"
+    sources:
+      - work_id: schnippel-1883
+        locator: "p. 124, no. 3"
+      - work_id: molhuysen-1908
+        locator: "p. 36"
+
+  - id: swedish.4
+    order: 4
+    runes:
+      - letter_id: med.os
+        rune_in_source: "ᚮ"
+        rune_name_in_source: "o"
+        unmapped_reason: null
+    text:
+      edition: "Oos läger i Wedio"
+      edition_label: "Schnippel 1883, p. 124 (quoting Stiernhielm 1685)"
+      normalised: "Ōs i hvario å"
+      normalised_basis: "Granius 1600 reading (Molhuysen 1908, p. 36)"
+    translations:
+      en:
+        text: null
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
+    stanza_notes:
+      - kind: "calendar_prognosticon"
+        text: "Oos-Qwaal / o-roo / osund Lufft / Oos i hwarie Wra."
+        manuscript: "Stiernhielm 1685 (via Schnippel 1883, p. 124)"
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 4"
+    variants:
+      - reading: "Ōs i hvario å"
+        manuscript: "Granius 1600 (Molhuysen 1908, p. 36)"
+        changes_meaning: true
+        note: "Schnippel/Stiernhielm prints 'Oos läger i Wedio', while Granius 1600 prints 'Ōs i hvario å' ('estuary/smoke in every river')."
+        sources:
+          - work_id: molhuysen-1908
+            locator: "p. 36"
+    manuscript_basis: "Stiernhielm 1685 (via Schnippel 1883, p. 124) and Granius 1600 (via Molhuysen 1908, p. 36)"
+    sources:
+      - work_id: schnippel-1883
+        locator: "p. 124, no. 4"
+      - work_id: molhuysen-1908
+        locator: "p. 36"
+
+  - id: swedish.5
+    order: 5
+    runes:
+      - letter_id: med.reid
+        rune_in_source: "ᚱ"
+        rune_name_in_source: "r"
+        unmapped_reason: null
+    text:
+      edition: "Rytter i Hestesprung"
+      edition_label: "Schnippel 1883, p. 124 (quoting Stiernhielm 1685)"
+      normalised: "Ridher hästespräng"
+      normalised_basis: "Granius 1600 reading (Molhuysen 1908, p. 36)"
+    translations:
+      en:
+        text: null
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
+    stanza_notes:
+      - kind: "calendar_prognosticon"
+        text: "id est Riddare Lycka godh."
+        manuscript: "Stiernhielm 1685 (via Schnippel 1883, p. 124)"
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 5"
+    variants:
+      - reading: "Ridher hästespräng"
+        manuscript: "Granius 1600 (Molhuysen 1908, p. 36; DBNL fi52/fi53.gif verified as ä)"
+        changes_meaning: false
+        sources:
+          - work_id: molhuysen-1908
+            locator: "p. 36"
+    manuscript_basis: "Stiernhielm 1685 (via Schnippel 1883, p. 124) and Granius 1600 (via Molhuysen 1908, p. 36)"
+    sources:
+      - work_id: schnippel-1883
+        locator: "p. 124, no. 5"
+      - work_id: molhuysen-1908
+        locator: "p. 36"
+
+  - id: swedish.6
+    order: 6
+    runes:
+      - letter_id: med.kaun
+        rune_in_source: "ᚴ"
+        rune_name_in_source: "k"
+        unmapped_reason: null
+    text:
+      edition: "Kön t kättie wärsta"
+      edition_label: "Schnippel 1883, p. 124 (quoting Stiernhielm 1685)"
+      normalised: "kön i köte värst"
+      normalised_basis: "Granius 1600 reading (Molhuysen 1908, p. 36)"
+    translations:
+      en:
+        text: null
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
+    stanza_notes:
+      - kind: "calendar_prognosticon"
+        text: "id est Kättia maste flys."
+        manuscript: "Stiernhielm 1685 (via Schnippel 1883, p. 124)"
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 6"
+    variants:
+      - reading: "kön i köte värst"
+        manuscript: "Granius 1600 (Molhuysen 1908, p. 36; DBNL fi54/fi55.gif = ö, fi56.gif = ä)"
+        changes_meaning: false
+        note: "Folk etymology reinterpreting kaun ('ulcer, sore') as Swedish kön ('sex, fleshly desire')."
+        sources:
+          - work_id: molhuysen-1908
+            locator: "p. 36"
+    manuscript_basis: "Stiernhielm 1685 (via Schnippel 1883, p. 124) and Granius 1600 (via Molhuysen 1908, p. 36)"
+    sources:
+      - work_id: schnippel-1883
+        locator: "p. 124, no. 6"
+      - work_id: molhuysen-1908
+        locator: "p. 36"
+
+  - id: swedish.7
+    order: 7
+    runes:
+      - letter_id: med.hagall
+        rune_in_source: "ᚼ"
+        rune_name_in_source: "h"
+        unmapped_reason: null
+    text:
+      edition: "Hardwall i boo bäste"
+      edition_label: "Schnippel 1883, p. 124 (quoting Stiernhielm 1685)"
+      normalised: "Hagaller i bo bäst"
+      normalised_basis: "Granius 1600 reading (Molhuysen 1908, p. 36)"
+    translations:
+      en:
+        text: null
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
+    stanza_notes:
+      - kind: "calendar_prognosticon"
+        text: "Hagel Regn hardast id est Tijdwinter godt Korn ahr."
+        manuscript: "Stiernhielm 1685 (via Schnippel 1883, p. 124)"
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 7"
+    variants:
+      - reading: "Hagaller i bo bäst"
+        manuscript: "Granius 1600 (Molhuysen 1908, p. 36; DBNL fi57.gif = ä)"
+        changes_meaning: true
+        note: "Granius preserves 'Hagaller' ('hail'), while Stiernhielm/Schnippel has 'Hardwall' ('hard meadow/soil')."
+        sources:
+          - work_id: molhuysen-1908
+            locator: "p. 36"
+    manuscript_basis: "Stiernhielm 1685 (via Schnippel 1883, p. 124) and Granius 1600 (via Molhuysen 1908, p. 36)"
+    sources:
+      - work_id: schnippel-1883
+        locator: "p. 124, no. 7"
+      - work_id: molhuysen-1908
+        locator: "p. 36"
+
+  - id: swedish.8
+    order: 8
+    runes:
+      - letter_id: med.naudr
+        rune_in_source: "ᚿ"
+        rune_name_in_source: "n"
+        unmapped_reason: null
+        note: "Note: Schnippel 1883 p. 124 orders 8=a (ár), 9=i (íss), 10=n (nauð). Stanzas here follow standard futhark order (7=h, 8=n, 9=i, 10=a), noting Schnippel's numbering in locator."
+    text:
+      edition: "Nöd enda kost"
+      edition_label: "Schnippel 1883, p. 124, no. 10 (quoting Stiernhielm 1685)"
+      normalised: "Nödh är enda kŭst"
+      normalised_basis: "Granius 1600 reading (Molhuysen 1908, p. 36)"
+    translations:
+      en:
+        text: null
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
+    stanza_notes:
+      - kind: "calendar_prognosticon"
+        text: "nordanwäder kallast id est dyr Tijdh."
+        manuscript: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 10)"
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 10"
+    variants:
+      - reading: "Nödh är enda kŭst"
+        manuscript: "Granius 1600 (Molhuysen 1908, p. 36; DBNL fi58.gif = ö, fi59.gif = ä)"
+        changes_meaning: false
+        sources:
+          - work_id: molhuysen-1908
+            locator: "p. 36"
+    manuscript_basis: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 10) and Granius 1600 (via Molhuysen 1908, p. 36)"
+    sources:
+      - work_id: schnippel-1883
+        locator: "p. 124, no. 10"
+      - work_id: molhuysen-1908
+        locator: "p. 36"
+
+  - id: swedish.9
+    order: 9
+    runes:
+      - letter_id: med.iss
+        rune_in_source: "ᛁ"
+        rune_name_in_source: "i"
+        unmapped_reason: null
+    text:
+      edition: "Isbro bredast"
+      edition_label: "Schnippel 1883, p. 124, no. 9 (quoting Stiernhielm 1685)"
+      normalised: "īs bro bredast"
+      normalised_basis: "Granius 1600 reading (Molhuysen 1908, p. 36)"
+    translations:
+      en:
+        text: null
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
+    stanza_notes:
+      - kind: "calendar_prognosticon"
+        text: "id est Isköld / Winterahr."
+        manuscript: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 9)"
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 9"
+    variants:
+      - reading: "īs bro bredast"
+        manuscript: "Granius 1600 (Molhuysen 1908, p. 36)"
+        changes_meaning: false
+        sources:
+          - work_id: molhuysen-1908
+            locator: "p. 36"
+    manuscript_basis: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 9) and Granius 1600 (via Molhuysen 1908, p. 36)"
+    sources:
+      - work_id: schnippel-1883
+        locator: "p. 124, no. 9"
+      - work_id: molhuysen-1908
+        locator: "p. 36"
+
+  - id: swedish.10
+    order: 10
+    runes:
+      - letter_id: med.ar
+        rune_in_source: "ᛆ"
+        rune_name_in_source: "a"
+        unmapped_reason: null
+        note: "Listed as no. 8 in Schnippel 1883 p. 124 (golden-number order)."
+    text:
+      edition: "Arleblad / Areblad"
+      edition_label: "Schnippel 1883, p. 124, no. 8 (quoting Stiernhielm 1685)"
+      normalised: "År i bladhe vidast"
+      normalised_basis: "Granius 1600 reading (Molhuysen 1908, p. 36; DBNL fi61.gif = Å)"
+    translations:
+      en:
+        text: null
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
+    stanza_notes:
+      - kind: "calendar_prognosticon"
+        text: "id est Ahr öfwer alt godt."
+        manuscript: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 8)"
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 8"
+    variants:
+      - reading: "År i bladhe vidast"
+        manuscript: "Granius 1600 (Molhuysen 1908, p. 36; placed after Tijr in Granius's letter)"
+        changes_meaning: true
+        note: "Stiernhielm/Schnippel prints 'Arleblad / Areblad', while Granius 1600 gives 'År i bladhe vidast'."
+        sources:
+          - work_id: molhuysen-1908
+            locator: "p. 36"
+    manuscript_basis: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 8) and Granius 1600 (via Molhuysen 1908, p. 36)"
+    sources:
+      - work_id: schnippel-1883
+        locator: "p. 124, no. 8"
+      - work_id: molhuysen-1908
+        locator: "p. 36"
+
+  - id: swedish.11
+    order: 11
+    runes:
+      - letter_id: med.sol
+        rune_in_source: "ᛌ"
+        rune_name_in_source: "s"
+        unmapped_reason: null
+    text:
+      edition: "Solknäbog / Sool högst Himmel"
+      edition_label: "Schnippel 1883, p. 124, no. 11 (quoting Stiernhielm 1685)"
+      normalised: "Sōl i himbla högast"
+      normalised_basis: "Granius 1600 reading (Molhuysen 1908, p. 36)"
+    translations:
+      en:
+        text: null
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
+    stanza_notes:
+      - kind: "calendar_prognosticon"
+        text: "id est Blasahr."
+        manuscript: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 11)"
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 11"
+    variants:
+      - reading: "Sōl i himbla högast"
+        manuscript: "Granius 1600 (Molhuysen 1908, p. 36; DBNL fi62.gif = ö)"
+        changes_meaning: false
+        note: "Old app mistakenly gave this line the translation of the preceding stanza (swedish.10)."
+        sources:
+          - work_id: molhuysen-1908
+            locator: "p. 36"
+    manuscript_basis: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 11) and Granius 1600 (via Molhuysen 1908, p. 36)"
+    sources:
+      - work_id: schnippel-1883
+        locator: "p. 124, no. 11"
+      - work_id: molhuysen-1908
+        locator: "p. 36"
+
+  - id: swedish.12
+    order: 12
+    runes:
+      - letter_id: med.tyr
+        rune_in_source: "ᛏ"
+        rune_name_in_source: "t"
+        unmapped_reason: null
+    text:
+      edition: "Tider Wintrom ledast"
+      edition_label: "Schnippel 1883, p. 124, no. 12 (quoting Stiernhielm 1685)"
+      normalised: "Tijr i vatum ledast"
+      normalised_basis: "Granius 1600 reading (Molhuysen 1908, p. 36)"
+    translations:
+      en:
+        text: null
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
+    stanza_notes:
+      - kind: "calendar_prognosticon"
+        text: "Tyri brinner bäst i d est dyrast."
+        manuscript: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 12; prints 'bäst' closely resembling 'büst' in scan)"
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 12"
+    variants:
+      - reading: "Tijr i vatum ledast (et aliter Tȳra vätten ledast)"
+        manuscript: "Granius 1600 (Molhuysen 1908, p. 36; DBNL fi60.gif = ä)"
+        changes_meaning: true
+        note: "Old app dropped the opening word 'Tyr' from this line."
+        sources:
+          - work_id: molhuysen-1908
+            locator: "p. 36"
+    manuscript_basis: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 12) and Granius 1600 (via Molhuysen 1908, p. 36)"
+    sources:
+      - work_id: schnippel-1883
+        locator: "p. 124, no. 12"
+      - work_id: molhuysen-1908
+        locator: "p. 36"
+
+  - id: swedish.13
+    order: 13
+    runes:
+      - letter_id: med.bjork
+        rune_in_source: "ᛒ"
+        rune_name_in_source: "b"
+        unmapped_reason: null
+    text:
+      edition: "Biörkbrumar frodast / Biörkeskog grönast"
+      edition_label: "Schnippel 1883, p. 124, no. 13 (quoting Stiernhielm 1685)"
+      normalised: null
+      normalised_basis: null
+    translations:
+      en:
+        text: null
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
+    stanza_notes:
+      - kind: "calendar_prognosticon"
+        text: "id est bäst til Wärke."
+        manuscript: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 13)"
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 13"
+    manuscript_basis: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 13); absent from Granius 1600"
+    sources:
+      - work_id: schnippel-1883
+        locator: "p. 124, no. 13"
+
+  - id: swedish.14
+    order: 14
+    runes:
+      - letter_id: med.logr
+        rune_in_source: "ᛚ"
+        rune_name_in_source: "l"
+        unmapped_reason: null
+        note: "Listed as no. 14 in Schnippel 1883 p. 124 (before maðr, no. 16, and yr, no. 15, in golden-number order)."
+    text:
+      edition: "Lag / Landzrätt"
+      edition_label: "Schnippel 1883, p. 124, no. 14 (quoting Stiernhielm 1685)"
+      normalised: "Lagh är Landsens ära"
+      normalised_basis: "Granius 1600 reading (Molhuysen 1908, p. 36)"
+    translations:
+      en:
+        text: null
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
+    stanza_notes:
+      - kind: "calendar_prognosticon"
+        text: "Lagom boo bäst id est Träte ahr."
+        manuscript: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 14)"
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 14"
+    variants:
+      - reading: "Lagh är Landsens ära etc."
+        manuscript: "Granius 1600 (Molhuysen 1908, p. 36; DBNL fi63/fi64.gif = ä)"
+        changes_meaning: true
+        note: "Granius's excerpt breaks off here."
+        sources:
+          - work_id: molhuysen-1908
+            locator: "p. 36"
+    manuscript_basis: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 14) and Granius 1600 (via Molhuysen 1908, p. 36)"
+    sources:
+      - work_id: schnippel-1883
+        locator: "p. 124, no. 14"
+      - work_id: molhuysen-1908
+        locator: "p. 36"
+
+  - id: swedish.15
+    order: 15
+    runes:
+      - letter_id: med.madr
+        rune_in_source: "ᛘ"
+        rune_name_in_source: "m"
+        unmapped_reason: null
+        note: "Listed as no. 16 in Schnippel 1883 p. 124 (golden-number order)."
+    text:
+      edition: "Mager Mullägor"
+      edition_label: "Schnippel 1883, p. 124, no. 16 (quoting Stiernhielm 1685)"
+      normalised: null
+      normalised_basis: null
+    translations:
+      en:
+        text: null
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
+    stanza_notes:
+      - kind: "calendar_prognosticon"
+        text: "try Lius id est gyllen ahr."
+        manuscript: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 16)"
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 16"
+    manuscript_basis: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 16); absent from Granius 1600"
+    sources:
+      - work_id: schnippel-1883
+        locator: "p. 124, no. 16"
+
+  - id: swedish.16
+    order: 16
+    runes:
+      - letter_id: med.yr
+        rune_in_source: "ᛦ"
+        rune_name_in_source: "yr"
+        unmapped_reason: null
+        note: "Listed as no. 15 in Schnippel 1883 p. 124 (golden-number order)."
+    text:
+      edition: "Ormager Tingzägor"
+      edition_label: "Schnippel 1883, p. 124, no. 15 (quoting Stiernhielm 1685)"
+      normalised: null
+      normalised_basis: null
+    translations:
+      en:
+        text: null
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
+    stanza_notes:
+      - kind: "calendar_prognosticon"
+        text: "id est dyr Tijd."
+        manuscript: "Stiernhielm 1883 (via Schnippel 1883, p. 124, no. 15)"
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 15"
+    variants:
+      - reading: "Aur madur Þing söker (in Nordic Animism / other runestave sources) vs Schnippel/Stiernhielm 'Ormager Tingzägor'"
+        manuscript: "Schnippel 1883, p. 124, no. 15"
+        changes_meaning: true
+        note: "Schnippel reads 'Ormager Tingzägor'; the meaning is unclear in both forms."
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 15"
+    manuscript_basis: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 15); absent from Granius 1600"
+    sources:
+      - work_id: schnippel-1883
+        locator: "p. 124, no. 15"
+
+  - id: swedish.17
+    order: 17
+    runes:
+      - letter_id: null
+        rune_in_source: "ᛮ"
+        rune_name_in_source: "al (arlaug)"
+        unmapped_reason: "Calendar golden-number sign (U+16EE) added to the 16-rune Swedish runestave row; not present in wurda-alphabet."
+    text:
+      edition: "Aflagt / olagit"
+      edition_label: "Schnippel 1883, p. 124, no. 17 (quoting Stiernhielm 1685)"
+      normalised: null
+      normalised_basis: null
+    translations:
+      en:
+        text: null
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
+    stanza_notes:
+      - kind: "calendar_prognosticon"
+        text: "id est Alt godt."
+        manuscript: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 17)"
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 17"
+    manuscript_basis: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 17)"
+    sources:
+      - work_id: schnippel-1883
+        locator: "p. 124, no. 17"
+
+  - id: swedish.18
+    order: 18
+    runes:
+      - letter_id: null
+        rune_in_source: "ᛯ"
+        rune_name_in_source: "mm (tvimadur)"
+        unmapped_reason: "Calendar golden-number sign (U+16EF) added to the 16-rune Swedish runestave row; not present in wurda-alphabet."
+    text:
+      edition: "Twe sämer best"
+      edition_label: "Schnippel 1883, p. 124, no. 18 (quoting Stiernhielm 1685)"
+      normalised: null
+      normalised_basis: null
+    translations:
+      en:
+        text: null
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
+    stanza_notes:
+      - kind: "calendar_prognosticon"
+        text: "id est Dubbelt gyllen ahr."
+        manuscript: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 18)"
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 18"
+    manuscript_basis: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 18)"
+    sources:
+      - work_id: schnippel-1883
+        locator: "p. 124, no. 18"
+
+  - id: swedish.19
+    order: 19
+    runes:
+      - letter_id: null
+        rune_in_source: "ᛰ"
+        rune_name_in_source: "tt (belgthor)"
+        unmapped_reason: "Calendar golden-number sign (U+16F0) added to the 16-rune Swedish runestave row; not present in wurda-alphabet."
+    text:
+      edition: "Belgbunden Thor"
+      edition_label: "Schnippel 1883, p. 124, no. 19 (quoting Stiernhielm 1685)"
+      normalised: null
+      normalised_basis: null
+    translations:
+      en:
+        text: null
+        status: third_party_permission
+        third_party_file: third-party/swedish-en-nordic-animism.yaml
+    stanza_notes:
+      - kind: "calendar_prognosticon"
+        text: "id est Swart / odrygt ahr / doch godt Kornahr."
+        manuscript: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 19)"
+        note: "Schnippel adds Stiernhielm's closing note: 'Ta sägs af gamul Saga Wijsa mannum oc tida prövarum: at Odin beter sina Hestar i Belgbunden'."
+        sources:
+          - work_id: schnippel-1883
+            locator: "p. 124, no. 19"
+    manuscript_basis: "Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 19)"
+    sources:
+      - work_id: schnippel-1883
+        locator: "p. 124, no. 19"

@@ -113,7 +113,7 @@ stanzas:
       normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
     translations:
       en:
-        text: "Slag (dross) comes from bad iron; the reindeer often runs over frozen snow."
+        text: "Slag comes from bad iron; often the reindeer runs on hard-frozen snow."
         status: unreviewed_wurda_translation
         uncertain: true
         note: "Wimmer (pp. 276-277, n. 2a) cites Jon Olafsson that Icelandic úr meant 'slag, iron-dross' (compare úrt járn), whereas in other contexts úr means 'drizzle/rain'."
@@ -260,7 +260,7 @@ stanzas:
       normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
     translations:
       en:
-        text: "Hail is the coldest seed-grain; Christ made the world of old."
+        text: "Hail is the coldest of grains; Christ created the ancient world."
         status: unreviewed_wurda_translation
         uncertain: false
     manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 278"
@@ -336,7 +336,7 @@ stanzas:
       normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
     translations:
       en:
-        text: "A good harvest year benefits humankind; I declare that Frodi was generous."
+        text: "A good year is a boon to people; I say that Frodi was generous."
         status: unreviewed_wurda_translation
         uncertain: false
     variants:
@@ -445,7 +445,7 @@ stanzas:
       normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
     translations:
       en:
-        text: "Humankind increases the dust of earth; great is the talon on a hawk."
+        text: "Man is the increase of dust; great is the claw on a hawk."
         status: unreviewed_wurda_translation
         uncertain: false
     manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 280"
@@ -467,7 +467,7 @@ stanzas:
       normalised_basis: "Standardised Old West Norse spelling with opening rune name supplied"
     translations:
       en:
-        text: "Water is what pours down from a mountain as a waterfall; yet gold objects are treasures."
+        text: "Water is what pours down from a mountain as a waterfall; and ornaments are made of gold."
         status: unreviewed_wurda_translation
         uncertain: true
         note: "Stanza 15 uses internal rhyme instead of end rhyme (Wimmer 1887, p. 276 and p. 280, n. 15a). Wimmer takes lǫgr as the subject ('water is when a waterfall falls from a mountain'), while F. Jonsson and Bugge take foss as the subject."

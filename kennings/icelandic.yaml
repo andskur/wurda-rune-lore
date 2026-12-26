@@ -1,0 +1,1457 @@
+source_group: icelandic-rune-poem
+source_kind: poem_stanza
+description: All 48 expressions (three per stanza) from the Icelandic rune poem as edited in Wimmer 1887, pp. 282-286 (AM 687 d 4to p. 2 base text).
+classification_rule_ref: docs/decisions.md#kenning-vs-description-rule
+items:
+- id: icelandic.1.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.1
+  letter_id: med.fe
+  expression:
+    edition: frænda róg
+    normalised: frænda róg
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: strife of kinsfolk
+      status: unreviewed_wurda_translation
+  words:
+  - surface: frænda
+    role: gen. pl. determinant
+    lemma_candidates:
+    - entry_id: non/fraendi-1
+      status: accepted
+      basis: unambiguous lemma frændi 'kinsman'
+  - surface: róg
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/rog-1
+      status: accepted
+      basis: unambiguous lemma róg 'strife, slander'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 282, stanza 1
+  kind_note: 'Two nouns (genitive plural frænda + róg): ''strife of kinsfolk'', where róg is not a plain name for wealth.'
+- id: icelandic.1.2
+  source_kind: poem_stanza
+  stanza_id: icelandic.1
+  letter_id: med.fe
+  expression:
+    edition: flæðar viti
+    normalised: flæðar viti
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: beacon of the flood-tide (sea)
+      status: unreviewed_wurda_translation
+  words:
+  - surface: flæðar
+    role: gen. sg. determinant
+    lemma_candidates:
+    - entry_id: non/floedr-1
+      status: candidate
+      basis: Zoega entry flœðr 'flood-tide' (POS tagged X)
+    - entry_id: non/flod-1
+      status: candidate
+      basis: related noun flóð 'flood'
+  - surface: viti
+    role: base-word
+    lemma_candidates:
+    - entry_id: non/viti-1
+      status: accepted
+      basis: unambiguous lemma viti 'beacon, sign'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 282, stanza 1
+- id: icelandic.1.3
+  source_kind: poem_stanza
+  stanza_id: icelandic.1
+  letter_id: med.fe
+  expression:
+    edition: grafseiðs gata
+    normalised: grafseiðs gata
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: path of the grave-fish (serpent, i.e. gold)
+      status: unreviewed_wurda_translation
+  words:
+  - surface: grafseiðs
+    role: gen. sg. compound determinant
+    lemma_candidates:
+    - entry_id: non/grof-2
+      status: candidate
+      basis: first element grǫf 'grave, hole'
+    - entry_id: non/seidr-2
+      status: candidate
+      basis: second element seiðr 'coalfish' (metaphorical serpent)
+  - surface: gata
+    role: base-word
+    lemma_candidates:
+    - entry_id: non/gata-1
+      status: accepted
+      basis: unambiguous lemma gata 'path, way'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 282, stanza 1
+- id: icelandic.2.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.2
+  letter_id: med.ur
+  expression:
+    edition: skýja grátr
+    normalised: skýja grátr
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: weeping of the clouds
+      status: unreviewed_wurda_translation
+  words:
+  - surface: skýja
+    role: gen. pl. determinant
+    lemma_candidates:
+    - entry_id: non/sky-1
+      status: accepted
+      basis: unambiguous lemma ský 'cloud'
+  - surface: grátr
+    role: base-word
+    lemma_candidates:
+    - entry_id: non/gratr-1
+      status: candidate
+      basis: homograph Wiktionary grátr 'weeping'
+    - entry_id: non/gratr-2
+      status: candidate
+      basis: Zoega duplicate entry grátr 'weeping'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 282, stanza 2
+- id: icelandic.2.2
+  source_kind: poem_stanza
+  stanza_id: icelandic.2
+  letter_id: med.ur
+  expression:
+    edition: skara þverrir
+    normalised: skara þverrir
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: reducer of ice-crusts
+      status: unreviewed_wurda_translation
+  words:
+  - surface: skara
+    role: gen. pl. determinant
+    lemma_candidates:
+    - entry_id: non/skor-3
+      status: candidate
+      basis: Wimmer reads gen. pl. of skǫr 'ice-edge'
+    - entry_id: non/skari-1
+      status: candidate
+      basis: alternative noun skari 'ice-crust'
+  - surface: þverrir
+    role: base-word
+    lemma_candidates: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 282, stanza 2
+  kind_note: Agent-noun base-word ('diminisher/reducer') + genitive ('of ice-crusts'); functions as a poetic circumlocution, though close to literal action.
+- id: icelandic.2.3
+  source_kind: poem_stanza
+  stanza_id: icelandic.2
+  letter_id: med.ur
+  expression:
+    edition: hirðis hatr
+    normalised: hirðis hatr
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: hatred of the herdsman
+      status: unreviewed_wurda_translation
+  words:
+  - surface: hirðis
+    role: gen. sg. determinant
+    lemma_candidates:
+    - entry_id: non/hirdir-1
+      status: accepted
+      basis: unambiguous lemma hirðir 'herdsman'
+  - surface: hatr
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/hatr-1
+      status: accepted
+      basis: unambiguous lemma hatr 'hatred'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 282, stanza 2
+  kind_note: 'Two nouns (genitive singular hirðis + hatr): ''hatred of the herdsman'', where hatr is not a plain name for rain/drizzle.'
+- id: icelandic.3.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.3
+  letter_id: med.thurs
+  expression:
+    edition: kvenna kvǫl
+    normalised: kvenna kvǫl
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: torment of women
+      status: unreviewed_wurda_translation
+  words:
+  - surface: kvenna
+    role: gen. pl. determinant
+    lemma_candidates:
+    - entry_id: non/kona-1
+      status: accepted
+      basis: unambiguous lemma kona 'woman'
+  - surface: kvǫl
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/kvol-1
+      status: accepted
+      basis: unambiguous lemma kvǫl 'torment'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 283, stanza 3
+  kind_note: 'Two nouns (genitive plural kvenna + kvǫl): ''torment of women'', where kvǫl is not a plain name for a giant (þurs).'
+- id: icelandic.3.2
+  source_kind: poem_stanza
+  stanza_id: icelandic.3
+  letter_id: med.thurs
+  expression:
+    edition: kletta búi
+    normalised: kletta búi
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: dweller of the cliffs
+      status: unreviewed_wurda_translation
+  words:
+  - surface: kletta
+    role: gen. pl. determinant
+    lemma_candidates:
+    - entry_id: non/klettr-1
+      status: accepted
+      basis: unambiguous lemma klettr 'cliff, rock'
+  - surface: búi
+    role: base-word
+    lemma_candidates:
+    - entry_id: non/bui-1
+      status: accepted
+      basis: unambiguous lemma búi 'dweller, inhabitant'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 283, stanza 3
+- id: icelandic.3.3
+  source_kind: poem_stanza
+  stanza_id: icelandic.3
+  letter_id: med.thurs
+  expression:
+    edition: varðrúnar verr
+    normalised: varðrúnar verr
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: husband of the guardian-rune (giantess)
+      status: unreviewed_wurda_translation
+  words:
+  - surface: varðrúnar
+    role: gen. sg. determinant
+    lemma_candidates: []
+  - surface: verr
+    role: base-word
+    lemma_candidates:
+    - entry_id: non/verr-1
+      status: candidate
+      basis: noun verr 'man, husband' (separate from ADV verr 'worse')
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 283, stanza 3
+- id: icelandic.4.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.4
+  letter_id: med.os
+  expression:
+    edition: aldingautr
+    normalised: aldingautr
+    manuscript: AM 687 d 4to, p. 2
+  kind: description
+  kind_doubtful: false
+  translations:
+    en:
+      literal: ancient Gaut (Odin)
+      status: unreviewed_wurda_translation
+  words:
+  - surface: aldingautr
+    role: compound name
+    lemma_candidates: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 283, stanza 4
+  kind_note: 'By-name / compound epithet (''ancient Gaut'') for Odin: description under the two-noun rule.'
+- id: icelandic.4.2
+  source_kind: poem_stanza
+  stanza_id: icelandic.4
+  letter_id: med.os
+  expression:
+    edition: ásgarðs jǫfurr
+    normalised: Ásgarðs jǫfurr
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: prince (boar/king) of Asgard
+      status: unreviewed_wurda_translation
+  words:
+  - surface: Ásgarðs
+    role: gen. sg. determinant
+    lemma_candidates:
+    - entry_id: non/asgardr-1
+      status: candidate
+      basis: PROPN Ásgarðr
+    - entry_id: non/asgardr-2
+      status: candidate
+      basis: Zoega NOUN ásgarðr
+  - surface: jǫfurr
+    role: base-word
+    lemma_candidates:
+    - entry_id: non/jofurr-1
+      status: accepted
+      basis: unambiguous lemma jǫfurr 'prince, ruler'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 283, stanza 4
+- id: icelandic.4.3
+  source_kind: poem_stanza
+  stanza_id: icelandic.4
+  letter_id: med.os
+  expression:
+    edition: valhallar vísi
+    normalised: Valhallar vísi
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: leader of Valhalla
+      status: unreviewed_wurda_translation
+  words:
+  - surface: Valhallar
+    role: gen. sg. determinant
+    lemma_candidates:
+    - entry_id: non/valholl-1
+      status: candidate
+      basis: PROPN Valhǫll
+    - entry_id: non/valholl-2
+      status: candidate
+      basis: Zoega NOUN valhǫll
+  - surface: vísi
+    role: base-word
+    lemma_candidates:
+    - entry_id: non/visi-1
+      status: accepted
+      basis: unambiguous lemma vísi 'leader, prince'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 283, stanza 4
+- id: icelandic.5.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.5
+  letter_id: med.reid
+  expression:
+    edition: sitjandi sæla
+    normalised: sitjandi sæla
+    manuscript: AM 687 d 4to, p. 2
+  kind: description
+  kind_doubtful: false
+  translations:
+    en:
+      literal: seated bliss (comfort)
+      status: unreviewed_wurda_translation
+  words:
+  - surface: sitjandi
+    role: participle modifier
+    lemma_candidates:
+    - entry_id: non/sitja-1
+      status: accepted
+      basis: present participle of sitja 'to sit'
+  - surface: sæla
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/saela-1
+      status: candidate
+      basis: NOUN sæla 'bliss, happiness' (distinct from VERB sæla)
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 283, stanza 5
+  kind_note: 'Adjective/participle + noun (''seated comfort''): plain description of riding.'
+- id: icelandic.5.2
+  source_kind: poem_stanza
+  stanza_id: icelandic.5
+  letter_id: med.reid
+  expression:
+    edition: snúðig ferð
+    normalised: snúðig ferð
+    manuscript: AM 687 d 4to, p. 2
+  kind: description
+  kind_doubtful: false
+  translations:
+    en:
+      literal: brisk journey
+      status: unreviewed_wurda_translation
+  words:
+  - surface: snúðig
+    role: adjective modifier
+    lemma_candidates:
+    - entry_id: non/snudigr-1
+      status: accepted
+      basis: unambiguous lemma snúðigr 'swift, brisk'
+  - surface: ferð
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/ferd-1
+      status: accepted
+      basis: unambiguous lemma ferð 'journey'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 283, stanza 5
+  kind_note: 'Adjective + noun (''brisk journey''): plain literal description.'
+- id: icelandic.5.3
+  source_kind: poem_stanza
+  stanza_id: icelandic.5
+  letter_id: med.reid
+  expression:
+    edition: jórs erfiði
+    normalised: jórs erfiði
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: toil of the horse
+      status: unreviewed_wurda_translation
+  words:
+  - surface: jórs
+    role: gen. sg. determinant
+    lemma_candidates:
+    - entry_id: non/jor-1
+      status: accepted
+      basis: Wimmer notes jórs for older jós (jór 'horse')
+  - surface: erfiði
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/erfidi-1
+      status: accepted
+      basis: unambiguous lemma erfiði 'toil, labour'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 283, stanza 5
+  kind_note: 'Two nouns (genitive singular jórs + erfiði): ''toil of the horse'', where erfiði is not a plain name for riding.'
+- id: icelandic.6.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.6
+  letter_id: med.kaun
+  expression:
+    edition: barna bǫl
+    normalised: barna bǫl
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: harm of children
+      status: unreviewed_wurda_translation
+  words:
+  - surface: barna
+    role: gen. pl. determinant
+    lemma_candidates:
+    - entry_id: non/barn-1
+      status: accepted
+      basis: unambiguous lemma barn 'child'
+  - surface: bǫl
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/bol-2
+      status: accepted
+      basis: unambiguous lemma bǫl 'harm, calamity'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 283, stanza 6
+  kind_note: 'Two nouns (genitive plural barna + bǫl): ''harm of children'', where bǫl is not a plain name for an ulcer (kaun).'
+- id: icelandic.6.2
+  source_kind: poem_stanza
+  stanza_id: icelandic.6
+  letter_id: med.kaun
+  expression:
+    edition: bardagi
+    normalised: bardagi
+    manuscript: AM 687 d 4to, p. 2
+  kind: description
+  kind_doubtful: false
+  translations:
+    en:
+      literal: scourging (beating)
+      status: unreviewed_wurda_translation
+  words:
+  - surface: bardagi
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/bardagi-1
+      status: accepted
+      basis: unambiguous lemma bardagi 'beating, strife'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 283, stanza 6
+  kind_note: 'Single noun (''beating, scourging''): not a two-part kenning.'
+- id: icelandic.6.3
+  source_kind: poem_stanza
+  stanza_id: icelandic.6
+  letter_id: med.kaun
+  expression:
+    edition: holdfúa hús
+    normalised: holdfúa hús
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: house of rotting flesh
+      status: unreviewed_wurda_translation
+  words:
+  - surface: holdfúa
+    role: gen. sg. compound determinant
+    lemma_candidates:
+    - entry_id: non/hold-1
+      status: candidate
+      basis: first element hold 'flesh'
+  - surface: hús
+    role: base-word
+    lemma_candidates:
+    - entry_id: non/hus-1
+      status: accepted
+      basis: unambiguous lemma hús 'house'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 283, stanza 6
+- id: icelandic.7.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.7
+  letter_id: med.hagall
+  expression:
+    edition: kaldakorn
+    normalised: kaldakorn
+    manuscript: AM 687 d 4to, p. 2
+  kind: description
+  kind_doubtful: false
+  translations:
+    en:
+      literal: cold grain
+      status: unreviewed_wurda_translation
+  words:
+  - surface: kalda
+    role: adjective element
+    lemma_candidates:
+    - entry_id: non/kaldr-1
+      status: accepted
+      basis: lemma kaldr 'cold'
+  - surface: korn
+    role: head noun element
+    lemma_candidates:
+    - entry_id: non/korn-1
+      status: accepted
+      basis: lemma korn 'grain'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 284, stanza 7
+  kind_note: 'Adjective + noun compound (''cold grain''): description under the two-noun rule.'
+- id: icelandic.7.2
+  source_kind: poem_stanza
+  stanza_id: icelandic.7
+  letter_id: med.hagall
+  expression:
+    edition: krapadrífa
+    normalised: krapadrífa
+    manuscript: AM 687 d 4to, p. 2
+  kind: description
+  kind_doubtful: true
+  translations:
+    en:
+      literal: driving sleet
+      status: unreviewed_wurda_translation
+  words:
+  - surface: krapadrífa
+    role: compound noun
+    lemma_candidates:
+    - entry_id: non/krapadrifa-1
+      status: accepted
+      basis: exact Zoega entry krapadrífa 'shower of sleet'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 284, stanza 7
+  kind_note: Compound noun ('driving sleet') whose base word drífa plainly names falling sleet/precipitation; kept doubtful because krap ('slush') is a noun.
+- id: icelandic.7.3
+  source_kind: poem_stanza
+  stanza_id: icelandic.7
+  letter_id: med.hagall
+  expression:
+    edition: snáka sótt
+    normalised: snáka sótt
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: sickness of snakes
+      status: unreviewed_wurda_translation
+  words:
+  - surface: snáka
+    role: gen. pl. determinant
+    lemma_candidates:
+    - entry_id: non/snakr-1
+      status: accepted
+      basis: unambiguous lemma snákr 'snake'
+  - surface: sótt
+    role: base-word
+    lemma_candidates:
+    - entry_id: non/sott-1
+      status: accepted
+      basis: unambiguous lemma sótt 'sickness'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 284, stanza 7
+- id: icelandic.8.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.8
+  letter_id: med.naudr
+  expression:
+    edition: þýjar þrá
+    normalised: þýjar þrá
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: grief of a bondwoman
+      status: unreviewed_wurda_translation
+  words:
+  - surface: þýjar
+    role: gen. sg. determinant
+    lemma_candidates:
+    - entry_id: non/thy-1
+      status: accepted
+      basis: unambiguous lemma þý 'bondwoman'
+  - surface: þrá
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/thra-1
+      status: candidate
+      basis: NOUN þrá 'longing, grief'
+    - entry_id: non/thra-2
+      status: candidate
+      basis: homograph NOUN þrá 'obstinacy'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 284, stanza 8
+  kind_note: 'Two nouns (genitive singular þýjar + þrá): ''grief of a bondwoman'', where þrá is not a plain name for need/bondage.'
+- id: icelandic.8.2
+  source_kind: poem_stanza
+  stanza_id: icelandic.8
+  letter_id: med.naudr
+  expression:
+    edition: þungr kostr
+    normalised: þungr kostr
+    manuscript: AM 687 d 4to, p. 2
+  kind: description
+  kind_doubtful: false
+  translations:
+    en:
+      literal: hard lot (choice)
+      status: unreviewed_wurda_translation
+  words:
+  - surface: þungr
+    role: adjective modifier
+    lemma_candidates:
+    - entry_id: non/thungr-1
+      status: accepted
+      basis: unambiguous lemma þungr 'heavy, hard'
+  - surface: kostr
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/kostr-1
+      status: accepted
+      basis: unambiguous lemma kostr 'lot, choice'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 284, stanza 8
+  kind_note: 'Adjective + noun (''hard lot''): plain description.'
+- id: icelandic.8.3
+  source_kind: poem_stanza
+  stanza_id: icelandic.8
+  letter_id: med.naudr
+  expression:
+    edition: vássamlig verk
+    normalised: vássamlig verk
+    manuscript: AM 687 d 4to, p. 2
+  kind: description
+  kind_doubtful: false
+  translations:
+    en:
+      literal: exhausting work
+      status: unreviewed_wurda_translation
+  words:
+  - surface: vássamlig
+    role: adjective modifier
+    lemma_candidates: []
+  - surface: verk
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/verk-1
+      status: accepted
+      basis: unambiguous lemma verk 'work, labour'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 284, stanza 8
+  kind_note: 'Adjective + noun (''exhausting labour''): plain description.'
+- id: icelandic.9.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.9
+  letter_id: med.iss
+  expression:
+    edition: árbǫrkr
+    normalised: árbǫrkr
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: bark of the river
+      status: unreviewed_wurda_translation
+  words:
+  - surface: ár
+    role: gen. sg. determinant
+    lemma_candidates:
+    - entry_id: non/a-10
+      status: candidate
+      basis: á 'river' (homograph note in pack)
+  - surface: bǫrkr
+    role: base-word
+    lemma_candidates:
+    - entry_id: non/borkr-1
+      status: accepted
+      basis: unambiguous lemma bǫrkr 'bark'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 284, stanza 9
+- id: icelandic.9.2
+  source_kind: poem_stanza
+  stanza_id: icelandic.9
+  letter_id: med.iss
+  expression:
+    edition: unnar þak
+    normalised: unnar þak
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: roof of the wave
+      status: unreviewed_wurda_translation
+  words:
+  - surface: unnar
+    role: gen. sg. determinant
+    lemma_candidates:
+    - entry_id: non/unnr-1
+      status: accepted
+      basis: unambiguous lemma unnr 'wave'
+  - surface: þak
+    role: base-word
+    lemma_candidates:
+    - entry_id: non/thak-1
+      status: accepted
+      basis: unambiguous lemma þak 'roof'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 284, stanza 9
+- id: icelandic.9.3
+  source_kind: poem_stanza
+  stanza_id: icelandic.9
+  letter_id: med.iss
+  expression:
+    edition: feigra manna fár
+    normalised: feigra manna fár
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: danger of doomed men
+      status: unreviewed_wurda_translation
+  words:
+  - surface: feigra
+    role: gen. pl. adjective
+    lemma_candidates:
+    - entry_id: non/feigr-1
+      status: accepted
+      basis: unambiguous lemma feigr 'doomed, fated to die'
+  - surface: manna
+    role: gen. pl. noun
+    lemma_candidates:
+    - entry_id: non/madr-1
+      status: accepted
+      basis: unambiguous lemma maðr 'person, man'
+  - surface: fár
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/far-3
+      status: candidate
+      basis: NOUN fár 'harm, danger' (distinct from ADJ fár 'few')
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 284, stanza 9
+  kind_note: 'Noun phrase with genitive plural determinant (feigra manna + fár): ''peril of doomed men'', where fár is not a plain name for ice.'
+- id: icelandic.10.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.10
+  letter_id: med.ar
+  expression:
+    edition: gumna góði
+    normalised: gumna góði
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: blessing of people
+      status: unreviewed_wurda_translation
+  words:
+  - surface: gumna
+    role: gen. pl. determinant
+    lemma_candidates:
+    - entry_id: non/gumi-1
+      status: accepted
+      basis: unambiguous lemma gumi 'man, person'
+  - surface: góði
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/godi-2
+      status: accepted
+      basis: unambiguous lemma góði 'good, benefit'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 285, stanza 10
+  kind_note: 'Two nouns (genitive plural gumna + góði): ''blessing of people'', where góði is not a plain name for a harvest year.'
+- id: icelandic.10.2
+  source_kind: poem_stanza
+  stanza_id: icelandic.10
+  letter_id: med.ar
+  expression:
+    edition: gott sumar
+    normalised: gott sumar
+    manuscript: AM 687 d 4to, p. 2
+  kind: description
+  kind_doubtful: false
+  translations:
+    en:
+      literal: good summer
+      status: unreviewed_wurda_translation
+  words:
+  - surface: gott
+    role: adjective modifier
+    lemma_candidates:
+    - entry_id: non/godr-1
+      status: accepted
+      basis: unambiguous lemma góðr 'good'
+  - surface: sumar
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/sumar-1
+      status: accepted
+      basis: unambiguous lemma sumar 'summer'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 285, stanza 10
+  kind_note: 'Adjective + noun (''fine summer''): plain description.'
+- id: icelandic.10.3
+  source_kind: poem_stanza
+  stanza_id: icelandic.10
+  letter_id: med.ar
+  expression:
+    edition: algróinn akr
+    normalised: algróinn akr
+    manuscript: AM 687 d 4to, p. 2
+  kind: description
+  kind_doubtful: false
+  translations:
+    en:
+      literal: fully grown field
+      status: unreviewed_wurda_translation
+  words:
+  - surface: algróinn
+    role: adjective modifier
+    lemma_candidates:
+    - entry_id: non/algroinn-1
+      status: candidate
+      basis: Zoega entry algróinn ('perfectly healed', related sense 'fully grown')
+  - surface: akr
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/akr-1
+      status: accepted
+      basis: unambiguous lemma akr 'field, arable land'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 285, stanza 10
+  kind_note: 'Adjective + noun (''fully grown field''): plain description.'
+- id: icelandic.11.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.11
+  letter_id: med.sol
+  expression:
+    edition: skýja skjǫldr
+    normalised: skýja skjǫldr
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: shield of the clouds
+      status: unreviewed_wurda_translation
+  words:
+  - surface: skýja
+    role: gen. pl. determinant
+    lemma_candidates:
+    - entry_id: non/sky-1
+      status: accepted
+      basis: unambiguous lemma ský 'cloud'
+  - surface: skjǫldr
+    role: base-word
+    lemma_candidates:
+    - entry_id: non/skjoldr-2
+      status: candidate
+      basis: common noun skjǫldr 'shield' (distinct from PROPN Skjǫldr)
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 285, stanza 11
+- id: icelandic.11.2
+  source_kind: poem_stanza
+  stanza_id: icelandic.11
+  letter_id: med.sol
+  expression:
+    edition: skínandi rǫðull
+    normalised: skínandi rǫðull
+    manuscript: AM 687 d 4to, p. 2
+  kind: description
+  kind_doubtful: false
+  translations:
+    en:
+      literal: shining halo (sun-disc)
+      status: unreviewed_wurda_translation
+  words:
+  - surface: skínandi
+    role: participle modifier
+    lemma_candidates:
+    - entry_id: non/skina-1
+      status: accepted
+      basis: present participle of skína 'to shine'
+  - surface: rǫðull
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/rodull-1
+      status: accepted
+      basis: unambiguous lemma rǫðull 'sun, halo'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 285, stanza 11
+  kind_note: 'Participle + poetic noun (''shining sun-disc/halo''): plain descriptive epithet.'
+- id: icelandic.11.3
+  source_kind: poem_stanza
+  stanza_id: icelandic.11
+  letter_id: med.sol
+  expression:
+    edition: ísa aldrtregi
+    normalised: ísa aldrtregi
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: life-bane (destroyer) of ice
+      status: unreviewed_wurda_translation
+  words:
+  - surface: ísa
+    role: gen. pl. determinant
+    lemma_candidates:
+    - entry_id: non/iss-1
+      status: accepted
+      basis: unambiguous lemma íss 'ice'
+  - surface: aldrtregi
+    role: base-word
+    lemma_candidates:
+    - entry_id: non/aldrtregi-1
+      status: accepted
+      basis: unambiguous lemma aldrtregi 'life-sorrow, bane'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 285, stanza 11
+- id: icelandic.12.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.12
+  letter_id: med.tyr
+  expression:
+    edition: einhendr áss
+    normalised: einhendr áss
+    manuscript: AM 687 d 4to, p. 2
+  kind: description
+  kind_doubtful: false
+  translations:
+    en:
+      literal: one-handed god
+      status: unreviewed_wurda_translation
+  words:
+  - surface: einhendr
+    role: adjective modifier
+    lemma_candidates:
+    - entry_id: non/einhendr-1
+      status: accepted
+      basis: unambiguous lemma einhendr 'one-handed'
+  - surface: áss
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/ass-3
+      status: candidate
+      basis: NOUN áss 'god' (distinct from beam/ridge homographs)
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 285, stanza 12
+  kind_note: 'Adjective + noun (''one-handed god''): literal mythological description.'
+- id: icelandic.12.2
+  source_kind: poem_stanza
+  stanza_id: icelandic.12
+  letter_id: med.tyr
+  expression:
+    edition: úlfs leifar
+    normalised: úlfs leifar
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: leftovers of the wolf (Fenrir)
+      status: unreviewed_wurda_translation
+  words:
+  - surface: úlfs
+    role: gen. sg. determinant
+    lemma_candidates:
+    - entry_id: non/ulfr-1
+      status: accepted
+      basis: unambiguous lemma ulfr 'wolf'
+  - surface: leifar
+    role: base-word
+    lemma_candidates:
+    - entry_id: non/leifar-1
+      status: accepted
+      basis: unambiguous lemma leifar 'remnants, leftovers'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 285, stanza 12
+- id: icelandic.12.3
+  source_kind: poem_stanza
+  stanza_id: icelandic.12
+  letter_id: med.tyr
+  expression:
+    edition: hofa hilmir
+    normalised: hofa hilmir
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: ruler of temples
+      status: unreviewed_wurda_translation
+  words:
+  - surface: hofa
+    role: gen. pl. determinant
+    lemma_candidates:
+    - entry_id: non/hof-1
+      status: accepted
+      basis: unambiguous lemma hof 'temple, hall'
+  - surface: hilmir
+    role: base-word
+    lemma_candidates:
+    - entry_id: non/hilmir-1
+      status: accepted
+      basis: unambiguous lemma hilmir 'prince, ruler'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 285, stanza 12
+- id: icelandic.13.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.13
+  letter_id: med.bjork
+  expression:
+    edition: laufgat lim
+    normalised: laufgat lim
+    manuscript: AM 687 d 4to, p. 2
+  kind: description
+  kind_doubtful: false
+  translations:
+    en:
+      literal: leafy branch
+      status: unreviewed_wurda_translation
+  words:
+  - surface: laufgat
+    role: participle modifier
+    lemma_candidates: []
+  - surface: lim
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/lim-2
+      status: accepted
+      basis: unambiguous lemma lim 'foliage, bough'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 286, stanza 13
+  kind_note: 'Participle + noun (''leafy branch''): plain description.'
+- id: icelandic.13.2
+  source_kind: poem_stanza
+  stanza_id: icelandic.13
+  letter_id: med.bjork
+  expression:
+    edition: lítit tré
+    normalised: lítit tré
+    manuscript: AM 687 d 4to, p. 2
+  kind: description
+  kind_doubtful: false
+  translations:
+    en:
+      literal: a little tree
+      status: unreviewed_wurda_translation
+  words:
+  - surface: lítit
+    role: adjective modifier
+    lemma_candidates:
+    - entry_id: non/litill-1
+      status: accepted
+      basis: unambiguous lemma lítill 'little, small'
+  - surface: tré
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/tre-1
+      status: accepted
+      basis: unambiguous lemma tré 'tree'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 286, stanza 13
+  kind_note: 'Adjective + noun (''a little tree''): plain description, not a kenning.'
+- id: icelandic.13.3
+  source_kind: poem_stanza
+  stanza_id: icelandic.13
+  letter_id: med.bjork
+  expression:
+    edition: ungsamligr viðr
+    normalised: ungsamligr viðr
+    manuscript: AM 687 d 4to, p. 2
+  kind: description
+  kind_doubtful: false
+  translations:
+    en:
+      literal: youthful wood (tree)
+      status: unreviewed_wurda_translation
+  words:
+  - surface: ungsamligr
+    role: adjective modifier
+    lemma_candidates: []
+  - surface: viðr
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/vidr-1
+      status: candidate
+      basis: NOUN viðr 'tree, wood' (distinct from ADP viðr and ADJ víðr)
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 286, stanza 13
+  kind_note: 'Adjective + noun (''youthful wood''): plain description.'
+- id: icelandic.14.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.14
+  letter_id: med.madr
+  expression:
+    edition: manns gaman
+    normalised: manns gaman
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: joy of a person
+      status: unreviewed_wurda_translation
+  words:
+  - surface: manns
+    role: gen. sg. determinant
+    lemma_candidates:
+    - entry_id: non/madr-1
+      status: accepted
+      basis: unambiguous lemma maðr 'person, man'
+  - surface: gaman
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/gaman-1
+      status: accepted
+      basis: unambiguous lemma gaman 'joy, pleasure'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 286, stanza 14
+  kind_note: 'Two nouns (genitive singular manns + gaman): ''joy of a person'', where gaman is not a plain name for a person (maðr).'
+- id: icelandic.14.2
+  source_kind: poem_stanza
+  stanza_id: icelandic.14
+  letter_id: med.madr
+  expression:
+    edition: moldar auki
+    normalised: moldar auki
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: increase of earth's dust
+      status: unreviewed_wurda_translation
+  words:
+  - surface: moldar
+    role: gen. sg. determinant
+    lemma_candidates:
+    - entry_id: non/mold-1
+      status: accepted
+      basis: unambiguous lemma mold 'earth, mould'
+  - surface: auki
+    role: base-word
+    lemma_candidates:
+    - entry_id: non/auki-1
+      status: accepted
+      basis: unambiguous lemma auki 'increase'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 286, stanza 14
+  kind_note: Poetic circumlocution ('increase of earth/dust'); literal sense borders on description, but traditional rune-poem usage treats it as a kenning.
+- id: icelandic.14.3
+  source_kind: poem_stanza
+  stanza_id: icelandic.14
+  letter_id: med.madr
+  expression:
+    edition: skipa skreytir
+    normalised: skipa skreytir
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: adorner of ships
+      status: unreviewed_wurda_translation
+  words:
+  - surface: skipa
+    role: gen. pl. determinant
+    lemma_candidates:
+    - entry_id: non/skip-1
+      status: accepted
+      basis: unambiguous lemma skip 'ship'
+  - surface: skreytir
+    role: base-word
+    lemma_candidates: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 286, stanza 14
+- id: icelandic.15.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.15
+  letter_id: med.logr
+  expression:
+    edition: vellanda vatn
+    normalised: vellanda vatn
+    manuscript: AM 687 d 4to, p. 2
+  kind: description
+  kind_doubtful: false
+  translations:
+    en:
+      literal: welling water
+      status: unreviewed_wurda_translation
+  words:
+  - surface: vellanda
+    role: participle modifier
+    lemma_candidates:
+    - entry_id: non/vella-2
+      status: candidate
+      basis: VERB vella 'to well, boil' (distinct from NOUN vella)
+  - surface: vatn
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/vatn-1
+      status: accepted
+      basis: unambiguous lemma vatn 'water'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 286, stanza 15
+  kind_note: 'Participle + noun (''welling water''): plain description.'
+- id: icelandic.15.2
+  source_kind: poem_stanza
+  stanza_id: icelandic.15
+  letter_id: med.logr
+  expression:
+    edition: víðr ketill
+    normalised: víðr ketill
+    manuscript: AM 687 d 4to, p. 2
+  kind: description
+  kind_doubtful: false
+  translations:
+    en:
+      literal: broad cauldron
+      status: unreviewed_wurda_translation
+  words:
+  - surface: víðr
+    role: adjective modifier
+    lemma_candidates:
+    - entry_id: non/vidr-3
+      status: accepted
+      basis: lemma víðr 'wide, broad' (distinct from viðr 'tree')
+  - surface: ketill
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/ketill-1
+      status: accepted
+      basis: unambiguous lemma ketill 'cauldron'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 286, stanza 15
+  kind_note: 'Adjective + noun (''broad cauldron''): a metaphor, classified as description under the two-noun rule.'
+- id: icelandic.15.3
+  source_kind: poem_stanza
+  stanza_id: icelandic.15
+  letter_id: med.logr
+  expression:
+    edition: glǫmmunga grund
+    normalised: glǫmmunga grund
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: ground (land) of fish
+      status: unreviewed_wurda_translation
+  words:
+  - surface: glǫmmunga
+    role: gen. pl. determinant
+    lemma_candidates: []
+  - surface: grund
+    role: base-word
+    lemma_candidates:
+    - entry_id: non/grund-1
+      status: accepted
+      basis: unambiguous lemma grund 'ground, field'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 286, stanza 15
+- id: icelandic.16.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.16
+  letter_id: med.yr
+  expression:
+    edition: bendr bogi
+    normalised: bendr bogi
+    manuscript: AM 687 d 4to, p. 2
+  kind: description
+  kind_doubtful: false
+  translations:
+    en:
+      literal: strung (bent) bow
+      status: unreviewed_wurda_translation
+  words:
+  - surface: bendr
+    role: adjective/participle modifier
+    lemma_candidates:
+    - entry_id: non/bendr-1
+      status: candidate
+      basis: ADJ bendr
+    - entry_id: non/benda-2
+      status: candidate
+      basis: VERB benda 'to bend'
+  - surface: bogi
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/bogi-1
+      status: accepted
+      basis: unambiguous lemma bogi 'bow'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 286, stanza 16
+  kind_note: 'Participle/adjective + noun (''strung bow''): plain description.'
+- id: icelandic.16.2
+  source_kind: poem_stanza
+  stanza_id: icelandic.16
+  letter_id: med.yr
+  expression:
+    edition: brotgjarnt járn
+    normalised: brotgjarnt járn
+    manuscript: AM 687 d 4to, p. 2
+  kind: description
+  kind_doubtful: false
+  translations:
+    en:
+      literal: brittle iron
+      status: unreviewed_wurda_translation
+  words:
+  - surface: brotgjarnt
+    role: adjective modifier
+    lemma_candidates: []
+  - surface: járn
+    role: head noun
+    lemma_candidates:
+    - entry_id: non/jarn-2
+      status: accepted
+      basis: unambiguous lemma járn 'iron'
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 286, stanza 16
+  kind_note: 'Adjective + noun (''brittle iron''): plain description of the secondary meaning ''slag/fragile iron''.'
+- id: icelandic.16.3
+  source_kind: poem_stanza
+  stanza_id: icelandic.16
+  letter_id: med.yr
+  expression:
+    edition: fífu fárbauti
+    normalised: fífu fárbauti
+    manuscript: AM 687 d 4to, p. 2
+  kind: kenning
+  kind_doubtful: false
+  translations:
+    en:
+      literal: striker (giant) of the arrow
+      status: unreviewed_wurda_translation
+  words:
+  - surface: fífu
+    role: gen. sg. determinant
+    lemma_candidates:
+    - entry_id: non/fifa-1
+      status: accepted
+      basis: unambiguous lemma fífa 'arrow, cotton-grass'
+  - surface: fárbauti
+    role: base-word
+    lemma_candidates: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 286, stanza 16
