@@ -27,8 +27,14 @@ this repository.
 
 Files under `restricted/` are NOT under CC BY-SA 4.0 or any other open licence.
 They are stored separately so open data releases can exclude the entire
-directory cleanly. Specific credits and rights notices live in each file and in
-`sources/works.yaml`.
+directory cleanly.
+
+- `restricted/swedish-en-nordic-animism.yaml`: English translation of the
+  Swedish rune poem and its agrarian calendar notes by Nordic Animism (Rune
+  Hjarno Rasmussen). Rights: "used with permission, Wurda apps only". Source:
+  <https://nordicanimism.com/blog/the-swedish-rune-poem-with-rune-prophecies-1>
+  (HTTP 404 on 2026-12-26; read from Wayback Machine snapshot
+  `2023-06-02`).
 
 ## Separation from Rundata
 

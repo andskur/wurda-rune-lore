@@ -1,0 +1,126 @@
+# RESTRICTED TRANSLATION: NO OPEN LICENCE.
+# Excluded from open data releases. Used with permission for Wurda apps only.
+# Source wording kept verbatim from Nordic Animism (Wayback snapshot 2023-06-02).
+# Doubts and editorial observations belong only in wurda_notes.
+
+id: swedish-en-nordic-animism
+poem_id: swedish
+language: en
+rights: "used with permission, Wurda apps only"
+open_licence: false
+exclude_from_open_release: true
+credit: "English translation by Nordic Animism (Rune Hjarno Rasmussen), used with permission for Wurda apps only."
+source_url: "https://nordicanimism.com/blog/the-swedish-rune-poem-with-rune-prophecies-1"
+archive_url: "https://web.archive.org/web/20230602213456/https://nordicanimism.com/blog/the-swedish-rune-poem-with-rune-prophecies-1"
+accessed: "2026-12-26"
+notes: >-
+  The live source_url returned HTTP 404 on 2026-12-26. The wording below is taken
+  verbatim from the Wayback Machine snapshot of 2023-06-02, not from the old app
+  (which had copying errors on stanzas 11 and 12). Permission correspondence is
+  held by the maintainer outside this repository.
+
+stanzas:
+  - stanza_id: swedish.1
+    text: "Fä kinsmens peace."
+    note_translation: "Peace and quiet i.e. Fertile Year"
+    status: restricted_external_permission
+    wurda_notes: "Nordic Animism translates Granius's 'Fä frande ro' rather than Stiernhielm/Schnippel's 'Fugle frände roo'."
+
+  - stanza_id: swedish.2
+    text: "Ur worst of weather."
+    note_translation: "un-weather i.e. Bad winter"
+    status: restricted_external_permission
+    wurda_notes: "Translates Granius's 'Ur väder varst' ('worst weather') alongside Stiernhielm's 'urwinter'."
+
+  - stanza_id: swedish.3
+    text: "Thor woman’s affliction."
+    note_translation: "i.e. Difficult birth"
+    status: restricted_external_permission
+    wurda_notes: "Early modern Swedish 'Tors' reshapes older 'þurs' ('giant, troll')."
+
+  - stanza_id: swedish.4
+    text: "Mouth/smoke in each river."
+    note_translation: "Smoke- affliction, unhealthy air, fume/smoke in each corner."
+    status: restricted_external_permission
+    wurda_notes: "Combines the two senses of Swedish os ('river-mouth' and 'smoke/fume')."
+
+  - stanza_id: swedish.5
+    text: "Ride is horse’s leap"
+    note_translation: "i.e. Rider/knight good fortune"
+    status: restricted_external_permission
+
+  - stanza_id: swedish.6
+    text: "Sex, worst in the flesh"
+    note_translation: "i.e. Must flee the flesh"
+    status: restricted_external_permission
+    wurda_notes: "Follows the early modern Swedish folk etymology 'kön' ('sex, carnal desire') rather than older 'kaun' ('ulcer, sore')."
+
+  - stanza_id: swedish.7
+    text: "Hail is best when in home"
+    note_translation: "Hail is hardest rain i.e. Timely winter, good grain year."
+    status: restricted_external_permission
+
+  - stanza_id: swedish.8
+    text: "Need is the only choice"
+    note_translation: "North weather coldest i.e. hard times"
+    status: restricted_external_permission
+
+  - stanza_id: swedish.9
+    text: "Ice is broad bridge"
+    note_translation: "i.e. Ice cold winter year."
+    status: restricted_external_permission
+
+  - stanza_id: swedish.10
+    text: "Year in leaves widely"
+    note_translation: "i.e. Year makes all well."
+    status: restricted_external_permission
+
+  - stanza_id: swedish.11
+    text: "Sol in heaven highest i.e. Windy Year."
+    note_translation: "i.e. Windy Year."
+    status: restricted_external_permission
+    wurda_notes: "Restores the correct translation; the old app copied stanza 10's translation ('Year in leaves widely') here."
+
+  - stanza_id: swedish.12
+    text: "Tyr (bull) is badly off in water / Tyr is meanest of spirits."
+    note_translation: "Wood is hardest for burning"
+    status: restricted_external_permission
+    wurda_notes: "Restores the opening word 'Tyr', which the old app dropped. 'Tyri' in the calendar note means resinous pine-wood / kindling (törved/tjärved), not generic wood."
+
+  - stanza_id: swedish.13
+    text: "Birch forest greenest"
+    note_translation: "Birch branches fertile, i.e. Best for working"
+    status: restricted_external_permission
+
+  - stanza_id: swedish.14
+    text: "Law is lands honor/glory"
+    note_translation: "Middle way is best in the home i.e. a year of conflict"
+    status: restricted_external_permission
+    wurda_notes: "Reflects the early modern Swedish reinterpretation of lǫgr ('water') as lag ('law') and lagom ('moderation')."
+
+  - stanza_id: swedish.15
+    text: "Man earthen field"
+    note_translation: "Three lights i.e. Golden Year"
+    status: restricted_external_permission
+
+  - stanza_id: swedish.16
+    text: "(meaning unclear)"
+    note_translation: "I.e. hard times"
+    status: restricted_external_permission
+    wurda_notes: "Nordic Animism cites 'Aur madur Ϸing söker', whereas Schnippel 1883 p. 124 (Stiernhielm 1685) prints 'Ormager Tingzägor'."
+
+  - stanza_id: swedish.17
+    text: "(meaning unclear)"
+    note_translation: "i.e. Everything good."
+    status: restricted_external_permission
+
+  - stanza_id: swedish.18
+    text: "Good double agreement"
+    note_translation: "i.e. Double golden Year."
+    status: restricted_external_permission
+
+  - stanza_id: swedish.19
+    text: "Bellybound (inflated) Thor"
+    note_translation: "I.e. Black year of hartship, but good crops."
+    status: restricted_external_permission
+    wurda_notes: "Verbatim spelling 'hartship' kept from Nordic Animism page."

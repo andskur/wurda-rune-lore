@@ -73,3 +73,35 @@ works:
     licence: "Public domain (1884-1891 print)"
     opened: false
     notes: "Not found openly digitized online during collection. Cited only via Wimmer 1887."
+
+  - id: molhuysen-1908
+    title: "Een runendicht"
+    author: "P. C. Molhuysen"
+    year: 1908
+    publication: "Tijdschrift voor Nederlandse Taal- en Letterkunde 27, pp. 33-37 (printing N. A. Granius's letter of 12 Feb. 1600 to B. Vulcanius)"
+    url: "https://www.dbnl.org/tekst/_tij003190801_01/_tij003190801_01_0009.php"
+    licence: "Public domain (1908 print; DBNL)"
+    opened: true
+    accessed: "2026-12-26"
+    notes: "Read directly on DBNL HTML and PDF; inline diacritic GIF images fi50-fi64 visually inspected and verified by MD5 (fi50-53,56-57,59-60,63-64 = ä; fi54-55,58,62 = ö; fi61 = Å)."
+
+  - id: schnippel-1883
+    title: "Ueber einen merkwurdigen Runen-Kalender (sog. Rimstock oder Primstab) des Grossherzoglichen Museums zu Oldenburg"
+    author: "Emil Schnippel"
+    year: 1883
+    publication: "Oldenburg: Stalling, pp. 26 and 124 (MDZ bsb00028567)"
+    url: "https://www.digitale-sammlungen.de/de/details/bsb00028567"
+    licence: "Public domain (1883 print)"
+    opened: true
+    accessed: "2026-12-26"
+    notes: "Read directly on MDZ IIIF page images 28 (p. 26) and 126 (p. 124). Reproduces all 19 Swedish golden-number names and prognostica from Stiernhielm 1685."
+
+  - id: stiernhielm-1685
+    title: "Anticluverius sive scriptum breve Johanni Cluverio Dantisco-Borusso oppositum"
+    author: "Georg Stiernhielm"
+    year: 1685
+    publication: "Stockholm (posthumous print)"
+    url: "https://litteraturbanken.se/forfattare/StiernhielmG/titlar/Anticluverius1685/sida/I/faksimil"
+    licence: "Public domain (1685 print)"
+    opened: false
+    notes: "Reproduced in Schnippel 1883, p. 124; cited via schnippel-1883."
