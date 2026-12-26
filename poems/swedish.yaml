@@ -484,7 +484,7 @@ stanzas:
       - reading: "Sōl i himbla högast"
         manuscript: "Granius 1600 (Molhuysen 1908, p. 36; DBNL fi62.gif = ö)"
         changes_meaning: false
-        note: "Old app mistakenly gave this line the translation of the preceding line ('Year in leaves widely')."
+        note: "Old app mistakenly gave this line the translation of the preceding stanza (swedish.10)."
         sources:
           - work_id: molhuysen-1908
             locator: "p. 36"
