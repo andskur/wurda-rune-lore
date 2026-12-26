@@ -39,12 +39,12 @@
           "enum": [
             "unreviewed_wurda_translation",
             "reviewed_wurda_translation",
-            "restricted_external_permission",
+            "third_party_permission",
             "untranslated_uncertain"
           ]
         },
         "uncertain": { "type": "boolean" },
-        "restricted_file": { "type": "string", "pattern": "^restricted/.+\\.yaml$" },
+        "third_party_file": { "type": "string", "pattern": "^third-party/.+\\.yaml$" },
         "reviewed_by": { "type": "string", "minLength": 1 },
         "reviewed_date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
         "note": { "type": "string" }
@@ -52,10 +52,10 @@
       "allOf": [
         {
           "if": {
-            "properties": { "status": { "const": "restricted_external_permission" } }
+            "properties": { "status": { "const": "third_party_permission" } }
           },
           "then": {
-            "required": ["text", "restricted_file"],
+            "required": ["text", "third_party_file"],
             "properties": { "text": { "type": "null" } }
           }
         },
