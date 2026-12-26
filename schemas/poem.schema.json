@@ -1,0 +1,237 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wurda.org/schemas/rune-lore/poem.schema.json",
+  "title": "Wurda Rune Poem",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "language",
+    "date",
+    "place",
+    "script_id",
+    "manuscripts",
+    "edition",
+    "sources",
+    "stanzas"
+  ],
+  "$defs": {
+    "sourceRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["work_id"],
+      "properties": {
+        "work_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "locator": { "type": "string", "minLength": 1 },
+        "cited_via": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "note": { "type": "string" }
+      }
+    },
+    "translation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "text": { "type": ["string", "null"] },
+        "status": {
+          "type": "string",
+          "enum": [
+            "unreviewed_wurda_translation",
+            "reviewed_wurda_translation",
+            "restricted_external_permission",
+            "untranslated_uncertain"
+          ]
+        },
+        "uncertain": { "type": "boolean" },
+        "restricted_file": { "type": "string", "pattern": "^restricted/.+\\.yaml$" },
+        "reviewed_by": { "type": "string", "minLength": 1 },
+        "reviewed_date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "note": { "type": "string" }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": { "status": { "const": "restricted_external_permission" } }
+          },
+          "then": {
+            "required": ["text", "restricted_file"],
+            "properties": { "text": { "type": "null" } }
+          }
+        },
+        {
+          "if": {
+            "properties": { "status": { "const": "untranslated_uncertain" } }
+          },
+          "then": {
+            "required": ["note"]
+          }
+        },
+        {
+          "if": {
+            "properties": { "status": { "const": "reviewed_wurda_translation" } }
+          },
+          "then": {
+            "required": ["reviewed_by", "reviewed_date", "text"],
+            "properties": { "text": { "type": "string", "minLength": 1 } }
+          }
+        },
+        {
+          "if": {
+            "properties": { "status": { "const": "unreviewed_wurda_translation" } }
+          },
+          "then": {
+            "required": ["text"],
+            "properties": { "text": { "type": "string", "minLength": 1 } }
+          }
+        }
+      ]
+    }
+  },
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+    "name": { "type": "string", "minLength": 1 },
+    "native_name": { "type": ["string", "null"] },
+    "language": { "type": "string", "minLength": 1 },
+    "language_code": { "type": "string", "minLength": 2 },
+    "date": { "type": "string", "minLength": 1 },
+    "place": { "type": "string", "minLength": 1 },
+    "script_id": { "type": "string", "minLength": 1 },
+    "script_choice_note": { "type": "string" },
+    "manuscripts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "status"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "date": { "type": ["string", "null"] },
+          "repository": { "type": ["string", "null"] },
+          "url": { "type": ["string", "null"] },
+          "status": { "type": "string", "minLength": 1 },
+          "notes": { "type": "string" }
+        }
+      }
+    },
+    "edition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["work_id", "locator", "licence"],
+      "properties": {
+        "work_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "locator": { "type": "string", "minLength": 1 },
+        "url": { "type": ["string", "null"] },
+        "licence": { "type": "string", "minLength": 1 },
+        "notes": { "type": "string" }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/sourceRef" }
+    },
+    "notes": { "type": "string" },
+    "stanzas": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "order", "runes", "text", "translations", "sources"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+\\.[0-9]+$" },
+          "order": { "type": "integer", "minimum": 1 },
+          "runes": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["letter_id", "rune_in_source", "rune_name_in_source", "unmapped_reason"],
+              "properties": {
+                "letter_id": { "type": ["string", "null"] },
+                "rune_in_source": { "type": ["string", "null"] },
+                "rune_name_in_source": { "type": ["string", "null"] },
+                "unmapped_reason": { "type": ["string", "null"] },
+                "note": { "type": "string" }
+              }
+            }
+          },
+          "text": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["edition", "edition_label"],
+            "properties": {
+              "edition": { "type": "string", "minLength": 1 },
+              "edition_label": { "type": "string", "minLength": 1 },
+              "edition_verbatim_punctuation": { "type": "boolean" },
+              "normalised": { "type": ["string", "null"] },
+              "normalised_basis": { "type": ["string", "null"] }
+            }
+          },
+          "translations": {
+            "type": "object",
+            "minProperties": 1,
+            "propertyNames": { "pattern": "^[a-z]{2,3}$" },
+            "additionalProperties": { "$ref": "#/$defs/translation" }
+          },
+          "uncertain": { "type": "boolean" },
+          "notes": { "type": "string" },
+          "manuscript_basis": { "type": "string" },
+          "stanza_notes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["kind", "text", "sources"],
+              "properties": {
+                "kind": { "type": "string", "minLength": 1 },
+                "text": { "type": "string", "minLength": 1 },
+                "normalised": { "type": ["string", "null"] },
+                "manuscript": { "type": ["string", "null"] },
+                "translations": {
+                  "type": "object",
+                  "propertyNames": { "pattern": "^[a-z]{2,3}$" },
+                  "additionalProperties": { "$ref": "#/$defs/translation" }
+                },
+                "note": { "type": "string" },
+                "sources": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": { "$ref": "#/$defs/sourceRef" }
+                }
+              }
+            }
+          },
+          "variants": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["reading", "sources"],
+              "properties": {
+                "reading": { "type": "string", "minLength": 1 },
+                "manuscript": { "type": ["string", "null"] },
+                "changes_meaning": { "type": "boolean" },
+                "note": { "type": "string" },
+                "sources": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": { "$ref": "#/$defs/sourceRef" }
+                }
+              }
+            }
+          },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "#/$defs/sourceRef" }
+          }
+        }
+      }
+    }
+  }
+}

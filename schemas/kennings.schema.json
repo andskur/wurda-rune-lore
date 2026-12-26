@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wurda.org/schemas/rune-lore/kennings.schema.json",
+  "title": "Wurda Rune Kennings and Descriptions",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["source_group", "source_kind", "items"],
+  "$defs": {
+    "sourceRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["work_id"],
+      "properties": {
+        "work_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "locator": { "type": "string", "minLength": 1 },
+        "cited_via": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "note": { "type": "string" }
+      }
+    }
+  },
+  "properties": {
+    "source_group": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+    "source_kind": { "type": "string", "enum": ["poem_stanza", "inscription"] },
+    "description": { "type": "string" },
+    "classification_rule_ref": { "type": "string" },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "source_kind",
+          "letter_id",
+          "expression",
+          "kind",
+          "kind_doubtful",
+          "translations",
+          "words",
+          "sources"
+        ],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "source_kind": { "type": "string", "enum": ["poem_stanza", "inscription"] },
+          "stanza_id": { "type": "string", "pattern": "^[a-z0-9-]+\\.[0-9]+$" },
+          "inscription_id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "inscription_signum": { "type": "string" },
+          "letter_id": { "type": ["string", "null"] },
+          "unmapped_reason": { "type": ["string", "null"] },
+          "rune_value_note": { "type": "string" },
+          "expression": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["normalised"],
+            "properties": {
+              "edition": { "type": ["string", "null"] },
+              "normalised": { "type": "string", "minLength": 1 },
+              "manuscript": { "type": ["string", "null"] }
+            }
+          },
+          "kind": { "type": "string", "enum": ["kenning", "description"] },
+          "kind_doubtful": { "type": "boolean" },
+          "kind_note": { "type": "string" },
+          "reading_uncertain": { "type": "boolean" },
+          "uncertainty_note": { "type": "string" },
+          "translations": {
+            "type": "object",
+            "minProperties": 1,
+            "propertyNames": { "pattern": "^[a-z]{2,3}$" },
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["literal", "status"],
+              "properties": {
+                "literal": { "type": "string", "minLength": 1 },
+                "status": {
+                  "type": "string",
+                  "enum": [
+                    "unreviewed_wurda_translation",
+                    "reviewed_wurda_translation",
+                    "untranslated_uncertain"
+                  ]
+                },
+                "reviewed_by": { "type": "string" },
+                "reviewed_date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+                "note": { "type": "string" }
+              }
+            }
+          },
+          "words": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["surface", "lemma_candidates"],
+              "properties": {
+                "surface": { "type": "string", "minLength": 1 },
+                "role": { "type": "string" },
+                "lemma_candidates": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["entry_id", "status", "basis"],
+                    "properties": {
+                      "entry_id": { "type": "string", "pattern": "^[a-z-]+/[a-z0-9-]+$" },
+                      "status": { "type": "string", "enum": ["accepted", "candidate"] },
+                      "basis": { "type": "string", "minLength": 1 }
+                    }
+                  }
+                },
+                "note": { "type": "string" }
+              }
+            }
+          },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "#/$defs/sourceRef" }
+          }
+        },
+        "allOf": [
+          {
+            "if": { "properties": { "source_kind": { "const": "poem_stanza" } } },
+            "then": { "required": ["stanza_id"] }
+          },
+          {
+            "if": { "properties": { "source_kind": { "const": "inscription" } } },
+            "then": { "required": ["inscription_id"] }
+          },
+          {
+            "if": { "properties": { "kind_doubtful": { "const": true } } },
+            "then": { "required": ["kind_note"] }
+          }
+        ]
+      }
+    }
+  }
+}

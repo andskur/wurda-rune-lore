@@ -1,0 +1,78 @@
+# Editorial and Architectural Decisions
+
+## Licence split and `restricted/` directory
+
+Open curated data (`poems/`, `kennings/`, `meanings/`, `sources/`, `config/`,
+`docs/`, `reports/`) is licensed under CC BY-SA 4.0 (`LICENSE`). Scripts under
+`scripts/` are licensed under MPL-2.0 (`LICENSE-MPL-2.0`).
+
+The maintainer has permission to use the Nordic Animism English translation of
+the Swedish rune poem and its calendar notes in Wurda apps only. That
+translation has no open licence and lives in `restricted/`, with
+`open_licence: false` and `exclude_from_open_release: true`, so any open data
+release can drop `restricted/` cleanly.
+
+## Edition text vs normalised text
+
+Every stanza keeps the text printed by the opened edition in `text.edition`
+(with `text.edition_label`). When a standard normalised reading is helpful for
+lookup or reading, it lives separately in `text.normalised` (with
+`text.normalised_basis`). Edition spellings and normalised spellings are never
+mixed in the same field.
+
+## Pinned `wurda-alphabet` letter ids
+
+`config/alphabet-letters.yaml` pins letter ids from `andskur/wurda-alphabet`:
+
+- `main` (`62f22acf9f79a0681c7cabaf339b99f6babeb894`): `elder-futhark`,
+  `younger-futhark.long-branch`, `younger-futhark.short-twig`, and
+  `medieval-runes`.
+- `old-english` (`cf2b329b58d8235037eba8572cbb84e2cbd61f2c`):
+  `anglo-frisian-futhorc`.
+
+Rune names remain owned by `wurda-alphabet` and are not duplicated as a second
+source of truth. Stanza runes that have no matching id in `wurda-alphabet` set
+`letter_id: null` with a mandatory `unmapped_reason` (for example the Old
+English *Ior* stanza and the three Swedish calendar signs).
+
+## Translation policy
+
+English only for now; every translation and meaning is stored under a language
+key (`en`) so other languages can be added later.
+
+New Wurda translations (Old English, Norwegian, Icelandic, and *Abecedarium
+Nordmannicum*) are written plainly and literally from the old text and
+dictionaries, and marked `unreviewed_wurda_translation`. Uncertain lines are
+marked with notes and may stay untranslated (`untranslated_uncertain`).
+
+## Kenning vs description rule
+
+The Icelandic rune poem gives three expressions per rune (48 in total), and
+inscriptions such as `N A104` give rune kennings. Not every expression is a
+kenning in the strict sense. This repository uses one rule:
+
+- `kind: kenning`: a nominal base word (*stofnorð*) combined with a
+  determinant (*kenniorð*, typically a genitive noun or compound first element)
+  that refers to the rune's referent indirectly or metaphorically by shifting
+  the literal sense of the base word (for example *flæðar viti*, "beacon of the
+  sea", for gold/wealth, or *grafseiðs gata*, "path of the grave-fish", for
+  gold).
+- `kind: description`: a plain literal epithet, noun phrase, or direct
+  statement of what the referent is, does, or causes, without metaphorical
+  substitution of the base word (for example *lítit tré*, "a little tree", for
+  *bjarkan*, or *gott sumar*, "good summer", for *ár*).
+- `kind_doubtful: true`: set on borderline cases (such as personification,
+  mild metonymy, or conventional poetic phrases whose base word may or may not
+  be felt as metaphorical), with an explanation in `kind_note`.
+
+## Separation from Rundata
+
+Scandinavian inscriptions remain in `andskur/wurda-inscriptions` under ODbL 1.0
+and DbCL 1.0. Entries for `N A104` reference the inscription by id only and cite
+published scholarship rather than copying Rundata text.
+
+## Script choices per poem
+
+Each poem file records the exact `letter_id` mapping chosen from the rune
+signs printed in the opened edition. Decisions specific to each poem are added
+here when that poem is added.
