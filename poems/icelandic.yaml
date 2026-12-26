@@ -853,7 +853,7 @@ stanzas:
       normalised_basis: "Wimmer's normalised Icelandic orthography with opening rune name supplied"
     translations:
       en:
-        text: "Yew-bow is a drawn bow, brittle iron, and giant (launcher) of the arrow."
+        text: "Yew is a strung bow, fragile iron, and the arrow's striker (giant)."
         status: unreviewed_wurda_translation
         uncertain: true
         note: "Wimmer (p. 287, n. 16) explains the stanza combines two meanings of ýr: 'bow' and 'brittle iron' (compare úr 'slag'). Fífu fárbauti ('giant/striker of the arrow') is a kenning for the bow."
