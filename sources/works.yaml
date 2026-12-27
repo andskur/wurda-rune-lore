@@ -6,7 +6,7 @@ works:
     title: "Wurda Alphabet script definitions (Elder Futhark, Younger Futhark, medieval runes, Anglo-Saxon futhorc)"
     author: "Wurda contributors"
     year: 2026
-    publication: "andskur/wurda-alphabet (main 62f22acf9f79a0681c7cabaf339b99f6babeb894; old-english cf2b329b58d8235037eba8572cbb84e2cbd61f2c)"
+    publication: "andskur/wurda-alphabet (v0.4.0, main 69629a238f37bf5b134cca3cbd2bbc09b7f7f4e0)"
     url: "https://github.com/andskur/wurda-alphabet"
     licence: "MPL-2.0 / CC BY-SA 4.0 (as documented in wurda-alphabet)"
     opened: true
