@@ -69,7 +69,9 @@ stanzas:
     translations:
       en:
         text: "Wealth (comes) first,"
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: false
         note: "Muellenhoff (p. 284) connects 'forman' (instrumental of first ordinal) with 'stabu' in line 3."
     manuscript_basis: "Cod. Sang. 878, p. 321 (via vArx, Massmann, Hattemer)"
@@ -94,7 +96,9 @@ stanzas:
     translations:
       en:
         text: "ur (aurochs / slag / drizzle) after,"
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: true
         note: "The poem gives only the rune name without glossing which sense of ur is intended."
     manuscript_basis: "Cod. Sang. 878, p. 321 (via vArx, Massmann, Hattemer)"
@@ -119,7 +123,9 @@ stanzas:
     translations:
       en:
         text: "thurs (giant) as the third stave;"
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: false
         note: "Muellenhoff (p. 284) notes 'thuris' matches Norse þurs, not Old English þorn."
     variants:
@@ -152,7 +158,9 @@ stanzas:
     translations:
       en:
         text: "os (god / river-mouth) comes after it,"
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: true
         note: "Muellenhoff (p. 284) reads 'oboro' as 'further/following' ('ulterior, posterior') rather than 'higher'."
     variants:
@@ -185,7 +193,9 @@ stanzas:
     translations:
       en:
         text: "rad (riding) is written at the end (of the first row)."
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: true
         note: "Muellenhoff (pp. 284-285) explains 'endôst' as Lachmann's emendation for 'endos' ('at the end') and 'ritan' (MS 'uuritan') as past participle 'written' (for giwritan)."
     variants:
@@ -220,7 +230,9 @@ stanzas:
     translations:
       en:
         text: "Kaun then clings (follows closely),"
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: true
         note: "Muellenhoff (p. 285) compares Old High German kleben ('to stick, adhere') for 'cliuôt' (vArx reads 'diuet', Massmann 'diuot')."
     variants:
@@ -259,7 +271,9 @@ stanzas:
     translations:
       en:
         text: "Hagal (hail) holds Naut (need),"
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: false
         note: "Muellenhoff (p. 285) interprets 'habet' as one letter holding/carrying the next."
     variants:
@@ -300,7 +314,9 @@ stanzas:
     translations:
       en:
         text: "Is (ice), Ar (year), and Sol (sun),"
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: false
     manuscript_basis: "Cod. Sang. 878, p. 321 (via vArx, Massmann, Hattemer)"
     sources:
@@ -334,7 +350,9 @@ stanzas:
     translations:
       en:
         text: "Tiu (Tyr), Brica (birch), and Man (man) in the middle,"
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: true
         note: "Muellenhoff (p. 285) notes 'Tiu' is Lachmann's conjecture where vArx 2nd drawing has traces 'III' and Massmann read 'isu'; 'brica' appears as 'brita' in vArx and Hattemer."
     variants:
@@ -368,7 +386,9 @@ stanzas:
     translations:
       en:
         text: "Lagu (water) the bright:"
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: true
         note: "Reading 'the leohto' ('the bright/clear'); Massmann read 'ihc' for 'the', and vArx 1st drawing / Hattemer have 'laga' (Muellenhoff p. 285)."
     variants:
@@ -400,7 +420,9 @@ stanzas:
     translations:
       en:
         text: "Yr (yew) encloses all."
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: true
         note: "Muellenhoff (p. 285) reads 'bihabêt' ('holds/encloses all', i.e. ends the row), rejecting Grimm/Lachmann's 'bihabendi' which merged 'midi' from line 9."
     variants:

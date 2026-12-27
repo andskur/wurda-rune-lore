@@ -83,7 +83,9 @@ stanzas:
     translations:
       en:
         text: "Wealth brings conflict among kinsfolk; the wolf grows up in the forest."
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: false
         note: "Old Norwegian 'føðesk' ('is fed / grows up / lives')."
     variants:
@@ -114,7 +116,9 @@ stanzas:
     translations:
       en:
         text: "Slag comes from bad iron; often the reindeer runs on hard-frozen snow."
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: true
         note: "Wimmer (pp. 276-277, n. 2a) cites Jon Olafsson that Icelandic úr meant 'slag, iron-dross' (compare úrt járn), whereas in other contexts úr means 'drizzle/rain'."
     manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 276"
@@ -137,7 +141,9 @@ stanzas:
     translations:
       en:
         text: "Thurs (giant or rune-sign) causes sickness in women; few grow cheerful from misfortune."
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: true
         note: "Wimmer (p. 277, n. 3a) interprets þurs here as the magical rune-stave carved against/causing illness rather than 'giant' (contra Bugge), comparing Skírnismál v. 36 and Egils saga ch. 75. A and B show only the initial letter of kvillu."
     variants:
@@ -169,7 +175,9 @@ stanzas:
     translations:
       en:
         text: "Estuary (river-mouth) is the path of most voyages, while a scabbard is that of swords."
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: true
         note: "Wimmer (p. 277) interprets óss as 'river-mouth, estuary' (compare the reading 'læið' in A and B), rather than 'god' (áss)."
     variants:
@@ -200,7 +208,9 @@ stanzas:
     translations:
       en:
         text: "Riding, people say, is hardest on horses; Regin forged the finest sword."
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: false
     variants:
       - reading: "sló (Bugge) vs skóp (Munch) vs sauð (B. Olsen); A and B have only the initial 's'"
@@ -230,7 +240,9 @@ stanzas:
     translations:
       en:
         text: "Ulcer (sore) is the ruin of children; calamity turns a person pale."
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: false
     variants:
       - reading: "er bæggja barna (A, B) vs B. Olsen emendation 'er barna bǫlvan'; naan (A, B) vs mann (B. Olsen) / ná(n) (Bugge)"
@@ -261,7 +273,9 @@ stanzas:
     translations:
       en:
         text: "Hail is the coldest of grains; Christ created the ancient world."
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: false
     manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 278"
     sources:
@@ -284,7 +298,9 @@ stanzas:
     translations:
       en:
         text: "Hardship creates narrow choices; the bare person freezes in the frost."
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: false
     manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 278"
     sources:
@@ -306,7 +322,9 @@ stanzas:
     translations:
       en:
         text: "We call ice the wide bridge; a blind person needs to be led."
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: false
     variants:
       - reading: "bræ (A, B) emended to 'brú' by Worm, Munch, Kalund, and Bugge"
@@ -337,7 +355,9 @@ stanzas:
     translations:
       en:
         text: "A good year is a boon to people; I say that Frodi was generous."
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: false
     variants:
       - reading: "gufna (A, B) for gumna"
@@ -368,7 +388,9 @@ stanzas:
     translations:
       en:
         text: "The sun is the radiance of lands; I bow before the holy decree (sanctity)."
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: true
         note: "'helgum dómi' literally 'holy judgement/relic/holiness' (dómr)."
     manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 279"
@@ -392,7 +414,9 @@ stanzas:
     translations:
       en:
         text: "Tyr is the one-handed god among the Aesir; a smith often has to blow the bellows."
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: false
         note: "Wimmer explains 'æinendr' = 'æinhændr' ('one-handed') (p. 279, n. 12a)."
     manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 279"
@@ -415,7 +439,9 @@ stanzas:
     translations:
       en:
         text: "Birch-bough is the leafiest-green of branches; Loki brought a time of deceit."
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: true
         note: "Wimmer (pp. 279-280, n. 13a-b) notes bjarkan means 'leafy birch twig' (distinct from bjǫrk 'birch tree'), and 'flærðar tíma' refers to misfortune/ill-luck brought by deceit."
     variants:
@@ -446,7 +472,9 @@ stanzas:
     translations:
       en:
         text: "Man is the increase of dust; great is the claw on a hawk."
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: false
     manuscript_basis: "Copies A and B, edited in Wimmer 1887, p. 280"
     sources:
@@ -468,7 +496,9 @@ stanzas:
     translations:
       en:
         text: "Water is what pours down from a mountain as a waterfall; and ornaments are made of gold."
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: true
         note: "Stanza 15 uses internal rhyme instead of end rhyme (Wimmer 1887, p. 276 and p. 280, n. 15a). Wimmer takes lǫgr as the subject ('water is when a waterfall falls from a mountain'), while F. Jonsson and Bugge take foss as the subject."
     variants:
@@ -499,7 +529,9 @@ stanzas:
     translations:
       en:
         text: "Yew is the greenest of trees in winter; when it burns, it tends to singe."
-        status: unreviewed_wurda_translation
+        status: reviewed_wurda_translation
+        reviewed_by: maintainer
+        reviewed_date: "2026-12-27"
         uncertain: false
         note: "Fixes the truncated spelling 'ew' in the old app."
     variants:

@@ -1,3 +1,6 @@
 # Reviewer registry for rune poem translations and curated lore entries.
 # Entries are added only by the maintainer or with explicit consent.
-reviewers: {}
+reviewers:
+  maintainer:
+    role: maintainer
+    notes: Maintainer approval of curated English rune poem and kenning translations.
