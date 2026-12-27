@@ -16,7 +16,9 @@ items:
   translations:
     en:
       literal: strife of kinsfolk
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: frænda
     role: gen. pl. determinant
@@ -47,7 +49,9 @@ items:
   translations:
     en:
       literal: beacon of the flood-tide (sea)
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: flæðar
     role: gen. sg. determinant
@@ -80,7 +84,9 @@ items:
   translations:
     en:
       literal: path of the grave-fish (serpent, i.e. gold)
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: grafseiðs
     role: gen. sg. compound determinant
@@ -113,7 +119,9 @@ items:
   translations:
     en:
       literal: weeping of the clouds
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: skýja
     role: gen. pl. determinant
@@ -146,7 +154,9 @@ items:
   translations:
     en:
       literal: reducer of ice-crusts
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: skara
     role: gen. pl. determinant
@@ -177,7 +187,9 @@ items:
   translations:
     en:
       literal: hatred of the herdsman
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: hirðis
     role: gen. sg. determinant
@@ -208,7 +220,9 @@ items:
   translations:
     en:
       literal: torment of women
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: kvenna
     role: gen. pl. determinant
@@ -239,7 +253,9 @@ items:
   translations:
     en:
       literal: dweller of the cliffs
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: kletta
     role: gen. pl. determinant
@@ -269,7 +285,9 @@ items:
   translations:
     en:
       literal: husband of the guardian-rune (giantess)
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: varðrúnar
     role: gen. sg. determinant
@@ -296,7 +314,9 @@ items:
   translations:
     en:
       literal: ancient Gaut (Odin)
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: aldingautr
     role: compound name
@@ -318,7 +338,9 @@ items:
   translations:
     en:
       literal: prince (boar/king) of Asgard
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: Ásgarðs
     role: gen. sg. determinant
@@ -351,7 +373,9 @@ items:
   translations:
     en:
       literal: leader of Valhalla
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: Valhallar
     role: gen. sg. determinant
@@ -384,7 +408,9 @@ items:
   translations:
     en:
       literal: seated bliss (comfort)
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: sitjandi
     role: participle modifier
@@ -415,7 +441,9 @@ items:
   translations:
     en:
       literal: brisk journey
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: snúðig
     role: adjective modifier
@@ -446,7 +474,9 @@ items:
   translations:
     en:
       literal: toil of the horse
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: jórs
     role: gen. sg. determinant
@@ -477,7 +507,9 @@ items:
   translations:
     en:
       literal: harm of children
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: barna
     role: gen. pl. determinant
@@ -508,7 +540,9 @@ items:
   translations:
     en:
       literal: scourging (beating)
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: bardagi
     role: head noun
@@ -533,7 +567,9 @@ items:
   translations:
     en:
       literal: house of rotting flesh
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: holdfúa
     role: gen. sg. compound determinant
@@ -563,7 +599,9 @@ items:
   translations:
     en:
       literal: cold grain
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: kalda
     role: adjective element
@@ -594,7 +632,9 @@ items:
   translations:
     en:
       literal: driving sleet
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: krapadrífa
     role: compound noun
@@ -619,7 +659,9 @@ items:
   translations:
     en:
       literal: sickness of snakes
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: snáka
     role: gen. pl. determinant
@@ -649,7 +691,9 @@ items:
   translations:
     en:
       literal: grief of a bondwoman
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: þýjar
     role: gen. sg. determinant
@@ -683,7 +727,9 @@ items:
   translations:
     en:
       literal: hard lot (choice)
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: þungr
     role: adjective modifier
@@ -714,7 +760,9 @@ items:
   translations:
     en:
       literal: exhausting work
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: vássamlig
     role: adjective modifier
@@ -742,7 +790,9 @@ items:
   translations:
     en:
       literal: bark of the river
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: ár
     role: gen. sg. determinant
@@ -772,7 +822,9 @@ items:
   translations:
     en:
       literal: roof of the wave
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: unnar
     role: gen. sg. determinant
@@ -802,7 +854,9 @@ items:
   translations:
     en:
       literal: danger of doomed men
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: feigra
     role: gen. pl. adjective
@@ -839,7 +893,9 @@ items:
   translations:
     en:
       literal: blessing of people
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: gumna
     role: gen. pl. determinant
@@ -870,7 +926,9 @@ items:
   translations:
     en:
       literal: good summer
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: gott
     role: adjective modifier
@@ -901,7 +959,9 @@ items:
   translations:
     en:
       literal: fully grown field
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: algróinn
     role: adjective modifier
@@ -932,7 +992,9 @@ items:
   translations:
     en:
       literal: shield of the clouds
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: skýja
     role: gen. pl. determinant
@@ -962,7 +1024,9 @@ items:
   translations:
     en:
       literal: shining halo (sun-disc)
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: skínandi
     role: participle modifier
@@ -993,7 +1057,9 @@ items:
   translations:
     en:
       literal: life-bane (destroyer) of ice
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: ísa
     role: gen. pl. determinant
@@ -1023,7 +1089,9 @@ items:
   translations:
     en:
       literal: one-handed god
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: einhendr
     role: adjective modifier
@@ -1054,7 +1122,9 @@ items:
   translations:
     en:
       literal: leftovers of the wolf (Fenrir)
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: úlfs
     role: gen. sg. determinant
@@ -1084,7 +1154,9 @@ items:
   translations:
     en:
       literal: ruler of temples
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: hofa
     role: gen. pl. determinant
@@ -1114,7 +1186,9 @@ items:
   translations:
     en:
       literal: leafy branch
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: laufgat
     role: participle modifier
@@ -1142,7 +1216,9 @@ items:
   translations:
     en:
       literal: a little tree
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: lítit
     role: adjective modifier
@@ -1173,7 +1249,9 @@ items:
   translations:
     en:
       literal: youthful wood (tree)
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: ungsamligr
     role: adjective modifier
@@ -1201,7 +1279,9 @@ items:
   translations:
     en:
       literal: joy of a person
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: manns
     role: gen. sg. determinant
@@ -1232,7 +1312,9 @@ items:
   translations:
     en:
       literal: increase of earth's dust
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: moldar
     role: gen. sg. determinant
@@ -1263,7 +1345,9 @@ items:
   translations:
     en:
       literal: adorner of ships
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: skipa
     role: gen. pl. determinant
@@ -1290,7 +1374,9 @@ items:
   translations:
     en:
       literal: welling water
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: vellanda
     role: participle modifier
@@ -1321,7 +1407,9 @@ items:
   translations:
     en:
       literal: broad cauldron
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: víðr
     role: adjective modifier
@@ -1352,7 +1440,9 @@ items:
   translations:
     en:
       literal: ground (land) of fish
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: glǫmmunga
     role: gen. pl. determinant
@@ -1379,7 +1469,9 @@ items:
   translations:
     en:
       literal: strung (bent) bow
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: bendr
     role: adjective/participle modifier
@@ -1413,7 +1505,9 @@ items:
   translations:
     en:
       literal: brittle iron
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: brotgjarnt
     role: adjective modifier
@@ -1441,7 +1535,9 @@ items:
   translations:
     en:
       literal: striker (giant) of the arrow
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: fífu
     role: gen. sg. determinant

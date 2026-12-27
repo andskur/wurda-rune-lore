@@ -24,7 +24,9 @@ items:
   translations:
     en:
       literal: sickness of children
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: sótt
     role: head noun
@@ -63,7 +65,9 @@ items:
   translations:
     en:
       literal: hatred of the worker
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: fjón
     role: head noun
@@ -101,7 +105,9 @@ items:
   translations:
     en:
       literal: inhabitant of the mountain
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: fjalls
     role: gen. sg. determinant
@@ -138,7 +144,9 @@ items:
   translations:
     en:
       literal: toil of the horse
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: hests
     role: gen. sg. determinant
@@ -177,7 +185,9 @@ items:
   translations:
     en:
       literal: destruction of hay
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: heys
     role: gen. sg. determinant
@@ -216,7 +226,9 @@ items:
   translations:
     en:
       literal: unhappiness of a thrall
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2026-12-27"
   words:
   - surface: þræls
     role: gen. sg. determinant
