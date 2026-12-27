@@ -2,12 +2,11 @@
 # Generated from the commits listed below; rune names remain in wurda-alphabet.
 repository: andskur/wurda-alphabet
 sources:
-  main: 62f22acf9f79a0681c7cabaf339b99f6babeb894
-  old-english: cf2b329b58d8235037eba8572cbb84e2cbd61f2c
+  main: 69629a238f37bf5b134cca3cbd2bbc09b7f7f4e0
 scripts:
   elder-futhark:
     branch: main
-    commit: 62f22acf9f79a0681c7cabaf339b99f6babeb894
+    commit: 69629a238f37bf5b134cca3cbd2bbc09b7f7f4e0
     path: data/scripts/elder-futhark.toml
     letters:
       - id: elder.fehu
@@ -60,7 +59,7 @@ scripts:
         char: "ᛞ"
   younger-futhark.long-branch:
     branch: main
-    commit: 62f22acf9f79a0681c7cabaf339b99f6babeb894
+    commit: 69629a238f37bf5b134cca3cbd2bbc09b7f7f4e0
     path: data/scripts/younger-futhark.long-branch.toml
     letters:
       - id: yf-lb.fe
@@ -97,7 +96,7 @@ scripts:
         char: "ᛦ"
   younger-futhark.short-twig:
     branch: main
-    commit: 62f22acf9f79a0681c7cabaf339b99f6babeb894
+    commit: 69629a238f37bf5b134cca3cbd2bbc09b7f7f4e0
     path: data/scripts/younger-futhark.short-twig.toml
     letters:
       - id: yf-st.fe
@@ -134,7 +133,7 @@ scripts:
         char: "ᛧ"
   medieval-runes:
     branch: main
-    commit: 62f22acf9f79a0681c7cabaf339b99f6babeb894
+    commit: 69629a238f37bf5b134cca3cbd2bbc09b7f7f4e0
     path: data/scripts/medieval-runes.toml
     letters:
       - id: med.fe
@@ -196,8 +195,8 @@ scripts:
       - id: med.l-dotted
         char: "ᛛ"
   anglo-frisian-futhorc:
-    branch: old-english
-    commit: cf2b329b58d8235037eba8572cbb84e2cbd61f2c
+    branch: main
+    commit: 69629a238f37bf5b134cca3cbd2bbc09b7f7f4e0
     path: data/scripts/anglo-frisian-futhorc.toml
     letters:
       - id: fu.feoh

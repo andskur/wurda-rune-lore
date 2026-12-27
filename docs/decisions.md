@@ -25,14 +25,10 @@ mixed in the same field.
 
 ## Pinned `wurda-alphabet` letter ids
 
-`config/alphabet-letters.yaml` pins letter ids from `andskur/wurda-alphabet`:
-
-- `main` (`62f22acf9f79a0681c7cabaf339b99f6babeb894`): `elder-futhark`,
-  `younger-futhark.long-branch`, `younger-futhark.short-twig`, and
-  `medieval-runes`.
-- `old-english` (`cf2b329b58d8235037eba8572cbb84e2cbd61f2c`):
-  `anglo-frisian-futhorc`. Re-pin this script to `main` once the Old English
-  branch is merged and released.
+`config/alphabet-letters.yaml` pins letter ids from released `andskur/wurda-alphabet`
+`v0.4.0` (`main`, `69629a238f37bf5b134cca3cbd2bbc09b7f7f4e0`): `elder-futhark`,
+`younger-futhark.long-branch`, `younger-futhark.short-twig`, `medieval-runes`,
+and `anglo-frisian-futhorc`.
 
 Rune names remain owned by `wurda-alphabet` and are not duplicated as a second
 source of truth. Stanza runes that have no matching id in `wurda-alphabet` set
@@ -86,7 +82,7 @@ here when that poem is added.
 ### Old English Rune Poem (`poems/old-english.yaml`)
 
 - Source: Hickes 1705, vol. I, p. 135 (archive.org `b30454736_0001`, leaf n224).
-- Script: `anglo-frisian-futhorc` (from `wurda-alphabet` branch `old-english`).
+- Script: `anglo-frisian-futhorc` (from `wurda-alphabet` `v0.4.0`).
 - Stanzas 1-27 and 29 map to `fu.feoh` through `fu.yr` and `fu.ear`.
 - Stanza 12 (*Ger*) maps to `fu.ger`; Hickes prints the rounded diamond
   manuscript shape (`ᛄ`, variant `fu.ger.manuscript`).
