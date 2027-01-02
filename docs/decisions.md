@@ -64,14 +64,14 @@ kenning in the strict sense. This repository uses one rule:
   example *krapadrífa* and *fjón svinkanda*, with an explanation in
   `kind_note`).
 
-Under this rule, the poem and inscription sets hold 108 entries (66 kennings, 42 descriptions, 12 doubtful):
+Under this rule, the poem and inscription sets hold 108 entries (65 kennings, 43 descriptions, 11 doubtful):
 
 - `kennings/icelandic.yaml`: 48 (29 kennings, 19 descriptions, 1 doubtful).
 - `kennings/icelandic-variants.yaml`: 18 (12 kennings, 6 descriptions, 2 doubtful).
 - `kennings/n-a104.yaml`: 6 (6 kennings, 0 descriptions, 1 doubtful).
-- `kennings/old-english.yaml`: 20 (11 kennings, 9 descriptions, 5 doubtful).
+- `kennings/old-english.yaml`: 20 (10 kennings, 10 descriptions, 5 doubtful).
 - `kennings/norwegian.yaml`: 10 (5 kennings, 5 descriptions, 1 doubtful).
-- `kennings/swedish.yaml`: 5 (3 kennings, 2 descriptions, 2 doubtful).
+- `kennings/swedish.yaml`: 5 (3 kennings, 2 descriptions, 1 doubtful).
 - `kennings/abecedarium-nordmannicum.yaml`: 1 (0 kennings, 1 description, 0 doubtful).
 
 See `reports/poem-kennings-decisions.md` for every stanza without a phrase and every excluded variant.

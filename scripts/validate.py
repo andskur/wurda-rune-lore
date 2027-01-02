@@ -300,6 +300,7 @@ def validate_repo(root: pathlib.Path = ROOT, require_complete: bool = False) -> 
         errors.append(f"{kennings_dir}: no kenning YAML files found")
 
     seen_kenning_ids: set[str] = set()
+    kenning_meta: dict[str, dict[str, str | None]] = {}
     variant_refs: list[tuple[pathlib.Path, str, str]] = []
     for path in kenning_files:
         data = load_yaml(path, errors)
@@ -310,6 +311,11 @@ def validate_repo(root: pathlib.Path = ROOT, require_complete: bool = False) -> 
             if kid in seen_kenning_ids:
                 errors.append(f"{path}: duplicate kenning id '{kid}'")
             seen_kenning_ids.add(kid)
+            kenning_meta[kid] = {
+                "variant_of": item.get("variant_of"),
+                "stanza_id": item.get("stanza_id"),
+                "letter_id": item.get("letter_id"),
+            }
 
             if item["source_kind"] == "poem_stanza":
                 sid = item["stanza_id"]
@@ -346,6 +352,21 @@ def validate_repo(root: pathlib.Path = ROOT, require_complete: bool = False) -> 
             errors.append(f"{path}: {kid}: variant_of '{target}' does not match any kenning id")
         elif target == kid:
             errors.append(f"{path}: {kid}: variant_of cannot reference itself")
+        else:
+            tmeta = kenning_meta[target]
+            kmeta = kenning_meta[kid]
+            if tmeta.get("variant_of") is not None:
+                errors.append(
+                    f"{path}: {kid}: variant_of target '{target}' cannot itself be a variant (chain or cycle)"
+                )
+            if kmeta.get("stanza_id") != tmeta.get("stanza_id"):
+                errors.append(
+                    f"{path}: {kid}: variant_of target '{target}' has stanza_id '{tmeta.get('stanza_id')}' != '{kmeta.get('stanza_id')}'"
+                )
+            if kmeta.get("letter_id") != tmeta.get("letter_id"):
+                errors.append(
+                    f"{path}: {kid}: variant_of target '{target}' has letter_id '{tmeta.get('letter_id')}' != '{kmeta.get('letter_id')}'"
+                )
 
     # Meanings
     meanings_dir = root / "meanings"

@@ -77,7 +77,12 @@
                 "latin": { "type": ["string", "null"] },
                 "work_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
                 "locator": { "type": "string", "minLength": 1 },
-                "url": { "type": ["string", "null"] }
+                "url": {
+                  "anyOf": [
+                    { "type": "string", "pattern": "^https://" },
+                    { "type": "null" }
+                  ]
+                }
               }
             }
           },

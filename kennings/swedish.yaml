@@ -29,16 +29,16 @@ items:
   stanza_id: swedish.3
   letter_id: med.thurs
   expression:
-    edition: Thors Qwinne-Qwaal
-    normalised: Thors Qwinne-Qwaal
+    edition: Qwinne-Qwaal
+    normalised: qwinne-qwaal
     manuscript: Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 3)
   kind: kenning
-  kind_doubtful: true
-  kind_note: Possessive proper noun Thors (folk-etymology of þurs) + compound Qwinne-Qwaal ('women's torment'). Marked doubtful because the rune name itself merges into the phrase.
+  kind_doubtful: false
+  kind_note: Two-noun compound (qwinne genitive + qwaal 'torment'): 'women's torment'. Leading Thors (Granius Tors) is the rune name (þurs), not the god Thor, so it is omitted just as Nöd is omitted in swedish.8.1.
   reading_uncertain: false
   translations:
     en:
-      literal: Thor's torment of women
+      literal: torment of women
       status: unreviewed_wurda_translation
   words: []
   sources:
@@ -69,16 +69,16 @@ items:
   stanza_id: swedish.9
   letter_id: med.iss
   expression:
-    edition: Isbro bredast
-    normalised: isbro bredast
+    edition: bro bredast
+    normalised: bro bredast
     manuscript: Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 9)
   kind: description
   kind_doubtful: false
-  kind_note: Compound noun + superlative adjective ('broadest ice-bridge').
+  kind_note: Noun + superlative adjective ('broadest bridge'). Leading Is- (Granius īs) is the rune name (íss), matching Norwegian 'Ís kǫllum brú breiða'.
   reading_uncertain: false
   translations:
     en:
-      literal: broadest ice-bridge
+      literal: broadest bridge
       status: unreviewed_wurda_translation
   words: []
   sources:

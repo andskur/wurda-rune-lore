@@ -9,11 +9,11 @@ This report documents every stanza without a phrase, every dropped candidate, an
 | `kennings/icelandic.yaml` | 48 | 29 | 19 | 1 |
 | `kennings/icelandic-variants.yaml` | 18 | 12 | 6 | 2 |
 | `kennings/n-a104.yaml` | 6 | 6 | 0 | 1 |
-| `kennings/old-english.yaml` | 20 | 11 | 9 | 5 |
+| `kennings/old-english.yaml` | 20 | 10 | 10 | 5 |
 | `kennings/norwegian.yaml` | 10 | 5 | 5 | 1 |
-| `kennings/swedish.yaml` | 5 | 3 | 2 | 2 |
+| `kennings/swedish.yaml` | 5 | 3 | 2 | 1 |
 | `kennings/abecedarium-nordmannicum.yaml` | 1 | 0 | 1 | 0 |
-| **Total** | **108** | **66** | **42** | **12** |
+| **Total** | **108** | **65** | **43** | **11** |
 
 ## Selection Rule
 
@@ -42,10 +42,15 @@ Stanzas with no phrase taken:
 - **26 æsc**: adjectives and clauses (*oferhēah, eldum dȳre...*).
 - **29 ēar**: adjective and temporal clause (*egle eorla gehwylcun...*).
 
-Borderline notes within included stanzas:
+Borderline notes and dropped candidates within included stanzas:
 
+- **1 feoh**: `frōfur fīra gehwylcum` is kept as a `description` (doubtful) because *fīra* depends on dative *gehwylcum*, not on *frōfur*.
+- **2 ūr**: `fela frēcne dēor` ("very fierce beast") and `mōdig wuht` ("bold creature", inside `þæt is mōdig wuht`) are dropped in favour of the compact epithet `mǣre mōrstapa`, because they are either part of a wider narrative clause (`fela frēcne dēor feohteþ mid hornum`) or a separate demonstrative clause (`þæt is...`).
+- **4 ōs**: `ēadnys and tōhiht` ("happiness and hope") is dropped because it closes the dative clause `and eorla gehwām ēadnys and tōhiht` rather than naming the rune directly like the three opening subject complements.
 - **7 gyfu**: `gumena ... gleng` is taken with `...` marking omitted *byþ*. Coordinated continuations (`herenys`, `wraþu`, `wyrþscype`, and `ār and ætwist`) depend on the same clause rather than forming tight standalone noun phrases.
 - **13 ēoh**: `ūtan unsmēþe trēow` is a fuller clause description ("tree rough on the outside") left out in favour of the compact `hyrde fȳres` and `wyn on ēþle`.
+- **19 eh**: `hors hōfum wlanc` ("horse proud of its hooves") starts the relative/locative scene `ðǣr him hæleþe ymb...`, and `ǣfre frōfur` ("ever a comfort") sits inside the coordinated predicate clause `and byþ unstyllum ǣfre frōfur`; both are dropped in favour of `æþelinga wyn`.
+- **24 dæg**: `myrgþ and tōhiht` ("mirth and hope") and `eallum brīce` ("useful to all") belong to the trailing dative predicate (`ēadgum and earmum, eallum brīce`) rather than compact appositive phrases like `Drihtnes sond` and `mǣre Metodes lēoht`.
 - **25 āc**: *ganotes bæþ* names the sea, not the oak, and is excluded.
 - **28 īor**: `ēafixa` is kept with `letter_id: null` because `wurda-alphabet` maps `ᛡ` to `fu.ger` and has no separate `fu.ior` id.
 
@@ -62,13 +67,30 @@ Stanzas with no phrase taken:
 - **8 nauð**: whole statements (*gerir neppa kosti; nǫktan kelr í frosti*).
 - **15 lǫgr**: relative clause (*er, er fellr ór fjalli foss*) and second clause about gold.
 
+Dropped second half-lines inside included Norwegian stanzas (all are separate statements or gnomes about something else, not phrases naming the rune's thing):
+
+- **4 óss**: *en skalpr er sværða* ("and [is] a scabbard of swords", separate clause about a scabbard/sheath).
+- **6 kaun**: *bǫl gørver mann fǫlvan* ("bale makes a man pale").
+- **7 hagall**: *Kristr skóp hæimenn forna* ("Christ shaped the ancient world").
+- **9 íss**: *blindan þarf at læiða* ("a blind man needs to be led").
+- **10 ár**: *get ek at ǫrr var Fróðe* ("I think Fróði was generous").
+- **11 sól**: *lúti ek helgum dóme* ("I bow to the holy decree").
+- **12 týr**: *opt værðr smiðr at blása* ("often the smith must blow").
+- **13 bjarkan**: *Loki bar flærðar tíma* ("Loki bore the luck of deceit").
+- **14 maðr**: *mikil er græip á hauki* ("great is the talon on the hawk").
+- **16 ýr**: *vant er, er brennr, at svíða* ("it is wont to singe when it burns").
+
 ## Swedish Rune Poem (`kennings/swedish.yaml`)
 
-5 clear nominal phrases taken: `frände ro` (Granius 1600, `med.fe`), `Thors Qwinne-Qwaal` (`med.thurs`), `enda kost` (`med.naudr`), `Isbro bredast` (`med.iss`), and `Landsens ära` (Granius 1600, `med.logr`). English glosses are independent literal translations from Early Modern Swedish, not copied or derived from third-party translations.
+5 clear nominal phrases taken: `frände ro` (Granius 1600, `med.fe`), `qwinne-qwaal` (`med.thurs`, omitting leading rune name `Thors` / `Tors`), `enda kost` (`med.naudr`, omitting leading rune name `Nöd`), `bro bredast` (`med.iss`, omitting leading rune name `Is-` / `īs`), and `Landsens ära` (Granius 1600, `med.logr`). English glosses are independent literal translations from Early Modern Swedish, not copied or derived from third-party translations.
 
-Stanzas left out:
+Dropped parts within included Swedish stanzas:
 
-- **1 fé (Schnippel reading)**: `Fugle frände roo` is corrupt or obscure in the first word; Granius's `frande ro` is taken instead with `reading_uncertain: true`.
+- **1 fé (Schnippel reading)**: `Fugle frände roo` is corrupt or obscure in the first word; Granius's `frande ro` is taken instead with `reading_uncertain: true`. The calendar prognosticon `Frid all roo id est Frucht Ahr` is excluded.
+- **3 þurs**: leading `Thors` (Granius `Tors`) is the rune name (*þurs*), not the god Thor, so only `Qwinne-Qwaal` is taken. Prognosticon `id est Swar Qwinnefödsell.` is excluded.
+- **8 nauð**: leading `Nöd` (Granius `Nödh är`) is the rune name, so only `enda kost` is taken. Prognosticon `nordanwäder kallast id est dyr Tijdh.` is excluded.
+- **9 íss**: leading `Is-` (Granius `īs`) is the rune name, so only `bro bredast` is taken (matching Norwegian *Ís kǫllum brú breiða*). Prognosticon `id est Isköld / Winterahr.` is excluded.
+- **14 lǫgr (Schnippel reading)**: `Lag / Landzrätt` gives single-word synonyms for law rather than a poetic phrase; Granius's `Landsens ära` is taken.
 - **2 úr**: `Vur i Wästanwäder` / `Ur väder värst` (weather statements/clauses, unclear nominal referent).
 - **4 óss**: `Oos läger i Wedio` / `Ōs i hvario å` (locative phrases or obscure wording).
 - **5 reið**: `Rytter i Hestesprung` / `Ridher hästespräng` (rider phrase/clause rather than a noun phrase naming riding).
@@ -93,10 +115,10 @@ Only line 10 (`thê leohto`, "the bright", `yf-lb.logr`, marked `reading_uncerta
 
 Note on `icelandic.10.3.var.1` (`dala dreyri`, AM 687 d 4to): this variant means **rivers**, taking *ár* as the plural of *á* ("river") rather than *ár* ("harvest year").
 
-Excluded variant readings from `poems/icelandic.yaml`:
+Excluded variant readings from `poems/icelandic.yaml` (complete list):
 
-- `vegsamligr` (stanza 13, `ungsa͡mligr`): modern editorial conjecture by Bugge.
-- `ok vel flest þat er vill` (stanza 10, AM 461 12mo): clause naming nothing.
-- `óbrotgjarnt` (stanza 16, Kalund's reading of AM 687 d 4to): reading/emendation dispute over a single prefix/abbreviation rather than a distinct manuscript phrase.
-- Pure spelling variants (for example `íbúi` for `búi` in stanza 3) and omitted-stanza notes (AM 461 omitting stanza 16).
-- Damaged-letter notes and illegible readings.
+- **Stanza 3 (`icelandic.3`)**: `íbúi` ("inhabitant", AM 461 12mo) for `búi` (illegible in AM 687): minor lexical/prefix substitution for a single word already covered by `kletta búi`.
+- **Stanza 10 (`icelandic.10`)**: `ok vel flest þat er vill` (AM 461 12mo) for `algróinn akr`: clause naming nothing.
+- **Stanza 13 (`icelandic.13`)**: `vegsamligr` ("splendid, glorious", Bugge) for `ungsamligr`: modern editorial conjecture, not a manuscript reading.
+- **Stanza 16 (`icelandic.16`)**: stanza 16 omitted entirely (AM 461 12mo): absence of stanza, not a phrase.
+- **Stanza 16 (`icelandic.16`)**: `óbrotgjarnt` (Kalund's reading of AM 687 d 4to) vs Wimmer's reading of the mark before `brotgjarnt` as `ok`: disputed reading of a single prefix/abbreviation, not a separate manuscript phrase.

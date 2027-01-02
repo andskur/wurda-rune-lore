@@ -369,7 +369,42 @@ class ValidateRepoTests(unittest.TestCase):
             write_yaml(tmp / "kennings" / "sample.yaml", base)
             self.assertTrue(any("variant_of" in e for e in validate_repo(tmp)))
 
+            # Cycle (A -> B -> A)
+            base["items"][0]["variant_of"] = "sample.1.1.var.1"
             base["items"][1]["variant_of"] = "sample.1.1"
+            write_yaml(tmp / "kennings" / "sample.yaml", base)
+            self.assertTrue(any("chain or cycle" in e for e in validate_repo(tmp)))
+
+            # Chain (C -> B -> A)
+            del base["items"][0]["variant_of"]
+            var2 = dict(base["items"][1])
+            var2["id"] = "sample.1.1.var.2"
+            var2["variant_of"] = "sample.1.1.var.1"
+            base["items"].append(var2)
+            write_yaml(tmp / "kennings" / "sample.yaml", base)
+            self.assertTrue(any("chain or cycle" in e for e in validate_repo(tmp)))
+            base["items"].pop()
+
+            # Cross-letter target
+            base["items"][1]["letter_id"] = "yf-lb.ur"
+            base["items"][1]["variant_of"] = "sample.1.1"
+            write_yaml(tmp / "kennings" / "sample.yaml", base)
+            self.assertTrue(any("letter_id" in e for e in validate_repo(tmp)))
+            base["items"][1]["letter_id"] = "yf-lb.fe"
+
+            # Cross-stanza target
+            base["items"][1]["stanza_id"] = "sample.2"
+            write_yaml(tmp / "kennings" / "sample.yaml", base)
+            self.assertTrue(any("stanza_id" in e for e in validate_repo(tmp)))
+            base["items"][1]["stanza_id"] = "sample.1"
+
+            # Non-https witness URL
+            base["items"][0]["witnesses"][0]["url"] = "http://example.com"
+            write_yaml(tmp / "kennings" / "sample.yaml", base)
+            self.assertTrue(any("url" in e or "https://" in e for e in validate_repo(tmp)))
+            del base["items"][0]["witnesses"][0]["url"]
+
+            # Unknown witness work_id
             base["items"][0]["witnesses"][0]["work_id"] = "no-such-work"
             write_yaml(tmp / "kennings" / "sample.yaml", base)
             self.assertTrue(any("unknown work_id" in e for e in validate_repo(tmp)))

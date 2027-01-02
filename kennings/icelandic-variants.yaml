@@ -278,6 +278,7 @@ items:
   sources:
   - work_id: wimmer-1887
     locator: p. 285, n. 11a
+    note: Wimmer numbers this note 11a even though it replaces the third phrase (ísa aldrtregi).
 - id: icelandic.15.1.var.1
   source_kind: poem_stanza
   stanza_id: icelandic.15

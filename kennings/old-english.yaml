@@ -11,9 +11,9 @@ items:
     edition: frofur. fira gehƿylcum
     normalised: frōfur fīra gehwylcum
     manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
-  kind: kenning
+  kind: description
   kind_doubtful: true
-  kind_note: Noun frōfur with genitive plural fīra governed by dative gehwylcum ('comfort to every person'); poetic circumlocution standing for wealth, marked doubtful because gehwylcum adds a dative pronoun.
+  kind_note: Noun frōfur with genitive plural fīra governed by dative gehwylcum ('comfort to every person'); classified as description because it is a noun plus dative phrase rather than a two-noun genitive kenning (consistent with dropping eallum brīce in stanza 24).
   reading_uncertain: false
   translations:
     en:
