@@ -1,0 +1,422 @@
+source_group: icelandic-rune-poem-variants
+source_kind: poem_stanza
+description: Manuscript variant readings for the Icelandic rune poem expressions recorded in poems/icelandic.yaml (Wimmer 1887, pp. 282-287). Pure spelling variants, modern conjectures, damaged-letter readings, and non-nominal clauses are excluded.
+classification_rule_ref: docs/decisions.md#kenning-vs-description-rule
+items:
+- id: icelandic.1.2.var.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.1
+  variant_of: icelandic.1.2
+  letter_id: med.fe
+  expression:
+    edition: fyrða gaman
+    normalised: fyrða gaman
+    manuscript: AM 461 12mo, AM 749 4to, JOb
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive plural fyrða + gaman): ''joy of men''.'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: joy of men
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 282, n. 1b
+- id: icelandic.1.2.var.2
+  source_kind: poem_stanza
+  stanza_id: icelandic.1
+  variant_of: icelandic.1.2
+  letter_id: med.fe
+  expression:
+    edition: Fofnis bani
+    normalised: Fofnis bani
+    manuscript: JOa
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive singular Fofnis + bani): ''bane of Fafnir''.'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: bane of Fafnir
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 282, n. 1b
+- id: icelandic.1.3.var.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.1
+  variant_of: icelandic.1.3
+  letter_id: med.fe
+  expression:
+    edition: grafþvengs gata
+    normalised: grafþvengs gata
+    manuscript: AM 461 12mo
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive singular compound grafþvengs + gata): ''path of the grave-thong (serpent)''.'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: path of the grave-thong (serpent)
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 282, n. 1c
+- id: icelandic.3.3.var.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.3
+  variant_of: icelandic.3.3
+  letter_id: med.thurs
+  expression:
+    edition: síðfǫrull seggr
+    normalised: síðfǫrull seggr
+    manuscript: AM 461 12mo
+  kind: description
+  kind_doubtful: false
+  kind_note: Adjective + noun ('late-travelling man').
+  reading_uncertain: false
+  translations:
+    en:
+      literal: late-travelling man
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 283, n. 3c
+- id: icelandic.6.2.var.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.6
+  variant_of: icelandic.6.2
+  letter_id: med.kaun
+  expression:
+    edition: bardaga fǫr
+    normalised: bardaga fǫr
+    manuscript: JOb (printed by Kalund)
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive singular bardaga + fǫr): ''marks/traces of beating''.'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: marks of beating
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 284, n. 6b
+- id: icelandic.8.2.var.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.8
+  variant_of: icelandic.8.2
+  letter_id: med.naudr
+  expression:
+    edition: þvera erfiði
+    normalised: þvera erfiði
+    manuscript: AM 461 12mo
+  kind: description
+  kind_doubtful: false
+  kind_note: Adjective + noun ('irksome/contrary toil').
+  reading_uncertain: false
+  translations:
+    en:
+      literal: irksome toil
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 284, n. 8b
+- id: icelandic.9.2.var.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.9
+  variant_of: icelandic.9.2
+  letter_id: med.iss
+  expression:
+    edition: unnar þekja
+    normalised: unnar þekja
+    manuscript: JOa
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive singular unnar + þekja): ''roofing of the wave''.'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: roofing of the wave
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 284, n. 9b
+- id: icelandic.9.3.var.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.9
+  variant_of: icelandic.9.3
+  letter_id: med.iss
+  expression:
+    edition: feigs fár
+    normalised: feigs fár
+    manuscript: JOa
+  kind: kenning
+  kind_doubtful: true
+  kind_note: Substantivised adjective in genitive singular (feigs, 'of a doomed man') + noun fár; parallels feigra manna fár.
+  reading_uncertain: false
+  translations:
+    en:
+      literal: danger of the doomed
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: pp. 284-285, n. 9c
+- id: icelandic.9.3.var.2
+  source_kind: poem_stanza
+  stanza_id: icelandic.9
+  variant_of: icelandic.9.3
+  letter_id: med.iss
+  expression:
+    edition: feigs manns forað
+    normalised: feigs manns forað
+    manuscript: AM 461 12mo
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Noun phrase with genitive singular (feigs manns + forað): ''peril of a doomed man''.'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: peril of a doomed man
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: pp. 284-285, n. 9c
+- id: icelandic.9.3.var.3
+  source_kind: poem_stanza
+  stanza_id: icelandic.9
+  variant_of: icelandic.9.3
+  letter_id: med.iss
+  expression:
+    edition: feigs forað
+    normalised: feigs forað
+    manuscript: AM 749 4to, JOb
+  kind: kenning
+  kind_doubtful: true
+  kind_note: Substantivised adjective in genitive singular (feigs, 'of a doomed man') + noun forað; parallels feigra manna fár.
+  reading_uncertain: false
+  translations:
+    en:
+      literal: peril of the doomed
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: pp. 284-285, n. 9c
+- id: icelandic.10.3.var.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.10
+  variant_of: icelandic.10.3
+  letter_id: med.ar
+  expression:
+    edition: dala dreyri
+    normalised: dala dreyri
+    manuscript: AM 687 d 4to
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive plural dala + dreyri): ''blood (moisture) of valleys''. This variant means rivers, taking ár as the plural of á (''river'') rather than ár (''harvest year'').'
+  reading_uncertain: true
+  uncertainty_note: Wimmer notes 'dala' is indistinct in AM 687 d 4to.
+  translations:
+    en:
+      literal: blood (moisture) of valleys (rivers)
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+      note: Takes ár as the plural of á ('river'), not 'harvest year'.
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 285, n. 10c
+- id: icelandic.10.2.var.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.10
+  variant_of: icelandic.10.2
+  letter_id: med.ar
+  expression:
+    edition: glatt sumar
+    normalised: glatt sumar
+    manuscript: JOb
+  kind: description
+  kind_doubtful: false
+  kind_note: Adjective + noun ('glad summer').
+  reading_uncertain: false
+  translations:
+    en:
+      literal: glad summer
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 285, n. 10b
+- id: icelandic.11.3.var.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.11
+  variant_of: icelandic.11.3
+  letter_id: med.sol
+  expression:
+    edition: hverfandi hvél
+    normalised: hverfandi hvél
+    manuscript: AM 749 4to, AM 413 fol. (JO)
+  kind: description
+  kind_doubtful: false
+  kind_note: Participle + noun ('turning wheel'), matching Latin rota.
+  reading_uncertain: false
+  translations:
+    en:
+      literal: turning wheel
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 285, n. 11a
+    note: Wimmer numbers this note 11a even though it replaces the third phrase (ísa aldrtregi).
+- id: icelandic.15.1.var.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.15
+  variant_of: icelandic.15.1
+  letter_id: med.logr
+  expression:
+    edition: vellandi vimr
+    normalised: vellandi vimr
+    manuscript: AM 461 12mo, AM 749 4to, AM 413 fol. (JO)
+  kind: description
+  kind_doubtful: false
+  kind_note: Participle + noun ('welling flood').
+  reading_uncertain: false
+  translations:
+    en:
+      literal: welling flood
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 286, n. 15a
+- id: icelandic.16.1.var.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.16
+  variant_of: icelandic.16.1
+  letter_id: med.yr
+  expression:
+    edition: tvíbendr bogi
+    normalised: tvíbendr bogi
+    manuscript: JOb (tví written above bendr in AM 749 4to)
+  kind: description
+  kind_doubtful: false
+  kind_note: Compound participle + noun ('twice-bent bow').
+  reading_uncertain: false
+  translations:
+    en:
+      literal: twice-bent bow
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 287, n. 16a
+- id: icelandic.16.2.var.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.16
+  variant_of: icelandic.16.2
+  letter_id: med.yr
+  expression:
+    edition: bardaga gangr
+    normalised: bardaga gangr
+    manuscript: AM 749 4to
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive singular bardaga + gangr): ''course of battle''.'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: course of battle
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 287, n. 16b
+- id: icelandic.16.2.var.2
+  source_kind: poem_stanza
+  stanza_id: icelandic.16
+  variant_of: icelandic.16.2
+  letter_id: med.yr
+  expression:
+    edition: bardaga gagn
+    normalised: bardaga gagn
+    manuscript: JOb
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive singular bardaga + gagn): ''gear/implement of battle''.'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: gear of battle
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 287, n. 16b
+- id: icelandic.16.3.var.1
+  source_kind: poem_stanza
+  stanza_id: icelandic.16
+  variant_of: icelandic.16.3
+  letter_id: med.yr
+  expression:
+    edition: fenju fleygir
+    normalised: fenju fleygir
+    manuscript: AM 749 4to
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive singular fenju + agent noun fleygir): ''sender/flinger of the arrow''.'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: flinger of the arrow
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 287, n. 16c

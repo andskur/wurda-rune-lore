@@ -1,0 +1,228 @@
+source_group: norwegian-rune-poem
+source_kind: poem_stanza
+description: All ten nominal phrases standing for the rune's own thing in the Norwegian rune poem (Wimmer 1887, pp. 276-280).
+classification_rule_ref: docs/decisions.md#kenning-vs-description-rule
+items:
+- id: norwegian.4.1
+  source_kind: poem_stanza
+  stanza_id: norwegian.4
+  letter_id: med.os
+  expression:
+    edition: flestra færða fǫr
+    normalised: flestra ferða fǫr
+    manuscript: Copies A and B; 'fǫr' adopted from AM 738 4to (Wimmer 1887, p. 277)
+  kind: kenning
+  kind_doubtful: true
+  kind_note: Core two-noun phrase ferða fǫr ('path of journeys') preceded by adjective flestra ('most'); kept kenning because the base fǫr + genitive ferða directly defines the estuary.
+  reading_uncertain: true
+  uncertainty_note: Copies A and B read 'læið' (subpuncted in A) before 'f. f.'; Wimmer adopts 'fǫr' from AM 738 4to.
+  translations:
+    en:
+      literal: path of most voyages
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 277, stanza 4
+- id: norwegian.6.1
+  source_kind: poem_stanza
+  stanza_id: norwegian.6
+  letter_id: med.kaun
+  expression:
+    edition: barna bǫlvan
+    normalised: barna bǫlvan
+    manuscript: Copies A and B (emended after B. Olsen in Wimmer 1887, p. 278)
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive plural barna + bǫlvan): ''ruin of children''.'
+  reading_uncertain: true
+  uncertainty_note: Copies A and B read 'er bæggja barna'; Wimmer adopts B. Olsen's emendation 'barna bǫlvan'.
+  translations:
+    en:
+      literal: ruin of children
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 278, stanza 6
+- id: norwegian.7.1
+  source_kind: poem_stanza
+  stanza_id: norwegian.7
+  letter_id: med.hagall
+  expression:
+    edition: kaldastr korna
+    normalised: kaldastr korna
+    manuscript: Copies A and B (Wimmer 1887, p. 278)
+  kind: description
+  kind_doubtful: false
+  kind_note: Superlative adjective + genitive plural noun ('coldest of grains').
+  reading_uncertain: false
+  translations:
+    en:
+      literal: coldest of grains
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 278, stanza 7
+- id: norwegian.9.1
+  source_kind: poem_stanza
+  stanza_id: norwegian.9
+  letter_id: med.iss
+  expression:
+    edition: brú bræiða
+    normalised: brú breiða
+    manuscript: Copies A and B (emended after Worm/Kalund in Wimmer 1887, p. 278)
+  kind: description
+  kind_doubtful: false
+  kind_note: Noun + adjective ('broad bridge'); metaphorical, classified as description under the two-noun rule.
+  reading_uncertain: true
+  uncertainty_note: Copies A and B read 'bræ'; Wimmer prints 'brú' from Worm, Munch, Kalund, and Bugge while noting doubt.
+  translations:
+    en:
+      literal: broad bridge
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 278, stanza 9
+- id: norwegian.10.1
+  source_kind: poem_stanza
+  stanza_id: norwegian.10
+  letter_id: med.ar
+  expression:
+    edition: gumna góðe
+    normalised: gumna góði
+    manuscript: Copies A and B (Wimmer 1887, p. 279)
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive plural gumna + góði): ''boon of people''. Same phrase also occurs in the Icelandic rune poem (icelandic.10.1).'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: boon of people
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 279, stanza 10
+- id: norwegian.11.1
+  source_kind: poem_stanza
+  stanza_id: norwegian.11
+  letter_id: med.sol
+  expression:
+    edition: landa ljóme
+    normalised: landa ljómi
+    manuscript: Copies A and B (Wimmer 1887, p. 279)
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive plural landa + ljómi): ''radiance of lands''.'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: radiance of lands
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 279, stanza 11
+- id: norwegian.12.1
+  source_kind: poem_stanza
+  stanza_id: norwegian.12
+  letter_id: med.tyr
+  expression:
+    edition: æinendr ása
+    normalised: einhendr Ása
+    manuscript: Copies A and B (Wimmer 1887, p. 279)
+  kind: description
+  kind_doubtful: false
+  kind_note: Adjective + genitive plural noun ('one-handed one of the Aesir'); plain mythological description.
+  reading_uncertain: false
+  translations:
+    en:
+      literal: one-handed one of the Aesir
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 279, stanza 12
+- id: norwegian.13.1
+  source_kind: poem_stanza
+  stanza_id: norwegian.13
+  letter_id: med.bjork
+  expression:
+    edition: laufgrónstr líma
+    normalised: laufgrœnstr líma
+    manuscript: Copies A and B (Wimmer 1887, p. 279)
+  kind: description
+  kind_doubtful: false
+  kind_note: Superlative compound adjective + genitive plural noun ('leafiest-green of branches').
+  reading_uncertain: false
+  translations:
+    en:
+      literal: leafiest-green of branches
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 279, stanza 13
+- id: norwegian.14.1
+  source_kind: poem_stanza
+  stanza_id: norwegian.14
+  letter_id: med.madr
+  expression:
+    edition: moldar auki
+    normalised: moldar auki
+    manuscript: Copies A and B (Wimmer 1887, p. 280)
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive singular moldar + auki): ''increase of earth''s dust''. Same phrase also occurs in the Icelandic rune poem (icelandic.14.2).'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: increase of earth's dust
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 280, stanza 14
+- id: norwegian.16.1
+  source_kind: poem_stanza
+  stanza_id: norwegian.16
+  letter_id: med.yr
+  expression:
+    edition: vetrgrónstr viða
+    normalised: vetrgrœnstr viða
+    manuscript: Copies A and B (Wimmer 1887, p. 280)
+  kind: description
+  kind_doubtful: false
+  kind_note: Superlative compound adjective + genitive plural noun ('winter-greenest of trees').
+  reading_uncertain: false
+  translations:
+    en:
+      literal: winter-greenest of trees
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: wimmer-1887
+    locator: p. 280, stanza 16

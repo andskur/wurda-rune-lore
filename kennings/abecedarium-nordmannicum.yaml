@@ -1,0 +1,28 @@
+source_group: abecedarium-nordmannicum
+source_kind: poem_stanza
+description: Only nominal epithet in the Abecedarium Nordmannicum (Cod. Sang. 878, p. 321, via Muellenhoff and Scherer 1873, p. 12). All other lines place the runes in sequence.
+classification_rule_ref: docs/decisions.md#kenning-vs-description-rule
+items:
+- id: abecedarium-nordmannicum.10.1
+  source_kind: poem_stanza
+  stanza_id: abecedarium-nordmannicum.10
+  letter_id: yf-lb.logr
+  expression:
+    edition: thê leohto
+    normalised: thê leohto
+    manuscript: Cod. Sang. 878, p. 321 (via Muellenhoff & Scherer 1873, p. 12)
+  kind: description
+  kind_doubtful: false
+  kind_note: Definite article + adjective in apposition to Lagu ('the bright').
+  reading_uncertain: true
+  uncertainty_note: Massmann read 'ihc' instead of 'the'; vArx 1st drawing and Hattemer read 'laga' for 'lagu'.
+  translations:
+    en:
+      literal: the bright
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
+  words: []
+  sources:
+  - work_id: muellenhoff-scherer-1873
+    locator: p. 12, line 10; p. 285

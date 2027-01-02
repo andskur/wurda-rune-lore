@@ -300,6 +300,8 @@ def validate_repo(root: pathlib.Path = ROOT, require_complete: bool = False) -> 
         errors.append(f"{kennings_dir}: no kenning YAML files found")
 
     seen_kenning_ids: set[str] = set()
+    kenning_meta: dict[str, dict[str, str | None]] = {}
+    variant_refs: list[tuple[pathlib.Path, str, str]] = []
     for path in kenning_files:
         data = load_yaml(path, errors)
         if data is None or not check_schema(path, kennings_schema, data, errors):
@@ -309,11 +311,30 @@ def validate_repo(root: pathlib.Path = ROOT, require_complete: bool = False) -> 
             if kid in seen_kenning_ids:
                 errors.append(f"{path}: duplicate kenning id '{kid}'")
             seen_kenning_ids.add(kid)
+            kenning_meta[kid] = {
+                "variant_of": item.get("variant_of"),
+                "stanza_id": item.get("stanza_id"),
+                "letter_id": item.get("letter_id"),
+            }
 
             if item["source_kind"] == "poem_stanza":
                 sid = item["stanza_id"]
                 if known_stanzas and sid not in known_stanzas:
                     errors.append(f"{path}: {kid}: unknown stanza_id '{sid}'")
+
+            if item["source_kind"] == "manuscript":
+                ms = item.get("manuscript_source") or {}
+                if not str(ms.get("shelfmark", "")).strip() or not str(ms.get("leaf", "")).strip():
+                    errors.append(f"{path}: {kid}: manuscript_source requires shelfmark and leaf")
+
+            variant_of = item.get("variant_of")
+            if variant_of is not None:
+                variant_refs.append((path, kid, variant_of))
+
+            for w_idx, wit in enumerate(item.get("witnesses", [])):
+                wid = wit.get("work_id")
+                if wid not in works:
+                    errors.append(f"{path}: {kid}.witnesses[{w_idx}]: unknown work_id '{wid}'")
 
             lid = item["letter_id"]
             reason = item.get("unmapped_reason")
@@ -325,6 +346,27 @@ def validate_repo(root: pathlib.Path = ROOT, require_complete: bool = False) -> 
 
             check_sources(f"{path}: {kid}", item["sources"], works, errors)
             check_translation_review(f"{path}: {kid}", item["translations"], known_reviewers, errors)
+
+    for path, kid, target in variant_refs:
+        if target not in seen_kenning_ids:
+            errors.append(f"{path}: {kid}: variant_of '{target}' does not match any kenning id")
+        elif target == kid:
+            errors.append(f"{path}: {kid}: variant_of cannot reference itself")
+        else:
+            tmeta = kenning_meta[target]
+            kmeta = kenning_meta[kid]
+            if tmeta.get("variant_of") is not None:
+                errors.append(
+                    f"{path}: {kid}: variant_of target '{target}' cannot itself be a variant (chain or cycle)"
+                )
+            if kmeta.get("stanza_id") != tmeta.get("stanza_id"):
+                errors.append(
+                    f"{path}: {kid}: variant_of target '{target}' has stanza_id '{tmeta.get('stanza_id')}' != '{kmeta.get('stanza_id')}'"
+                )
+            if kmeta.get("letter_id") != tmeta.get("letter_id"):
+                errors.append(
+                    f"{path}: {kid}: variant_of target '{target}' has letter_id '{tmeta.get('letter_id')}' != '{kmeta.get('letter_id')}'"
+                )
 
     # Meanings
     meanings_dir = root / "meanings"

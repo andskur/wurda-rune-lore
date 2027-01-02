@@ -20,7 +20,7 @@
   },
   "properties": {
     "source_group": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
-    "source_kind": { "type": "string", "enum": ["poem_stanza", "inscription"] },
+    "source_kind": { "type": "string", "enum": ["poem_stanza", "inscription", "manuscript"] },
     "description": { "type": "string" },
     "classification_rule_ref": { "type": "string" },
     "items": {
@@ -42,10 +42,50 @@
         ],
         "properties": {
           "id": { "type": "string", "minLength": 1 },
-          "source_kind": { "type": "string", "enum": ["poem_stanza", "inscription"] },
+          "source_kind": { "type": "string", "enum": ["poem_stanza", "inscription", "manuscript"] },
           "stanza_id": { "type": "string", "pattern": "^[a-z0-9-]+\\.[0-9]+$" },
           "inscription_id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
           "inscription_signum": { "type": "string" },
+          "variant_of": { "type": "string", "minLength": 1 },
+          "manuscript_source": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["shelfmark", "leaf", "date", "url", "reading_status"],
+            "properties": {
+              "shelfmark": { "type": "string", "minLength": 1 },
+              "leaf": { "type": "string", "minLength": 1 },
+              "date": { "type": "string", "minLength": 1 },
+              "url": { "type": "string", "pattern": "^https://" },
+              "reading_status": {
+                "type": "string",
+                "enum": ["verified_two_readings", "single_reading_pending"]
+              },
+              "second_manuscript": { "type": ["string", "null"] },
+              "latin": { "type": ["string", "null"] }
+            }
+          },
+          "witnesses": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["shelfmark", "leaf", "as_written", "work_id", "locator"],
+              "properties": {
+                "shelfmark": { "type": "string", "minLength": 1 },
+                "leaf": { "type": "string", "minLength": 1 },
+                "as_written": { "type": "string", "minLength": 1 },
+                "latin": { "type": ["string", "null"] },
+                "work_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+                "locator": { "type": "string", "minLength": 1 },
+                "url": {
+                  "anyOf": [
+                    { "type": "string", "pattern": "^https://" },
+                    { "type": "null" }
+                  ]
+                }
+              }
+            }
+          },
           "letter_id": { "type": ["string", "null"] },
           "unmapped_reason": { "type": ["string", "null"] },
           "rune_value_note": { "type": "string" },
@@ -128,6 +168,10 @@
           {
             "if": { "properties": { "source_kind": { "const": "inscription" } } },
             "then": { "required": ["inscription_id"] }
+          },
+          {
+            "if": { "properties": { "source_kind": { "const": "manuscript" } } },
+            "then": { "required": ["manuscript_source"] }
           },
           {
             "if": { "properties": { "kind_doubtful": { "const": true } } },
