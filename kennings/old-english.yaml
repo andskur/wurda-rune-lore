@@ -1,0 +1,410 @@
+source_group: old-english-rune-poem
+source_kind: poem_stanza
+description: Phrases standing for the rune's own thing in the Old English rune poem (Hickes 1705, vol. I, p. 135). Whole statements and kennings for other things are excluded.
+classification_rule_ref: docs/decisions.md#kenning-vs-description-rule
+items:
+- id: old-english.1.1
+  source_kind: poem_stanza
+  stanza_id: old-english.1
+  letter_id: fu.feoh
+  expression:
+    edition: frofur. fira gehƿylcum
+    normalised: frōfur fīra gehwylcum
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: kenning
+  kind_doubtful: true
+  kind_note: Noun frōfur with genitive plural fīra governed by dative gehwylcum ('comfort to every person'); poetic circumlocution standing for wealth, marked doubtful because gehwylcum adds a dative pronoun.
+  reading_uncertain: false
+  translations:
+    en:
+      literal: comfort to every person
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 1
+- id: old-english.2.1
+  source_kind: poem_stanza
+  stanza_id: old-english.2
+  letter_id: fu.ur
+  expression:
+    edition: mæne mor stapa
+    normalised: mǣre mōrstapa
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: description
+  kind_doubtful: true
+  kind_note: Adjective mǣre with compound noun mōrstapa ('moor-stepper'). The compound itself is a two-noun kenning for the aurochs, but the full phrase includes the adjective mǣre.
+  reading_uncertain: true
+  uncertainty_note: Hickes prints 'mæne' ('mean/wicked') across a line break; standard editions emend to 'mǣre' ('famous, mighty').
+  translations:
+    en:
+      literal: famous moor-stepper
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 2
+- id: old-english.4.1
+  source_kind: poem_stanza
+  stanza_id: old-english.4
+  letter_id: fu.os
+  expression:
+    edition: ordfruma. ælcre spræce
+    normalised: ordfruma ǣlcre sprǣce
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: kenning
+  kind_doubtful: false
+  kind_note: Noun ordfruma with genitive singular phrase ǣlcre sprǣce; the poet puns on Latin ōs ('mouth') for Old English ōs ('god').
+  reading_uncertain: false
+  translations:
+    en:
+      literal: source of all speech
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 4
+- id: old-english.4.2
+  source_kind: poem_stanza
+  stanza_id: old-english.4
+  letter_id: fu.os
+  expression:
+    edition: ƿisdomes ƿraþu
+    normalised: wīsdōmes wraþu
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive singular wīsdōmes + wraþu): ''support of wisdom''.'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: support of wisdom
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 4
+- id: old-english.4.3
+  source_kind: poem_stanza
+  stanza_id: old-english.4
+  letter_id: fu.os
+  expression:
+    edition: ƿitena frofur
+    normalised: witena frōfur
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive plural witena + frōfur): ''comfort of counsellors''.'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: comfort of counsellors
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 4
+- id: old-english.7.1
+  source_kind: poem_stanza
+  stanza_id: old-english.7
+  letter_id: fu.gyfu
+  expression:
+    edition: gumena ... gleng
+    normalised: gumena gleng
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive plural gumena + gleng): ''ornament of people''. Verb ''byþ'' stands between them in the verse line.'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: ornament of people
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 7
+- id: old-english.9.1
+  source_kind: poem_stanza
+  stanza_id: old-english.9
+  letter_id: fu.haegl
+  expression:
+    edition: hƿitust corna
+    normalised: hwītust corna
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: description
+  kind_doubtful: false
+  kind_note: Superlative adjective + genitive plural noun ('whitest of grains'), not two nouns.
+  reading_uncertain: false
+  translations:
+    en:
+      literal: whitest of grains
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 9
+- id: old-english.11.1
+  source_kind: poem_stanza
+  stanza_id: old-english.11
+  letter_id: fu.is
+  expression:
+    edition: flor forste ge poruht
+    normalised: flōr forste geworuht
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: description
+  kind_doubtful: true
+  kind_note: Metaphorical phrase ('floor wrought by frost'), classified as description under the two-noun rule because it uses an instrumental noun and past participle rather than a genitive or compound.
+  reading_uncertain: false
+  uncertainty_note: Hickes prints 'ge poruht' (p for wynn) for 'geworuht'.
+  translations:
+    en:
+      literal: floor wrought by frost
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 11
+- id: old-english.12.1
+  source_kind: poem_stanza
+  stanza_id: old-english.12
+  letter_id: fu.ger
+  expression:
+    edition: gumena hiht
+    normalised: gumena hiht
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive plural gumena + hiht): ''hope of people''.'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: hope of people
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 12
+- id: old-english.13.1
+  source_kind: poem_stanza
+  stanza_id: old-english.13
+  letter_id: fu.eoh
+  expression:
+    edition: hyrde fyres
+    normalised: hyrde fȳres
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (head noun hyrde + genitive singular fȳres): ''keeper of fire''.'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: keeper of fire
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 13
+- id: old-english.13.2
+  source_kind: poem_stanza
+  stanza_id: old-english.13
+  letter_id: fu.eoh
+  expression:
+    edition: ƿynan on eþle
+    normalised: wyn on ēþle
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: description
+  kind_doubtful: false
+  kind_note: Noun + prepositional phrase ('joy in the homeland'), not a genitive/compound kenning.
+  reading_uncertain: true
+  uncertainty_note: Hickes prints 'ƿynan', normally emended to 'wyn' ('joy').
+  translations:
+    en:
+      literal: joy in the homeland
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 13
+- id: old-english.14.1
+  source_kind: poem_stanza
+  stanza_id: old-english.14
+  letter_id: fu.peorth
+  expression:
+    edition: symble plega. and hlehter
+    normalised: symble plega and hlehter
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: description
+  kind_doubtful: false
+  kind_note: Adverb + coordinated nouns ('always play and laughter'). The meaning of the rune name peorð itself is uncertain.
+  reading_uncertain: false
+  translations:
+    en:
+      literal: always play and laughter
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 14
+- id: old-english.17.1
+  source_kind: poem_stanza
+  stanza_id: old-english.17
+  letter_id: fu.tir
+  expression:
+    edition: tacna sum
+    normalised: tācna sum
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: description
+  kind_doubtful: false
+  kind_note: Genitive plural noun + indefinite pronoun sum ('one of the signs'), not two nouns.
+  reading_uncertain: false
+  translations:
+    en:
+      literal: one of the signs
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 17
+- id: old-english.19.1
+  source_kind: poem_stanza
+  stanza_id: old-english.19
+  letter_id: fu.eh
+  expression:
+    edition: æþelinga ƿyn
+    normalised: æþelinga wyn
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive plural æþelinga + wyn): ''joy of princes''.'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: joy of princes
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 19
+- id: old-english.24.1
+  source_kind: poem_stanza
+  stanza_id: old-english.24
+  letter_id: fu.daeg
+  expression:
+    edition: drihtnes sond
+    normalised: Drihtnes sond
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive singular Drihtnes + sond): ''messenger of the Lord''.'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: messenger of the Lord
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 24
+- id: old-english.24.2
+  source_kind: poem_stanza
+  stanza_id: old-english.24
+  letter_id: fu.daeg
+  expression:
+    edition: mære metodes leoht
+    normalised: mǣre Metodes lēoht
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: description
+  kind_doubtful: true
+  kind_note: Adjective mǣre with two-noun kenning core Metodes lēoht ('light of the Creator'). Marked description because the phrase includes the adjective mǣre.
+  reading_uncertain: false
+  translations:
+    en:
+      literal: famous light of the Creator
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 24
+- id: old-english.25.1
+  source_kind: poem_stanza
+  stanza_id: old-english.25
+  letter_id: fu.ac
+  expression:
+    edition: flæsces fodor
+    normalised: flǣsces fōdor
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive singular flǣsces + fōdor): ''fodder of flesh'' (acorns fattening swine).'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: fodder of flesh
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 25
+- id: old-english.27.1
+  source_kind: poem_stanza
+  stanza_id: old-english.27
+  letter_id: fu.yr
+  expression:
+    edition: æþelinga ⁊ eorla gehƿæs. ƿyn and ƿyrþmynd
+    normalised: æþelinga and eorla gehwæs wyn and wyrþmynd
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: kenning
+  kind_doubtful: true
+  kind_note: Doubled genitive nouns with pronoun gehwæs and coordinated head nouns ('joy and honour of every prince and noble'); kept kenning as a coordinated kenning phrase.
+  reading_uncertain: false
+  translations:
+    en:
+      literal: joy and honour of every prince and noble
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 27
+- id: old-english.27.2
+  source_kind: poem_stanza
+  stanza_id: old-english.27
+  letter_id: fu.yr
+  expression:
+    edition: fyrd geacepa sum
+    normalised: fyrdgeatewa sum
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: description
+  kind_doubtful: false
+  kind_note: Genitive plural compound noun + indefinite pronoun sum ('a piece of battle-gear').
+  reading_uncertain: false
+  uncertainty_note: Hickes prints 'fyrd geacepa' (c/t and p/w misprints for 'fyrdgeatewa').
+  translations:
+    en:
+      literal: a piece of battle-gear
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 27
+- id: old-english.28.1
+  source_kind: poem_stanza
+  stanza_id: old-english.28
+  letter_id: null
+  unmapped_reason: Hickes prints the star-shaped rune U+16E1 (ᛡ) with marginal labels 'io' and 'iar' for this stanza (traditionally called Ior). wurda-alphabet maps U+16E1 to fu.ger and has no separate fu.ior letter id.
+  expression:
+    edition: ea fixa
+    normalised: ēafixa
+    manuscript: Cotton MS Otho B.x (via Hickes 1705, p. 135)
+  kind: description
+  kind_doubtful: false
+  kind_note: Partitive genitive plural compound standing elliptically for the creature ('one of the river-fishes').
+  reading_uncertain: false
+  translations:
+    en:
+      literal: (one) of the river-fishes
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: hickes-1705
+    locator: p. 135, stanza 28

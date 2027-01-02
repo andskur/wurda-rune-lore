@@ -7,8 +7,10 @@ translations:
 
 - `poems/`: One YAML file per rune poem (`old-english.yaml`, `norwegian.yaml`,
   `icelandic.yaml`, `swedish.yaml`, `abecedarium-nordmannicum.yaml`).
-- `kennings/`: Rune kennings and descriptive expressions from the Icelandic rune
-  poem and inscription `N A104`.
+- `kennings/`: Rune kennings and descriptive expressions from all five rune
+  poems, Icelandic poem manuscript variants, and inscription `N A104` (108
+  entries: 66 kennings, 42 descriptions). Schema also supports `manuscript`
+  sources, `variant_of` links, and `witnesses`.
 - `meanings/`: Short meanings of the rune names for Elder Futhark, Younger
   Futhark, and the Anglo-Saxon futhorc, linked by `wurda-alphabet` letter id.
 - `sources/`: Central bibliography (`works.yaml`) recording every opened source

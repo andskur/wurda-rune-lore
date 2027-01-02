@@ -257,6 +257,123 @@ class ValidateRepoTests(unittest.TestCase):
             write_yaml(tmp / "third-party" / "sample-en.yaml", base_tp)
             self.assertEqual(validate_repo(tmp), [])
 
+    def test_manuscript_kenning_schema_and_refs(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            tmp = copy_base(pathlib.Path(td))
+            ms_file = {
+                "source_group": "test-ms",
+                "source_kind": "manuscript",
+                "items": [
+                    {
+                        "id": "ms.1",
+                        "source_kind": "manuscript",
+                        "letter_id": "med.fe",
+                        "manuscript_source": {
+                            "shelfmark": "JS 43 4to",
+                            "leaf": "196v",
+                            "date": "1660-1680",
+                            "url": "https://handrit.is/manuscript/view/is/JS04-0043",
+                            "reading_status": "verified_two_readings",
+                            "latin": "exemplum",
+                        },
+                        "expression": {
+                            "edition": "dæmi",
+                            "normalised": "dæmi",
+                            "manuscript": "JS 43 4to, 196v",
+                        },
+                        "kind": "kenning",
+                        "kind_doubtful": False,
+                        "translations": {
+                            "en": {
+                                "literal": "example",
+                                "status": "unreviewed_wurda_translation",
+                            }
+                        },
+                        "words": [],
+                        "sources": [{"work_id": "wurda-alphabet", "locator": "196v"}],
+                    }
+                ],
+            }
+            write_yaml(tmp / "kennings" / "test-ms.yaml", ms_file)
+            self.assertEqual(validate_repo(tmp), [])
+
+            bad = dict(ms_file)
+            bad_item = dict(ms_file["items"][0])
+            del bad_item["manuscript_source"]
+            bad["items"] = [bad_item]
+            write_yaml(tmp / "kennings" / "test-ms.yaml", bad)
+            self.assertTrue(any("manuscript_source" in e for e in validate_repo(tmp)))
+
+    def test_variant_of_and_witnesses_validation(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            tmp = copy_base(pathlib.Path(td))
+            write_yaml(tmp / "poems" / "sample.yaml", make_valid_poem())
+            base = {
+                "source_group": "sample-poem",
+                "source_kind": "poem_stanza",
+                "items": [
+                    {
+                        "id": "sample.1.1",
+                        "source_kind": "poem_stanza",
+                        "stanza_id": "sample.1",
+                        "letter_id": "yf-lb.fe",
+                        "expression": {"edition": "frænda róg", "normalised": "frænda róg"},
+                        "kind": "kenning",
+                        "kind_doubtful": False,
+                        "witnesses": [
+                            {
+                                "shelfmark": "JS 43 4to",
+                                "leaf": "193v",
+                                "as_written": "frænda rögur",
+                                "work_id": "wurda-alphabet",
+                                "locator": "193v",
+                            }
+                        ],
+                        "translations": {
+                            "en": {
+                                "literal": "strife of kinsfolk",
+                                "status": "unreviewed_wurda_translation",
+                            }
+                        },
+                        "words": [],
+                        "sources": [{"work_id": "wurda-alphabet", "locator": "p. 1"}],
+                    },
+                    {
+                        "id": "sample.1.1.var.1",
+                        "source_kind": "poem_stanza",
+                        "stanza_id": "sample.1",
+                        "variant_of": "sample.1.1",
+                        "letter_id": "yf-lb.fe",
+                        "expression": {
+                            "edition": "fyrða gaman",
+                            "normalised": "fyrða gaman",
+                            "manuscript": "AM 461 12mo",
+                        },
+                        "kind": "kenning",
+                        "kind_doubtful": False,
+                        "translations": {
+                            "en": {
+                                "literal": "joy of men",
+                                "status": "unreviewed_wurda_translation",
+                            }
+                        },
+                        "words": [],
+                        "sources": [{"work_id": "wurda-alphabet", "locator": "p. 1"}],
+                    },
+                ],
+            }
+            write_yaml(tmp / "kennings" / "sample.yaml", base)
+            self.assertEqual(validate_repo(tmp), [])
+
+            base["items"][1]["variant_of"] = "missing.9.9"
+            write_yaml(tmp / "kennings" / "sample.yaml", base)
+            self.assertTrue(any("variant_of" in e for e in validate_repo(tmp)))
+
+            base["items"][1]["variant_of"] = "sample.1.1"
+            base["items"][0]["witnesses"][0]["work_id"] = "no-such-work"
+            write_yaml(tmp / "kennings" / "sample.yaml", base)
+            self.assertTrue(any("unknown work_id" in e for e in validate_repo(tmp)))
+
 
 if __name__ == "__main__":
     unittest.main()

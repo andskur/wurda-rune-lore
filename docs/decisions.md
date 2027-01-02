@@ -64,8 +64,27 @@ kenning in the strict sense. This repository uses one rule:
   example *krapadrífa* and *fjón svinkanda*, with an explanation in
   `kind_note`).
 
-Under this rule, `kennings/icelandic.yaml` has 29 kennings and 19 descriptions
-(1 doubtful), and `kennings/n-a104.yaml` has 6 of 6 kennings (1 doubtful).
+Under this rule, the poem and inscription sets hold 108 entries (66 kennings, 42 descriptions, 12 doubtful):
+
+- `kennings/icelandic.yaml`: 48 (29 kennings, 19 descriptions, 1 doubtful).
+- `kennings/icelandic-variants.yaml`: 18 (12 kennings, 6 descriptions, 2 doubtful).
+- `kennings/n-a104.yaml`: 6 (6 kennings, 0 descriptions, 1 doubtful).
+- `kennings/old-english.yaml`: 20 (11 kennings, 9 descriptions, 5 doubtful).
+- `kennings/norwegian.yaml`: 10 (5 kennings, 5 descriptions, 1 doubtful).
+- `kennings/swedish.yaml`: 5 (3 kennings, 2 descriptions, 2 doubtful).
+- `kennings/abecedarium-nordmannicum.yaml`: 1 (0 kennings, 1 description, 0 doubtful).
+
+See `reports/poem-kennings-decisions.md` for every stanza without a phrase and every excluded variant.
+
+## Kenning source kinds, variants, and witnesses
+
+`schemas/kennings.schema.json` accepts three `source_kind` values:
+
+- `poem_stanza`: phrases from the five rune poems (including manuscript variants linked via `variant_of`).
+- `inscription`: phrases attested in runic inscriptions (such as `N A104`).
+- `manuscript`: phrases from later Icelandic manuscripts, carrying `manuscript_source` (`shelfmark`, `leaf`, `date`, `url`, `reading_status`, optional `second_manuscript`, optional `latin`).
+
+When a later manuscript repeats a phrase already held in `kennings/icelandic.yaml` (or differs only in spelling), it is linked under `witnesses` on that entry instead of being added as a duplicate.
 
 ## Separation from Rundata
 

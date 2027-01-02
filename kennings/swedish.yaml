@@ -1,0 +1,106 @@
+source_group: swedish-rune-poem
+source_kind: poem_stanza
+description: Clear nominal phrases standing for the rune's own thing in the Swedish rune poem (Schnippel 1883, p. 124; Granius 1600 via Molhuysen 1908, p. 36). English glosses are independent literal translations from Early Modern Swedish, not derived from third-party translations.
+classification_rule_ref: docs/decisions.md#kenning-vs-description-rule
+items:
+- id: swedish.1.1
+  source_kind: poem_stanza
+  stanza_id: swedish.1
+  letter_id: med.fe
+  expression:
+    edition: frande ro
+    normalised: frände ro
+    manuscript: Granius 1600 (Molhuysen 1908, p. 36)
+  kind: kenning
+  kind_doubtful: true
+  kind_note: Two nouns in apposition to Fä ('wealth'), altered from earlier frænda róg ('strife of kinsfolk') to 'peace of kinsfolk'.
+  reading_uncertain: true
+  uncertainty_note: Schnippel 1883 prints 'Fugle frände roo'; Granius 1600 reads 'Fä frande ro'.
+  translations:
+    en:
+      literal: kinsmen's peace
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: molhuysen-1908
+    locator: p. 36
+- id: swedish.3.1
+  source_kind: poem_stanza
+  stanza_id: swedish.3
+  letter_id: med.thurs
+  expression:
+    edition: Thors Qwinne-Qwaal
+    normalised: Thors Qwinne-Qwaal
+    manuscript: Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 3)
+  kind: kenning
+  kind_doubtful: true
+  kind_note: Possessive proper noun Thors (folk-etymology of þurs) + compound Qwinne-Qwaal ('women's torment'). Marked doubtful because the rune name itself merges into the phrase.
+  reading_uncertain: false
+  translations:
+    en:
+      literal: Thor's torment of women
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: schnippel-1883
+    locator: p. 124, no. 3
+- id: swedish.8.1
+  source_kind: poem_stanza
+  stanza_id: swedish.8
+  letter_id: med.naudr
+  expression:
+    edition: enda kost
+    normalised: enda kost
+    manuscript: Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 10)
+  kind: description
+  kind_doubtful: false
+  kind_note: Adjective + noun ('the only choice / option'); Granius 1600 writes 'Nödh är enda kŭst'.
+  reading_uncertain: false
+  translations:
+    en:
+      literal: the only choice
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: schnippel-1883
+    locator: p. 124, no. 10
+- id: swedish.9.1
+  source_kind: poem_stanza
+  stanza_id: swedish.9
+  letter_id: med.iss
+  expression:
+    edition: Isbro bredast
+    normalised: isbro bredast
+    manuscript: Stiernhielm 1685 (via Schnippel 1883, p. 124, no. 9)
+  kind: description
+  kind_doubtful: false
+  kind_note: Compound noun + superlative adjective ('broadest ice-bridge').
+  reading_uncertain: false
+  translations:
+    en:
+      literal: broadest ice-bridge
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: schnippel-1883
+    locator: p. 124, no. 9
+- id: swedish.14.1
+  source_kind: poem_stanza
+  stanza_id: swedish.14
+  letter_id: med.logr
+  expression:
+    edition: Landsens ära
+    normalised: landsens ära
+    manuscript: Granius 1600 (Molhuysen 1908, p. 36)
+  kind: kenning
+  kind_doubtful: false
+  kind_note: 'Two nouns (genitive singular landsens + ära): ''honour of the land''. Reinterprets lǫgr (''water'') as lagh (''law'').'
+  reading_uncertain: false
+  translations:
+    en:
+      literal: honour of the land
+      status: unreviewed_wurda_translation
+  words: []
+  sources:
+  - work_id: molhuysen-1908
+    locator: p. 36

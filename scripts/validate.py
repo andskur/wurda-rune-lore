@@ -300,6 +300,7 @@ def validate_repo(root: pathlib.Path = ROOT, require_complete: bool = False) -> 
         errors.append(f"{kennings_dir}: no kenning YAML files found")
 
     seen_kenning_ids: set[str] = set()
+    variant_refs: list[tuple[pathlib.Path, str, str]] = []
     for path in kenning_files:
         data = load_yaml(path, errors)
         if data is None or not check_schema(path, kennings_schema, data, errors):
@@ -315,6 +316,20 @@ def validate_repo(root: pathlib.Path = ROOT, require_complete: bool = False) -> 
                 if known_stanzas and sid not in known_stanzas:
                     errors.append(f"{path}: {kid}: unknown stanza_id '{sid}'")
 
+            if item["source_kind"] == "manuscript":
+                ms = item.get("manuscript_source") or {}
+                if not str(ms.get("shelfmark", "")).strip() or not str(ms.get("leaf", "")).strip():
+                    errors.append(f"{path}: {kid}: manuscript_source requires shelfmark and leaf")
+
+            variant_of = item.get("variant_of")
+            if variant_of is not None:
+                variant_refs.append((path, kid, variant_of))
+
+            for w_idx, wit in enumerate(item.get("witnesses", [])):
+                wid = wit.get("work_id")
+                if wid not in works:
+                    errors.append(f"{path}: {kid}.witnesses[{w_idx}]: unknown work_id '{wid}'")
+
             lid = item["letter_id"]
             reason = item.get("unmapped_reason")
             if lid is None:
@@ -325,6 +340,12 @@ def validate_repo(root: pathlib.Path = ROOT, require_complete: bool = False) -> 
 
             check_sources(f"{path}: {kid}", item["sources"], works, errors)
             check_translation_review(f"{path}: {kid}", item["translations"], known_reviewers, errors)
+
+    for path, kid, target in variant_refs:
+        if target not in seen_kenning_ids:
+            errors.append(f"{path}: {kid}: variant_of '{target}' does not match any kenning id")
+        elif target == kid:
+            errors.append(f"{path}: {kid}: variant_of cannot reference itself")
 
     # Meanings
     meanings_dir = root / "meanings"
