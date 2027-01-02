@@ -7,7 +7,7 @@ Thank you for helping improve Wurda Rune Lore.
 - Read old poem texts on page images of the cited edition, never from raw OCR.
 - Never copy text, translations, or commentary from protected modern editions
   (such as Dickins 1915) or from unsourced web pages.
-- Never copy Rundata text (ODbL 1.0) from `andskur/wurda-inscriptions`. Refer
+- Never copy Rundata text (ODbL 1.0) from `wurdanet/wurda-inscriptions`. Refer
   to inscriptions by id only.
 - Never cite a book or article that was not opened. If a claim is known only
   through another work, record `cited_via` pointing to the opened work.

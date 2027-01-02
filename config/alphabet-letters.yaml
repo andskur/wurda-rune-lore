@@ -1,6 +1,6 @@
-# Pinned letter ids from andskur/wurda-alphabet.
+# Pinned letter ids from wurdanet/wurda-alphabet.
 # Generated from the commits listed below; rune names remain in wurda-alphabet.
-repository: andskur/wurda-alphabet
+repository: wurdanet/wurda-alphabet
 sources:
   main: 69629a238f37bf5b134cca3cbd2bbc09b7f7f4e0
 scripts:

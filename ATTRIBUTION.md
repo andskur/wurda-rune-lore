@@ -6,12 +6,12 @@ meanings for Wurda. Every entry cites an opened source recorded in
 
 ## Reference data from Wurda
 
-- `andskur/wurda-alphabet`: pinned letter ids recorded in
+- `wurdanet/wurda-alphabet`: pinned letter ids recorded in
   `config/alphabet-letters.yaml` (`main` commit
   `62f22acf9f79a0681c7cabaf339b99f6babeb894`, `old-english` branch commit
   `cf2b329b58d8235037eba8572cbb84e2cbd61f2c`). Rune names remain in
   `wurda-alphabet` and are not duplicated here as a second source of truth.
-- `andskur/wurda-lexicon-data` and English Wiktionary (via Wiktextract, dump
+- `wurdanet/wurda-lexicon-data` and English Wiktionary (via Wiktextract, dump
   `2026-10-01`): CC BY-SA 4.0. Used for `gem-pro/...` and `non/...` lexicon
   references and glosses.
 
@@ -39,7 +39,7 @@ own directory with explicit credit, source links, and rights statements.
 
 ## Separation from Rundata
 
-Scandinavian runic inscription texts live in `andskur/wurda-inscriptions` under
+Scandinavian runic inscription texts live in `wurdanet/wurda-inscriptions` under
 ODbL 1.0 and DbCL 1.0. No Rundata transliteration, normalised text, or English
 translation is copied into this repository. Inscriptions such as `N A104` are
 referenced by id only.

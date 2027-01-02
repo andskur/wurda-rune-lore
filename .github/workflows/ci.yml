@@ -15,6 +15,6 @@ permissions:
 
 jobs:
   ci:
-    uses: andskur/wurda-ci/.github/workflows/data-ci.yml@62204873a765eeab0b8a16b728355339f5d8433e
+    uses: wurdanet/wurda-ci/.github/workflows/data-ci.yml@1d10454b40f16f45a47a136124905e48f9c4dc96
     with:
       validate-command: "python3 -m pip install --quiet --no-cache-dir jsonschema==4.23.0 PyYAML==6.0.2 && python3 scripts/validate.py && python3 -m unittest discover -s scripts -p 'test_*.py'"
