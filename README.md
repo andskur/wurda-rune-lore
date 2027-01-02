@@ -13,7 +13,7 @@ translations:
   Futhark, and the Anglo-Saxon futhorc, linked by `wurda-alphabet` letter id.
 - `sources/`: Central bibliography (`works.yaml`) recording every opened source
   and licence.
-- `config/`: Pinned letter id list from `andskur/wurda-alphabet`.
+- `config/`: Pinned letter id list from `wurdanet/wurda-alphabet`.
 - `third-party/`: Credited third-party translations used with permission and not
   covered by this repository's CC BY-SA 4.0 licence (see `ATTRIBUTION.md`).
 - `schemas/`: JSON Schema (Draft 2020-12) definitions for every data file.
