@@ -19,7 +19,9 @@ items:
   translations:
     en:
       literal: the bright
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: muellenhoff-scherer-1873

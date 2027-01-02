@@ -18,7 +18,9 @@ items:
   translations:
     en:
       literal: comfort to every person
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705
@@ -39,7 +41,9 @@ items:
   translations:
     en:
       literal: famous moor-stepper
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705
@@ -59,7 +63,9 @@ items:
   translations:
     en:
       literal: source of all speech
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705
@@ -79,7 +85,9 @@ items:
   translations:
     en:
       literal: support of wisdom
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705
@@ -99,7 +107,9 @@ items:
   translations:
     en:
       literal: comfort of counsellors
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705
@@ -119,7 +129,9 @@ items:
   translations:
     en:
       literal: ornament of people
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705
@@ -139,7 +151,9 @@ items:
   translations:
     en:
       literal: whitest of grains
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705
@@ -160,7 +174,9 @@ items:
   translations:
     en:
       literal: floor wrought by frost
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705
@@ -180,7 +196,9 @@ items:
   translations:
     en:
       literal: hope of people
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705
@@ -200,7 +218,9 @@ items:
   translations:
     en:
       literal: keeper of fire
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705
@@ -221,7 +241,9 @@ items:
   translations:
     en:
       literal: joy in the homeland
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705
@@ -241,7 +263,9 @@ items:
   translations:
     en:
       literal: always play and laughter
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705
@@ -261,7 +285,9 @@ items:
   translations:
     en:
       literal: one of the signs
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705
@@ -281,7 +307,9 @@ items:
   translations:
     en:
       literal: joy of princes
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705
@@ -301,7 +329,9 @@ items:
   translations:
     en:
       literal: messenger of the Lord
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705
@@ -321,7 +351,9 @@ items:
   translations:
     en:
       literal: famous light of the Creator
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705
@@ -341,7 +373,9 @@ items:
   translations:
     en:
       literal: fodder of flesh
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705
@@ -361,7 +395,9 @@ items:
   translations:
     en:
       literal: joy and honour of every prince and noble
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705
@@ -382,7 +418,9 @@ items:
   translations:
     en:
       literal: a piece of battle-gear
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705
@@ -403,7 +441,9 @@ items:
   translations:
     en:
       literal: (one) of the river-fishes
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: hickes-1705

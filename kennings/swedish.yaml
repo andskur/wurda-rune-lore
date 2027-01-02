@@ -19,7 +19,9 @@ items:
   translations:
     en:
       literal: kinsmen's peace
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: molhuysen-1908
@@ -39,7 +41,9 @@ items:
   translations:
     en:
       literal: torment of women
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: schnippel-1883
@@ -59,7 +63,9 @@ items:
   translations:
     en:
       literal: the only choice
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: schnippel-1883
@@ -79,7 +85,9 @@ items:
   translations:
     en:
       literal: broadest bridge
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: schnippel-1883
@@ -99,7 +107,9 @@ items:
   translations:
     en:
       literal: honour of the land
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: molhuysen-1908

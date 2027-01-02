@@ -19,7 +19,9 @@ items:
   translations:
     en:
       literal: joy of men
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -40,7 +42,9 @@ items:
   translations:
     en:
       literal: bane of Fafnir
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -61,7 +65,9 @@ items:
   translations:
     en:
       literal: path of the grave-thong (serpent)
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -82,7 +88,9 @@ items:
   translations:
     en:
       literal: late-travelling man
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -103,7 +111,9 @@ items:
   translations:
     en:
       literal: marks of beating
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -124,7 +134,9 @@ items:
   translations:
     en:
       literal: irksome toil
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -145,7 +157,9 @@ items:
   translations:
     en:
       literal: roofing of the wave
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -166,7 +180,9 @@ items:
   translations:
     en:
       literal: danger of the doomed
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -187,7 +203,9 @@ items:
   translations:
     en:
       literal: peril of a doomed man
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -208,7 +226,9 @@ items:
   translations:
     en:
       literal: peril of the doomed
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -230,7 +250,9 @@ items:
   translations:
     en:
       literal: blood (moisture) of valleys (rivers)
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
       note: Takes ár as the plural of á ('river'), not 'harvest year'.
   words: []
   sources:
@@ -252,7 +274,9 @@ items:
   translations:
     en:
       literal: glad summer
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -273,7 +297,9 @@ items:
   translations:
     en:
       literal: turning wheel
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -295,7 +321,9 @@ items:
   translations:
     en:
       literal: welling flood
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -316,7 +344,9 @@ items:
   translations:
     en:
       literal: twice-bent bow
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -337,7 +367,9 @@ items:
   translations:
     en:
       literal: course of battle
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -358,7 +390,9 @@ items:
   translations:
     en:
       literal: gear of battle
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -379,7 +413,9 @@ items:
   translations:
     en:
       literal: flinger of the arrow
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887

@@ -19,7 +19,9 @@ items:
   translations:
     en:
       literal: path of most voyages
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -40,7 +42,9 @@ items:
   translations:
     en:
       literal: ruin of children
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -60,7 +64,9 @@ items:
   translations:
     en:
       literal: coldest of grains
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -81,7 +87,9 @@ items:
   translations:
     en:
       literal: broad bridge
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -101,7 +109,9 @@ items:
   translations:
     en:
       literal: boon of people
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -121,7 +131,9 @@ items:
   translations:
     en:
       literal: radiance of lands
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -141,7 +153,9 @@ items:
   translations:
     en:
       literal: one-handed one of the Aesir
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -161,7 +175,9 @@ items:
   translations:
     en:
       literal: leafiest-green of branches
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -181,7 +197,9 @@ items:
   translations:
     en:
       literal: increase of earth's dust
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
@@ -201,7 +219,9 @@ items:
   translations:
     en:
       literal: winter-greenest of trees
-      status: unreviewed_wurda_translation
+      status: reviewed_wurda_translation
+      reviewed_by: maintainer
+      reviewed_date: "2027-01-02"
   words: []
   sources:
   - work_id: wimmer-1887
